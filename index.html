@@ -307,8 +307,15 @@
             </div>
 
             <!-- 우측 사용자 프로필 & 로그아웃/클라우드 설정 버튼 -->
-            <div class="flex items-center gap-2 shrink-0">
-                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50">
+            <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                <!-- 학습 모드 ON/OFF: 켜면 주제·학번을 고를 때 학습 화면(개념 + 기출 정답·해설)이 열림 -->
+                <button id="studyModeToggle" type="button" role="switch" aria-checked="false" onclick="app.toggleStudyModeSwitch()" title="학습 모드 켜기/끄기" class="inline-flex items-center gap-1.5 pl-2.5 pr-1.5 py-1.5 rounded-xl border border-slate-200 bg-slate-50 text-slate-600 text-xs font-extrabold transition-colors">
+                    <span>📖 학습<span class="hidden sm:inline"> 모드</span></span>
+                    <span id="studyModeTrack" class="relative inline-block w-8 h-[18px] rounded-full bg-slate-300 transition-colors">
+                        <span id="studyModeKnob" class="absolute top-[2px] left-[2px] w-[14px] h-[14px] rounded-full bg-white shadow transition-transform"></span>
+                    </span>
+                </button>
+                <div class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50">
                     <div id="userAvatar" class="w-7 h-7 rounded-full bg-brand-600 text-white font-bold text-xs flex items-center justify-center">
                         U
                     </div>
@@ -385,6 +392,7 @@
                         <button id="viewModeBtnTopic" onclick="app.setViewMode('TOPIC')" class="px-3 py-1.5 rounded-md text-xs font-extrabold transition-all">🏷️ 주제별</button>
                     </div>
                 </div>
+                <p id="studyModeHint" class="hidden text-[11px] font-bold text-indigo-700 bg-indigo-50 border border-indigo-200 rounded-lg px-3 py-2">📖 학습 모드 ON — 주제·학번을 누르면 개념 + 기출 정답·해설 화면이 열립니다. 문제 풀이로 돌아가려면 상단에서 OFF.</p>
                 <div id="step3CohortContainer" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5"></div>
                 <details id="topicNotesPanel" class="hidden rounded-xl border border-teal-200 bg-teal-50/60 open:shadow-xs">
                     <summary class="cursor-pointer select-none px-4 py-3 text-xs sm:text-sm font-extrabold text-teal-800 flex items-center gap-1.5">
@@ -393,10 +401,6 @@
                     </summary>
                     <div id="topicNotesBody" class="px-4 pb-4 text-xs sm:text-sm text-slate-800 leading-relaxed whitespace-pre-line" style="white-space: pre-line;"></div>
                 </details>
-                <button id="studyModeLauncher" type="button" onclick="app.openStudyMode()" class="hidden w-full p-4 rounded-xl bg-gradient-to-r from-indigo-600 to-teal-600 hover:from-indigo-500 hover:to-teal-500 text-white text-left shadow-sm transition-all">
-                    <div class="flex items-center gap-2 text-sm sm:text-base font-extrabold"><i class="ph-bold ph-book-open-user text-xl"></i>📖 학습 모드로 공부하기</div>
-                    <p id="studyModeLauncherDesc" class="text-[11px] sm:text-xs font-semibold text-white/80 mt-1">개념 → 교수님 강조 → 족보 → 실제 기출(정답 공개)을 한 화면에서</p>
-                </button>
             </div>
 
             <!-- 5. 선택된 세트 & 풀이 모드 -->
@@ -410,10 +414,6 @@
                         <i class="ph-bold ph-arrow-counter-clockwise"></i> 이 세트 기록 초기화
                     </button>
                 </div>
-                <button id="studyModeLauncher2" type="button" onclick="app.openStudyMode()" class="hidden w-full p-3.5 rounded-xl bg-gradient-to-r from-indigo-500 to-teal-500 hover:from-indigo-400 hover:to-teal-400 text-left transition-colors">
-                    <div id="studyModeLauncher2Title" class="flex items-center gap-1.5 text-sm font-extrabold"><i class="ph-bold ph-book-open-user text-lg"></i>📖 학습 모드 — 개념·교수님 강조·족보 + 기출 정답 한 화면에</div>
-                    <p id="studyModeLauncher2Desc" class="text-[11px] font-semibold text-white/80 mt-1">처음 공부할 때 추천: 개념을 읽고 바로 아래 기출로 확인</p>
-                </button>
                 <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
                     <button onclick="app.startFilteredQuiz('ALL')" class="p-3.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-left transition-colors">
                         <div class="flex items-center gap-1.5 text-sm font-extrabold"><i class="ph-bold ph-play-circle text-lg"></i>전체 풀이</div>
@@ -589,7 +589,7 @@
         <!-- [VIEW 2-1] 학습 모드 (개념 + 기출 한 화면) -->
         <!-- ======================================================================= -->
         <section id="studyView" class="hidden space-y-4 fade-in">
-            <div class="sticky top-0 z-20 -mx-1 px-1 py-2 bg-slate-50/95 backdrop-blur flex flex-wrap items-center justify-between gap-2">
+            <div class="sticky top-16 z-20 -mx-1 px-1 py-2 bg-slate-50/95 backdrop-blur flex flex-wrap items-center justify-between gap-2">
                 <button onclick="app.exitStudyMode()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 transition-colors">
                     <i class="ph-bold ph-arrow-left"></i> 목록으로
                 </button>
@@ -1461,6 +1461,7 @@
                 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flush(); });
                 await this.initFirebaseIfAvailable();
                 try { if (localStorage.getItem('jin_view_mode') === 'TOPIC') this.viewMode = 'TOPIC'; } catch (e) {}
+                try { this.studyModeOn = localStorage.getItem('jin_study_on') === '1'; } catch (e) {}
                 this.ensureDefaultHierarchySelection();
                 this.bindKeyboardEvents();
                 this.renderAll();
@@ -2286,7 +2287,7 @@
             renderTopicNotesPanel() {
                 const panel = document.getElementById('topicNotesPanel');
                 if (!panel) return;
-                this.renderStudyLaunchers();
+                this.renderStudyModeSwitch();
                 const notes = (this.topicNotes[this.selectedSubject] || {})[this.selectedTopic];
                 if (this.viewMode !== 'TOPIC' || !notes) {
                     panel.classList.add('hidden');
@@ -2340,31 +2341,36 @@
                 return this.selectedCohort === 'ALL' ? '전체 기출 학번' : this.selectedCohort;
             },
 
-            // 학습 모드 버튼: 주제별·학번별 어디서든 문제가 있으면 표시
-            renderStudyLaunchers() {
-                const n = (this.selectedSubject ? this.getHierarchyFilteredQuestions() : []).length;
-                const curated = !!this.getStudyTopic();
-                const isTopic = this.viewMode === 'TOPIC';
-                const label = this.getSelectionLabel();
-                const desc = curated
-                    ? '개념 → 교수님 강조 → 족보 → 실제 기출(정답 공개)을 한 화면에서'
-                    : isTopic
-                        ? `${label} — 개념 정리 + 기출 ${n}문항을 학번별로 정답·해설과 함께 한 화면에서`
-                        : `${label} — 기출 ${n}문항을 주제별로 묶어 정답·해설과 함께 한 화면에서`;
-                const launcher = document.getElementById('studyModeLauncher');
-                if (launcher) launcher.classList.toggle('hidden', !n);
-                const d1 = document.getElementById('studyModeLauncherDesc');
-                if (d1) d1.textContent = desc;
-                const launcher2 = document.getElementById('studyModeLauncher2');
-                if (launcher2) launcher2.classList.toggle('hidden', !n);
-                const t2 = document.getElementById('studyModeLauncher2Title');
-                if (t2) t2.innerHTML = '<i class="ph-bold ph-book-open-user text-lg"></i>' + (curated
-                    ? '📖 학습 모드 — 개념·교수님 강조·족보 + 기출 정답 한 화면에'
-                    : `📖 학습 모드 — ${this.escapeHtml(label)} 기출을 정답·해설과 한 화면에`);
-                const d2 = document.getElementById('studyModeLauncher2Desc');
-                if (d2) d2.textContent = curated
-                    ? '처음 공부할 때 추천: 개념을 읽고 바로 아래 기출로 확인'
-                    : (isTopic ? '처음 공부할 때 추천: 개념 정리를 읽고 바로 아래 기출로 확인' : '시험 직전 추천: 한 학번 시험지를 주제별로 훑으며 정답·해설 확인');
+            // ===== 학습 모드 ON/OFF (상단 스위치) =====
+            studyModeOn: false,
+            renderStudyModeSwitch() {
+                const on = this.studyModeOn;
+                const btn = document.getElementById('studyModeToggle');
+                if (btn) {
+                    btn.setAttribute('aria-checked', on ? 'true' : 'false');
+                    btn.className = `inline-flex items-center gap-1.5 pl-2.5 pr-1.5 py-1.5 rounded-xl border text-xs font-extrabold transition-colors ${on ? 'border-indigo-300 bg-indigo-50 text-indigo-700' : 'border-slate-200 bg-slate-50 text-slate-600'}`;
+                }
+                const track = document.getElementById('studyModeTrack');
+                if (track) { track.classList.toggle('bg-indigo-600', on); track.classList.toggle('bg-slate-300', !on); }
+                const knob = document.getElementById('studyModeKnob');
+                if (knob) knob.style.transform = on ? 'translateX(14px)' : '';
+                const hint = document.getElementById('studyModeHint');
+                if (hint) hint.classList.toggle('hidden', !on);
+            },
+
+            toggleStudyModeSwitch() {
+                this.studyModeOn = !this.studyModeOn;
+                try { localStorage.setItem('jin_study_on', this.studyModeOn ? '1' : '0'); } catch (e) {}
+                this.renderStudyModeSwitch();
+                const studyView = document.getElementById('studyView');
+                const inStudy = studyView && !studyView.classList.contains('hidden');
+                if (this.studyModeOn) {
+                    const adminView = document.getElementById('adminPageView');
+                    if (adminView && !adminView.classList.contains('hidden')) this.switchMainTab('USER');
+                    if (this.selectedSubject) this.openStudyMode();
+                } else if (inStudy) {
+                    this.exitStudyMode();
+                }
             },
 
             // 주제/학번 카드의 '📖 학습' 버튼
@@ -2719,7 +2725,7 @@
                 const secHtml = sections.map((s, i) => {
                     const n = qCount(s);
                     return `
-                    <article id="study-${esc(s.id)}" class="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden scroll-mt-16">
+                    <article id="study-${esc(s.id)}" class="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden scroll-mt-32">
                         <header class="px-4 sm:px-5 py-3 border-b border-slate-200 bg-indigo-50/60 flex items-center gap-2">
                             <span class="w-6 h-6 shrink-0 rounded-full bg-indigo-600 text-white text-xs font-extrabold flex items-center justify-center">${i + 1}</span>
                             <h3 class="font-extrabold text-sm sm:text-base text-slate-900">${esc(s.title)}</h3>
@@ -2830,7 +2836,7 @@
                         ? `<button type="button" data-v="${esc(g.topic)}" onclick="app.openStudyFor('TOPIC', this.dataset.v)" class="w-full text-left px-3 py-2 rounded-xl bg-indigo-50 border border-indigo-200 hover:bg-indigo-100 text-xs font-extrabold text-indigo-800 transition-colors">📖 이 주제 개념 학습(교수님 강조·족보·그림) 열기 →</button>`
                         : '';
                     return `
-                    <article id="study-g-${i}" class="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden scroll-mt-16">
+                    <article id="study-g-${i}" class="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden scroll-mt-32">
                         <header class="px-4 sm:px-5 py-3 border-b border-slate-200 bg-indigo-50/60 flex items-center gap-2">
                             <span class="w-6 h-6 shrink-0 rounded-full bg-indigo-600 text-white text-xs font-extrabold flex items-center justify-center">${i + 1}</span>
                             <h3 class="flex-1 font-extrabold text-sm sm:text-base text-slate-900">${esc(g.title)}</h3>
@@ -3224,14 +3230,6 @@
                     </div>`;
             },
 
-            // 주제/학번 카드 아래 '📖 학습' 버튼 (카드 선택과 별도로 바로 학습 모드 열기)
-            renderStudyCardButton(mode, value, curated) {
-                const cls = curated
-                    ? 'bg-indigo-600 hover:bg-indigo-500 text-white border-indigo-600'
-                    : 'bg-white hover:bg-indigo-50 text-indigo-700 border-indigo-200';
-                return `<button type="button" data-v="${this.escapeHtml(value)}" onclick="event.stopPropagation(); app.openStudyFor('${mode}', this.dataset.v)" onkeydown="event.stopPropagation()" class="mt-2.5 w-full inline-flex items-center justify-center gap-1 px-2 py-1.5 rounded-lg border text-[11px] font-extrabold transition-colors ${cls}">📖 학습${curated ? ' · 개념' : ''}</button>`;
-            },
-
             renderStep3Topics() {
                 const container = document.getElementById('step3CohortContainer');
                 const topics = this.getUniqueTopics(this.selectedGrade, this.selectedSubject);
@@ -3241,7 +3239,6 @@
                 const card = (value, label, qs) => {
                     const solved = qs.filter(q => this.getQuestionProgress(q.id).solved).length;
                     const isSelected = this.selectedTopic === value;
-                    const hasStudy = !!(this.studyData[this.selectedSubject] && this.studyData[this.selectedSubject].topics[value]);
                     return `
                         <div role="button" tabindex="0" data-v="${this.escapeHtml(value)}" onclick="app.selectTopic(this.dataset.v)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();app.selectTopic(this.dataset.v)}" class="cursor-pointer p-3.5 rounded-xl border text-left transition-all flex flex-col justify-between ${
                             isSelected ? 'border-2 border-brand-600 bg-brand-50/70 shadow-xs' : 'border-slate-200 bg-white hover:border-brand-300'
@@ -3252,7 +3249,6 @@
                             </div>
                             <p class="text-[11px] font-semibold text-slate-500">${qs.length}문항 (${solved}/${qs.length} 완료)</p>
                             ${this.renderStackedBar(qs)}
-                            ${this.renderStudyCardButton('TOPIC', value, hasStudy)}
                         </div>
                     `;
                 };
@@ -3294,7 +3290,6 @@
                             </div>
                             <p class="text-[11px] font-semibold text-slate-500">${qInCohort.length}문항 (${solvedInCohort}/${qInCohort.length} 완료)</p>
                             ${this.renderStackedBar(qInCohort)}
-                            ${this.renderStudyCardButton('COHORT', cohort, false)}
                         </div>
                     `;
                 });
@@ -3400,6 +3395,7 @@
             selectTopic(topic) {
                 this.selectedTopic = topic;
                 this.renderUserDashboard();
+                if (this.studyModeOn) this.openStudyMode();
             },
 
             setViewMode(mode) {
@@ -3411,6 +3407,7 @@
             selectCohort(cohort) {
                 this.selectedCohort = cohort;
                 this.renderUserDashboard();
+                if (this.studyModeOn) this.openStudyMode();
             },
 
             // ================= [문제별 메모 · 손필기] =================
