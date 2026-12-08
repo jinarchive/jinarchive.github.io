@@ -11,6 +11,8 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
     <!-- Phosphor Icons -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- 혈액 학습 모드·해설용 그림 라이브러리 -->
+    <script src="js/hem_figures.js" defer></script>
     <script>
         tailwind.config = {
             theme: {
@@ -92,6 +94,90 @@
         .study-hide .study-card:not(.revealed) .study-expl { display:none; }
         .study-card .study-reveal-btn { display:none; }
         .study-hide .study-card:not(.revealed) .study-reveal-btn { display:inline-flex; }
+
+        /* ===== 해설 가독성 (구조화 렌더링) ===== */
+        .xp { font-size: .875rem; line-height: 1.7; color: #1e293b; word-break: keep-all; overflow-wrap: anywhere; }
+        .xp > * + * { margin-top: .7rem; }
+        .xp-answer { display:flex; gap:.6rem; align-items:flex-start; padding:.65rem .85rem; border-radius:.8rem; background:#ecfdf5; border:1px solid #6ee7b7; color:#064e3b; font-weight:700; }
+        .xp-answer-label { flex-shrink:0; font-size:.68rem; font-weight:800; padding:.15rem .5rem; border-radius:999px; background:#059669; color:#fff; margin-top:.15rem; }
+        .xp-card { border-radius:.8rem; border:1px solid #e2e8f0; background:#fff; padding:.7rem .85rem; }
+        .xp-card-h { font-size:.72rem; font-weight:800; letter-spacing:.01em; margin-bottom:.35rem; display:flex; align-items:center; gap:.3rem; }
+        .xp-c-options { border-color:#cbd5e1; }
+        .xp-c-options .xp-card-h { color:#334155; }
+        .xp-c-concept { border-color:#bfdbfe; background:#f8fbff; }
+        .xp-c-concept .xp-card-h { color:#1d4ed8; }
+        .xp-c-memo { border-color:#fcd34d; background:#fffbeb; }
+        .xp-c-memo .xp-card-h { color:#b45309; }
+        .xp-c-model { border-color:#6ee7b7; background:#f0fdf4; }
+        .xp-c-model .xp-card-h { color:#047857; }
+        .xp-c-review { border-color:#c4b5fd; background:#faf5ff; }
+        .xp-c-review .xp-card-h { color:#6d28d9; }
+        .xp-c-plain .xp-card-h { color:#475569; }
+        .xp p { margin: 0; }
+        .xp p + p { margin-top:.35rem; }
+        .xp ul.xp-ul { margin:.15rem 0 0; padding:0; list-style:none; }
+        .xp ul.xp-ul > li { position:relative; padding-left:.95rem; margin-top:.22rem; }
+        .xp ul.xp-ul > li::before { content:''; position:absolute; left:.2rem; top:.68em; width:.34rem; height:.34rem; border-radius:999px; background:#94a3b8; }
+        .xp ul.xp-ul ul.xp-ul > li::before { background:#cbd5e1; width:.28rem; height:.28rem; }
+        .xp-num { display:flex; gap:.5rem; align-items:flex-start; margin-top:.45rem; }
+        .xp-num:first-child { margin-top:.1rem; }
+        .xp-num-badge { flex-shrink:0; min-width:1.35rem; height:1.35rem; border-radius:.4rem; background:#e0e7ff; color:#3730a3; font-size:.7rem; font-weight:800; display:flex; align-items:center; justify-content:center; margin-top:.12rem; }
+        .xp-num-body { flex:1; min-width:0; }
+        .xp-opt { display:flex; gap:.5rem; align-items:flex-start; padding:.35rem .1rem; border-top:1px dashed #e2e8f0; }
+        .xp-opt:first-child { border-top:0; }
+        .xp-opt-no { flex-shrink:0; font-weight:800; color:#475569; min-width:1.2rem; }
+        .xp-opt-body { flex:1; min-width:0; }
+        .xp-ox { flex-shrink:0; font-size:.66rem; font-weight:800; padding:.1rem .42rem; border-radius:.35rem; margin-top:.2rem; }
+        .xp-o { background:#d1fae5; color:#065f46; }
+        .xp-x { background:#ffe4e6; color:#9f1239; }
+        .xp-opt.is-o { background:linear-gradient(90deg,#ecfdf5,transparent); border-radius:.4rem; }
+        .xp-up { color:#dc2626; font-weight:800; }
+        .xp-dn { color:#2563eb; font-weight:800; }
+        .xp-arr { color:#6366f1; font-weight:800; padding:0 .1rem; }
+        .xp b { color:#0f172a; font-weight:800; }
+        .xp-lead { color:#0f172a; font-weight:800; }
+        .xp-topic { border-radius:.8rem; border:1px solid #c7d2fe; background:#f5f7ff; }
+        .xp-topic > summary { cursor:pointer; list-style:none; padding:.6rem .85rem; font-size:.76rem; font-weight:800; color:#3730a3; display:flex; gap:.4rem; align-items:center; }
+        .xp-topic > summary::-webkit-details-marker { display:none; }
+        .xp-topic > summary::after { content:'펼치기 ▾'; margin-left:auto; font-size:.68rem; color:#6366f1; font-weight:700; }
+        .xp-topic[open] > summary::after { content:'접기 ▴'; }
+        .xp-topic-body { padding:0 .85rem .75rem; font-size:.82rem; }
+        .xp-meta { display:flex; flex-wrap:wrap; gap:.35rem; padding-top:.55rem; border-top:1px dashed #e2e8f0; }
+        .xp-meta span { font-size:.68rem; color:#64748b; background:#f1f5f9; border-radius:.4rem; padding:.15rem .45rem; line-height:1.5; }
+        .xp-meta b { color:#475569; font-weight:700; }
+
+        /* ===== 개념 보충 · 그림 ===== */
+        .hf-fig { margin:0; border:1px solid #e2e8f0; border-radius:.9rem; background:#fff; padding:.75rem .8rem .7rem; }
+        .hf-fig-title { font-size:.8rem; font-weight:800; color:#0f172a; display:flex; flex-wrap:wrap; align-items:center; gap:.35rem; margin-bottom:.5rem; line-height:1.4; }
+        .hf-tag { font-size:.62rem; font-weight:800; padding:.08rem .4rem; border-radius:.35rem; background:#f1f5f9; color:#64748b; }
+        .hf-body { max-width:560px; margin:0 auto; }
+        .hf-cap { margin:.55rem 0 0; font-size:.76rem; line-height:1.65; color:#475569; word-break:keep-all; }
+        .hf-table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+        .hf-table { width:100%; border-collapse:separate; border-spacing:0; font-size:.76rem; line-height:1.5; min-width:420px; }
+        .hf-table th, .hf-table td { padding:.42rem .5rem; border-bottom:1px solid #eef0f3; text-align:left; vertical-align:top; word-break:keep-all; }
+        .hf-table thead th { background:#f8fafc; font-weight:800; color:#334155; border-bottom:1px solid #e2e8f0; }
+        .hf-table .hf-rowh { font-weight:800; color:#0f172a; background:#fbfcfd; white-space:nowrap; }
+        .hf-up { color:#dc2626; font-weight:800; } .hf-dn { color:#2563eb; font-weight:800; }
+        .hf-o { color:#047857; font-weight:800; } .hf-x { color:#94a3b8; }
+        .hf-note { margin:.5rem 0 0; font-size:.72rem; line-height:1.6; color:#475569; }
+        .hf-more { border:1px solid #e2e8f0; border-radius:.9rem; background:#fff; }
+        .hf-more > summary { cursor:pointer; list-style:none; padding:.55rem .8rem; font-size:.76rem; font-weight:800; color:#334155; }
+        .hf-more > summary::-webkit-details-marker { display:none; }
+        .hf-more[open] > summary { border-bottom:1px solid #eef0f3; }
+        .hf-more > .hf-fig { border:0; }
+        .st-easy { border-radius:.9rem; border:1px solid #bae6fd; background:#f0f9ff; padding:.75rem .85rem; }
+        .st-easy-h { font-size:.74rem; font-weight:800; color:#0369a1; margin-bottom:.3rem; }
+        .st-n23 { border-radius:.9rem; border:1px solid #c7d2fe; background:#eef2ff; padding:.75rem .85rem; }
+        .st-n23-h { font-size:.74rem; font-weight:800; color:#4338ca; margin-bottom:.3rem; }
+        .st-yama { border-radius:.9rem; border:1px solid #e2e8f0; background:#f8fafc; padding:.75rem .85rem; }
+        .st-yama-h { font-size:.74rem; font-weight:800; color:#475569; margin-bottom:.3rem; }
+        .xp-related { border-radius:.9rem; border:1px solid #bae6fd; background:#f7fcff; }
+        .xp-related > summary { cursor:pointer; list-style:none; padding:.65rem .85rem; font-size:.78rem; font-weight:800; color:#0369a1; display:flex; align-items:center; gap:.4rem; }
+        .xp-related > summary::-webkit-details-marker { display:none; }
+        .xp-related > summary::after { content:'펼치기 ▾'; margin-left:auto; font-size:.68rem; font-weight:700; color:#0284c7; }
+        .xp-related[open] > summary::after { content:'접기 ▴'; }
+        .xp-related-body { padding:0 .85rem .85rem; }
+        .xp-related-body > * + * { margin-top:.6rem; }
     </style>
 </head>
 <body class="min-h-screen flex flex-col selection:bg-brand-500 selection:text-white">
@@ -466,7 +552,7 @@
                                 <span id="qResultStatusBadge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold bg-slate-100 text-slate-700"></span>
                                 <div>
                                     <p class="text-xs font-extrabold text-slate-500 mb-1">📘 해설</p>
-                                    <p id="qExplanationText" class="text-sm text-slate-800 leading-relaxed whitespace-pre-line"></p>
+                                    <div id="qExplanationText" class="text-sm text-slate-800 leading-relaxed"></div>
                                 </div>
                                 <label class="flex items-center gap-2 pt-2 border-t border-slate-200 cursor-pointer select-none">
                                     <input type="checkbox" id="chkQuizUnderstood" onchange="app.onQuizUnderstoodChange(this)" class="w-4 h-4 accent-emerald-600">
@@ -2232,6 +2318,13 @@
                         if (d && d.subject && d.topics) this.studyData[d.subject] = d;
                     } catch (e) { /* 학습 데이터가 없어도 앱은 정상 동작 */ }
                 }
+                // 문제 id → 연결된 개념 섹션 (해설 아래 '개념 보충·그림' 표시용)
+                this.studyIndex = {};
+                Object.values(this.studyData).forEach(d => Object.entries(d.topics || {}).forEach(([topic, t]) => {
+                    (t.sections || []).forEach(sec => (sec.questionGroups || []).forEach(g => g.forEach(id => {
+                        if (!this.studyIndex[id]) this.studyIndex[id] = { topic, section: sec };
+                    })));
+                }));
                 try { this.studyHideAnswers = localStorage.getItem('jin_study_hide') === '1'; } catch (e) {}
             },
 
@@ -2293,9 +2386,208 @@
                 if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
             },
 
-            // **굵게** 만 지원하는 간단한 서식 (먼저 이스케이프)
+            // **굵게** + ↑↓→ 강조 (먼저 이스케이프)
             studyFmt(text) {
-                return this.escapeHtml(text || '').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+                return this.xpInline(text || '');
+            },
+
+            // ================= [해설 가독성] 해설 원문(텍스트)을 구조화된 HTML로 =================
+            // 원문 형식: "정답: …" / "[출제 교수·주제] …" / "[보기 분석]" / "▶ 주제 핵심" + "1) …" "- …" 줄
+            // 데이터는 그대로 두고 화면에서만 정리 (관리자가 고친 해설도 같은 규칙으로 표시)
+            xpInline(raw) {
+                let s = this.escapeHtml(raw || '');
+                s = s.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+                s = s.replace(/\((O|X|o|x|○|×)\)/g, (m, k) => /[Oo○]/.test(k) ? '<span class="xp-ox xp-o">O</span>' : '<span class="xp-ox xp-x">X</span>');
+                s = s.replace(/[↑⬆]/g, '<span class="xp-up">↑</span>').replace(/[↓⬇]/g, '<span class="xp-dn">↓</span>');
+                s = s.replace(/→|-&gt;|=&gt;/g, '<span class="xp-arr">→</span>');
+                return s;
+            },
+
+            // "용어: 설명" 형태면 앞부분을 굵게
+            xpLead(raw) {
+                const m = String(raw).match(/^([^:：()（）]{1,24}?)\s*[:：]\s+(.+)$/);
+                if (m && !/^https?$/i.test(m[1].trim())) return `<span class="xp-lead">${this.xpInline(m[1])}</span>: ${this.xpInline(m[2])}`;
+                return this.xpInline(raw);
+            },
+
+            // 본문 줄 묶음 → 문단 / 글머리표 / 번호 항목 / 보기(①~⑮)
+            xpBlocks(lines, opts) {
+                opts = opts || {};
+                const out = [];
+                let ul = null;          // 현재 글머리표 목록 [{text, depth}]
+                let num = null;         // 현재 번호 항목 {n, head, subs:[]}
+                const flushUl = () => {
+                    if (!ul) return;
+                    let html = '<ul class="xp-ul">';
+                    for (let i = 0; i < ul.length; i++) {
+                        html += `<li>${this.xpLead(ul[i].text)}`;
+                        const kids = [];
+                        while (i + 1 < ul.length && ul[i + 1].depth === 1) kids.push(ul[++i]);
+                        if (kids.length) html += '<ul class="xp-ul">' + kids.map(k => `<li>${this.xpLead(k.text)}</li>`).join('') + '</ul>';
+                        html += '</li>';
+                    }
+                    html += '</ul>';
+                    out.push(html);
+                    ul = null;
+                };
+                const flushNum = () => {
+                    if (!num) return;
+                    const subs = num.subs.length ? '<ul class="xp-ul">' + num.subs.map(t => `<li>${this.xpLead(t)}</li>`).join('') + '</ul>' : '';
+                    out.push(`<div class="xp-num"><span class="xp-num-badge">${this.escapeHtml(num.n)}</span><div class="xp-num-body">${num.head ? this.xpLead(num.head) : ''}${subs}</div></div>`);
+                    num = null;
+                };
+                const CIRC = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮';
+                lines.forEach(rawLine => {
+                    const line = rawLine.replace(/\s+$/, '');
+                    if (!line.trim()) { flushUl(); flushNum(); return; }
+                    const indent = (line.match(/^\s*/) || [''])[0].length;
+                    const t = line.trim();
+                    // 보기 분석: ① (O) … / 1 (X) …
+                    let m = t.match(/^([①-⑮])\s*(.*)$/) || (opts.options ? t.match(/^(\d{1,2})\s+(\((?:O|X|o|x)\).*)$/) : null);
+                    if (m) {
+                        flushUl(); flushNum();
+                        const no = m[1];
+                        const rest = m[2] || '';
+                        const ox = rest.match(/^\((O|X|o|x)\)\s*/);
+                        const isO = ox && /o/i.test(ox[1]);
+                        const body = ox ? rest.slice(ox[0].length) : rest;
+                        const badge = ox ? `<span class="xp-ox ${isO ? 'xp-o' : 'xp-x'}">${isO ? 'O' : 'X'}</span>` : '';
+                        const disp = CIRC.includes(no) ? no : `${no}.`;
+                        out.push(`<div class="xp-opt${isO ? ' is-o' : ''}"><span class="xp-opt-no">${this.escapeHtml(disp)}</span>${badge}<div class="xp-opt-body">${this.xpInline(body)}</div></div>`);
+                        return;
+                    }
+                    // 번호 항목: 1) … / 1. …(숫자 뒤 공백)
+                    m = t.match(/^(\d{1,2})[)）]\s*(.*)$/);
+                    if (m) {
+                        flushUl(); flushNum();
+                        num = { n: m[1], head: m[2], subs: [] };
+                        return;
+                    }
+                    // 글머리표: - … / • … / · …
+                    m = t.match(/^[-•·▪◦]\s*(.+)$/);
+                    if (m) {
+                        if (num) { num.subs.push(m[1]); return; }
+                        if (!ul) ul = [];
+                        ul.push({ text: m[1], depth: indent >= 2 && ul.length ? 1 : 0 });
+                        return;
+                    }
+                    // 일반 문장: 번호 항목 바로 뒤면 그 항목에 이어 붙임
+                    if (num && indent >= 2) { num.subs.push(t); return; }
+                    flushUl(); flushNum();
+                    out.push(`<p>${this.xpLead(t)}</p>`);
+                });
+                flushUl(); flushNum();
+                return out.join('');
+            },
+
+            renderExplanationHtml(text, opts) {
+                opts = opts || {};
+                const raw = String(text || '').replace(/\r\n?/g, '\n').trim();
+                if (!raw) return '<p class="text-xs text-slate-400">해설이 없습니다.</p>';
+                const lines = raw.split('\n');
+                // 구조 표식이 전혀 없는 짧은 해설은 문단만 정리
+                const structured = lines.some(l => /^\s*(정답\s*[:：]|\[[^\]]{2,20}\]|▶)/.test(l));
+                if (!structured) return `<div class="xp">${this.xpBlocks(lines)}</div>`;
+
+                const secs = [];
+                let cur = { kind: 'intro', name: '', lines: [] };
+                secs.push(cur);
+                let answer = '';
+                lines.forEach(l => {
+                    const t = l.trim();
+                    let m = t.match(/^정답\s*[:：]\s*(.*)$/);
+                    if (m && !answer) { answer = m[1]; return; }
+                    m = t.match(/^\[([^\]]{2,20})\]\s*(.*)$/);
+                    if (m) {
+                        cur = { kind: 'sec', name: m[1].trim(), lines: m[2] ? [m[2]] : [] };
+                        secs.push(cur);
+                        return;
+                    }
+                    m = t.match(/^▶\s*(.*)$/);
+                    if (m) {
+                        cur = { kind: 'topic', name: m[1].trim(), lines: [] };
+                        secs.push(cur);
+                        return;
+                    }
+                    cur.lines.push(l);
+                });
+
+                const META = /출제|근거|출처|야베런/;
+                const classify = (name) => {
+                    if (/보기/.test(name)) return ['options', '🔍 보기 분석', 1];
+                    if (/핵심 개념|개념/.test(name)) return ['concept', '💡 핵심 개념', 2];
+                    if (/암기|포인트/.test(name)) return ['memo', '🧠 암기 포인트', 3];
+                    if (/모범답안/.test(name)) return ['model', '✍️ ' + name, 0];
+                    if (/검토|피드백/.test(name)) return ['review', '🧑‍🏫 ' + name, 4];
+                    return ['plain', '📌 ' + name, 5];
+                };
+                const cards = [];
+                const metas = [];
+                const topics = [];
+                let intro = '';
+                secs.forEach(sec => {
+                    const hasBody = sec.lines.some(l => l.trim());
+                    if (sec.kind === 'intro') { if (hasBody) intro = this.xpBlocks(sec.lines); return; }
+                    if (sec.kind === 'topic') { if (hasBody) topics.push(sec); return; }
+                    if (META.test(sec.name)) {
+                        const txt = sec.lines.map(x => x.trim()).filter(Boolean).join(' ');
+                        if (txt) metas.push(`<span><b>${this.escapeHtml(sec.name)}</b> · ${this.xpInline(txt)}</span>`);
+                        return;
+                    }
+                    if (!hasBody) return;
+                    const [cls, label, order] = classify(sec.name);
+                    cards.push({ order, html: `<div class="xp-card xp-c-${cls}"><div class="xp-card-h">${label}</div>${this.xpBlocks(sec.lines, { options: cls === 'options' })}</div>` });
+                });
+                cards.sort((a, b) => a.order - b.order);
+
+                let html = '';
+                if (answer) html += `<div class="xp-answer"><span class="xp-answer-label">정답</span><div>${this.xpInline(answer)}</div></div>`;
+                if (intro) html += `<div class="xp-card xp-c-plain">${intro}</div>`;
+                html += cards.map(c => c.html).join('');
+                if (!opts.hideTopic) {
+                    html += topics.map(tp => `<details class="xp-topic"><summary>📚 ${this.xpInline(tp.name || '주제 핵심 정리')} — 주제 전체 복습</summary><div class="xp-topic-body xp">${this.xpBlocks(tp.lines)}</div></details>`).join('');
+                }
+                if (metas.length) html += `<div class="xp-meta">${metas.join('')}</div>`;
+                return `<div class="xp">${html}</div>`;
+            },
+
+            // ================= [개념 보충 · 그림] =================
+            renderFigureHtml(id, opts) {
+                opts = opts || {};
+                const lib = window.HEM_FIGURES || {};
+                const f = lib[id];
+                if (!f) return '';
+                const tag = f.schematic ? '<span class="hf-tag">모식도</span>' : (f.kind === 'table' ? '<span class="hf-tag">표</span>' : (f.kind === 'chart' ? '<span class="hf-tag">그래프</span>' : '<span class="hf-tag">그림</span>'));
+                const icon = f.kind === 'table' ? '📋' : (f.kind === 'chart' ? '📈' : '🖼️');
+                const inner = `<div class="hf-body">${f.html}</div><p class="hf-cap">${this.xpInline(f.caption || '')}</p>`;
+                if (opts.collapsed) {
+                    return `<details class="hf-more"><summary>${icon} ${this.escapeHtml(f.title)} ${tag}</summary><figure class="hf-fig">${inner}</figure></details>`;
+                }
+                return `<figure class="hf-fig"><figcaption class="hf-fig-title">${icon} ${this.escapeHtml(f.title)} ${tag}</figcaption>${inner}</figure>`;
+            },
+
+            renderStudyExtrasHtml(s, opts) {
+                opts = opts || {};
+                const list = (items) => `<ul class="space-y-1">${items.map(x => `<li class="flex gap-1.5"><span class="shrink-0">•</span><span>${this.studyFmt(x)}</span></li>`).join('')}</ul>`;
+                const parts = [];
+                if (opts.withEasy && s.easy) parts.push(`<div class="st-easy"><p class="st-easy-h">🧠 쉽게 이해하기</p><p class="text-sky-950">${this.studyFmt(s.easy)}</p></div>`);
+                const figs = (s.figures || []).filter(id => window.HEM_FIGURES && window.HEM_FIGURES[id]);
+                figs.forEach((id, i) => parts.push(this.renderFigureHtml(id, { collapsed: opts.collapseAfterFirst && i > 0 })));
+                if ((s.notes23 || []).length) parts.push(`<div class="st-n23"><p class="st-n23-h">✍️ 23학번 필기 — 교수님이 수업에서 덧붙인 말</p><div class="text-indigo-950">${list(s.notes23)}</div></div>`);
+                if ((s.yama || []).length) parts.push(`<div class="st-yama"><p class="st-yama-h">📝 19·20학번 해설(야마)에서 보충</p><div class="text-slate-800">${list(s.yama)}</div></div>`);
+                return parts.join('');
+            },
+
+            // 해설 아래: 이 문제가 연결된 학습 모드 개념 섹션의 보충 설명·그림
+            renderRelatedStudyHtml(q) {
+                if (!q || !this.studyIndex) return '';
+                const hit = this.studyIndex[q.id];
+                if (!hit) return '';
+                const s = hit.section;
+                const body = this.renderStudyExtrasHtml(s, { withEasy: true, collapseAfterFirst: true });
+                if (!body) return '';
+                const nFig = (s.figures || []).filter(id => window.HEM_FIGURES && window.HEM_FIGURES[id]).length;
+                return `<details class="xp-related mt-3"${nFig ? ' open' : ''}><summary>🧭 개념 보충${nFig ? ` · 그림 ${nFig}개` : ''} — ${this.escapeHtml(s.title)}</summary><div class="xp-related-body text-xs sm:text-sm leading-relaxed">${body}</div></details>`;
             },
 
             cohortShort(c) {
@@ -2332,7 +2624,7 @@
                         <button type="button" onclick="app.revealStudyCard(this)" class="study-reveal-btn items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold bg-white border border-slate-300 hover:bg-slate-100 text-slate-700"><i class="ph-bold ph-eye"></i>정답·해설 보기</button>
                         <div class="study-expl space-y-1.5">
                             <p class="text-xs font-extrabold text-emerald-700">정답: ${esc(ansText)}</p>
-                            ${expl ? `<details ${answers.length ? '' : 'open'} class="rounded-lg bg-white border border-slate-200"><summary class="cursor-pointer select-none px-3 py-1.5 text-[11px] font-bold text-slate-600">해설 펼치기</summary><div class="px-3 pb-3 text-xs text-slate-700 leading-relaxed" style="white-space:pre-line">${esc(expl)}</div></details>` : ''}
+                            ${expl ? `<details ${answers.length ? '' : 'open'} class="rounded-lg bg-white border border-slate-200"><summary class="cursor-pointer select-none px-3 py-1.5 text-[11px] font-bold text-slate-600">해설 펼치기</summary><div class="px-3 pb-3 pt-1">${this.renderExplanationHtml(expl, { hideTopic: true })}</div></details>` : ''}
                         </div>
                     </div>`;
             },
@@ -2371,6 +2663,7 @@
                     <button type="button" onclick="app.scrollToStudySection('study-${esc(s.id)}')" class="text-left px-3 py-2 rounded-lg bg-white border border-slate-200 hover:border-brand-400 hover:bg-brand-50 transition-colors flex items-center gap-2">
                         <span class="w-5 h-5 shrink-0 rounded-full bg-indigo-600 text-white text-[10px] font-extrabold flex items-center justify-center">${i + 1}</span>
                         <span class="flex-1 text-xs font-bold text-slate-800">${esc(s.title)}</span>
+                        ${(s.figures || []).length ? `<span class="shrink-0 text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-sky-100 text-sky-800">그림 ${s.figures.length}</span>` : ''}
                         ${qCount(s) ? `<span class="shrink-0 text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-amber-100 text-amber-800">기출 ${qCount(s)}</span>` : ''}
                     </button>`).join('');
 
@@ -2383,7 +2676,9 @@
                             <h3 class="font-extrabold text-sm sm:text-base text-slate-900">${esc(s.title)}</h3>
                         </header>
                         <div class="p-4 sm:p-5 space-y-3 text-xs sm:text-sm text-slate-800 leading-relaxed">
+                            ${s.easy ? `<div class="st-easy"><p class="st-easy-h">🧠 쉽게 이해하기</p><p class="text-sky-950">${fmt(s.easy)}</p></div>` : ''}
                             ${list(s.body)}
+                            ${this.renderStudyExtrasHtml(s)}
                             ${(s.emphasis || []).length ? `<div class="rounded-xl border border-emerald-200 bg-emerald-50 p-3"><p class="text-xs font-extrabold text-emerald-800 mb-1">🟩 교수님 강조</p>${list(s.emphasis, 'text-emerald-900')}</div>` : ''}
                             ${(s.jokbo || []).length ? `<div class="rounded-xl border border-violet-200 bg-violet-50 p-3"><p class="text-xs font-extrabold text-violet-800 mb-1">🟪 족보 포인트</p>${list(s.jokbo, 'text-violet-900')}</div>` : ''}
                             ${s.tip ? `<div class="rounded-xl border border-amber-200 bg-amber-50 p-3"><p class="text-xs font-extrabold text-amber-800 mb-1">💡 암기 팁</p><p class="text-amber-900">${fmt(s.tip)}</p></div>` : ''}
@@ -2420,7 +2715,7 @@
                         <p class="text-[11px] font-bold text-slate-300">📖 학습 모드 · ${esc(this.selectedSubject)} · 기출 ${total}문항</p>
                         <h2 class="text-lg sm:text-xl font-extrabold">${esc(this.selectedTopic)}</h2>
                         ${t.flow ? `<div class="rounded-xl bg-white/10 p-3"><p class="text-[11px] font-extrabold text-teal-300 mb-1">🧭 공부 흐름</p><p class="text-xs sm:text-sm text-white/90 leading-relaxed">${fmt(t.flow)}</p></div>` : ''}
-                        <p class="text-[11px] text-slate-400">개념을 읽고 → 초록(교수님 강조)·보라(족보)를 외운 뒤 → 바로 아래 기출로 확인하세요. 정답이 초록색으로 표시됩니다.</p>
+                        <p class="text-[11px] text-slate-400">하늘색(쉽게 이해하기)·그림으로 큰 그림을 잡고 → 초록(교수님 강조)·남색(23 필기)·보라(족보)를 외운 뒤 → 바로 아래 기출로 확인하세요. 정답이 초록색으로 표시됩니다.</p>
                     </div>
                     ${sections.length ? `<div class="bg-slate-100 rounded-2xl p-3 sm:p-4"><p class="text-xs font-extrabold text-slate-600 mb-2">목차</p><div class="grid sm:grid-cols-2 gap-1.5">${toc}</div></div>` : ''}
                     ${secHtml}
@@ -3673,7 +3968,7 @@
                     resultBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold bg-rose-100 text-rose-800';
                 }
 
-                document.getElementById('qExplanationText').textContent = q.explanation;
+                document.getElementById('qExplanationText').innerHTML = this.renderExplanationHtml(q.explanation, { q }) + this.renderRelatedStudyHtml(q);
                 this.renderQuizPalette();
             },
 
