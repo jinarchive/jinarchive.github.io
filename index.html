@@ -83,6 +83,15 @@
         ::-webkit-scrollbar-thumb:hover {
             background: #94a3b8;
         }
+        /* 학습 모드 */
+        .study-opt { display:flex; gap:.5rem; align-items:flex-start; padding:.45rem .7rem; border-radius:.6rem; border:1px solid #e2e8f0; background:#fff; }
+        .study-opt-correct { border-color:#34d399; background:#ecfdf5; font-weight:700; color:#065f46; }
+        .study-opt-correct .study-opt-mark::after { content:' ✓'; }
+        .study-hide .study-card:not(.revealed) .study-opt-correct { border-color:#e2e8f0; background:#fff; font-weight:400; color:inherit; }
+        .study-hide .study-card:not(.revealed) .study-opt-correct .study-opt-mark::after { content:''; }
+        .study-hide .study-card:not(.revealed) .study-expl { display:none; }
+        .study-card .study-reveal-btn { display:none; }
+        .study-hide .study-card:not(.revealed) .study-reveal-btn { display:inline-flex; }
     </style>
 </head>
 <body class="min-h-screen flex flex-col selection:bg-brand-500 selection:text-white">
@@ -298,6 +307,10 @@
                     </summary>
                     <div id="topicNotesBody" class="px-4 pb-4 text-xs sm:text-sm text-slate-800 leading-relaxed whitespace-pre-line" style="white-space: pre-line;"></div>
                 </details>
+                <button id="studyModeLauncher" type="button" onclick="app.openStudyMode()" class="hidden w-full p-4 rounded-xl bg-gradient-to-r from-indigo-600 to-teal-600 hover:from-indigo-500 hover:to-teal-500 text-white text-left shadow-sm transition-all">
+                    <div class="flex items-center gap-2 text-sm sm:text-base font-extrabold"><i class="ph-bold ph-book-open-user text-xl"></i>📖 학습 모드로 공부하기</div>
+                    <p id="studyModeLauncherDesc" class="text-[11px] sm:text-xs font-semibold text-white/80 mt-1">개념 → 교수님 강조 → 족보 → 실제 기출(정답 공개)을 한 화면에서</p>
+                </button>
             </div>
 
             <!-- 5. 선택된 세트 & 풀이 모드 -->
@@ -480,6 +493,24 @@
                 </div>
             </div>
 
+        </section>
+
+        <!-- ======================================================================= -->
+        <!-- [VIEW 2-1] 학습 모드 (개념 + 기출 한 화면) -->
+        <!-- ======================================================================= -->
+        <section id="studyView" class="hidden space-y-4 fade-in">
+            <div class="sticky top-0 z-20 -mx-1 px-1 py-2 bg-slate-50/95 backdrop-blur flex flex-wrap items-center justify-between gap-2">
+                <button onclick="app.exitStudyMode()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 transition-colors">
+                    <i class="ph-bold ph-arrow-left"></i> 목록으로
+                </button>
+                <div class="flex items-center gap-2">
+                    <button id="studyHideToggle" onclick="app.toggleStudyHideAnswers()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 transition-colors"></button>
+                    <button onclick="app.startStudyQuiz()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-extrabold bg-brand-600 hover:bg-brand-500 text-white transition-colors">
+                        <i class="ph-bold ph-play-circle"></i> 이 주제 바로 풀어보기
+                    </button>
+                </div>
+            </div>
+            <div id="studyContent" class="space-y-4"></div>
         </section>
 
     </main>
@@ -1343,7 +1374,7 @@
                 this.ensureDefaultHierarchySelection();
                 this.bindKeyboardEvents();
                 this.renderAll();
-                this.loadTopicNotes().then(() => this.renderTopicNotesPanel());
+                Promise.all([this.loadTopicNotes(), this.loadStudyData()]).then(() => this.renderTopicNotesPanel());
                 if (this.currentUser && this.currentUser.isAdmin) {
                     this.switchMainTab('ADMIN');
                 }
@@ -2165,6 +2196,8 @@
             renderTopicNotesPanel() {
                 const panel = document.getElementById('topicNotesPanel');
                 if (!panel) return;
+                const launcher = document.getElementById('studyModeLauncher');
+                if (launcher) launcher.classList.toggle('hidden', !this.getStudyTopic());
                 const notes = (this.topicNotes[this.selectedSubject] || {})[this.selectedTopic];
                 if (this.viewMode !== 'TOPIC' || !notes) {
                     panel.classList.add('hidden');
@@ -2178,6 +2211,222 @@
                 document.getElementById('topicNotesTitle').textContent = `📘 개념 정리 — ${this.selectedTopic}`;
                 document.getElementById('topicNotesBody').textContent = notes;
             },
+
+            // ================= [학습 모드] 개념 + 교수님 강조 + 족보 + 실제 기출(정답 공개) =================
+            // 저장소 data/*_study.json (과목별). 주제별 보기에서 해당 주제에 학습 데이터가 있으면 버튼이 보임
+            studyData: {},
+            studyHideAnswers: false,
+            async loadStudyData() {
+                const files = ['data/hematology_study.json'];
+                for (const f of files) {
+                    try {
+                        const res = await fetch(f, { cache: 'no-cache' });
+                        if (!res.ok) continue;
+                        const d = await res.json();
+                        if (d && d.subject && d.topics) this.studyData[d.subject] = d;
+                    } catch (e) { /* 학습 데이터가 없어도 앱은 정상 동작 */ }
+                }
+                try { this.studyHideAnswers = localStorage.getItem('jin_study_hide') === '1'; } catch (e) {}
+            },
+
+            getStudyTopic() {
+                if (this.viewMode !== 'TOPIC') return null;
+                const d = this.studyData[this.selectedSubject];
+                return (d && d.topics && d.topics[this.selectedTopic]) || null;
+            },
+
+            openStudyMode() {
+                const t = this.getStudyTopic();
+                if (!t) { this.showToast('이 주제는 아직 학습 자료가 없습니다.', 'info'); return; }
+                this.setViewVisible('userDashboardView', false);
+                this.setViewVisible('adminPageView', false);
+                this.setViewVisible('quizSolveView', false);
+                this.setViewVisible('studyView', true);
+                this.renderStudyView();
+                window.scrollTo({ top: 0, behavior: 'auto' });
+            },
+
+            exitStudyMode() {
+                this.setViewVisible('studyView', false);
+                this.setViewVisible('userDashboardView', true);
+                this.renderUserDashboard();
+                window.scrollTo({ top: 0, behavior: 'auto' });
+            },
+
+            startStudyQuiz() {
+                this.startFilteredQuiz('ALL');
+            },
+
+            startStudyQuizFrom(qId) {
+                this.startQuizFromSpecificQuestion(qId);
+            },
+
+            toggleStudyHideAnswers() {
+                this.studyHideAnswers = !this.studyHideAnswers;
+                try { localStorage.setItem('jin_study_hide', this.studyHideAnswers ? '1' : '0'); } catch (e) {}
+                document.querySelectorAll('#studyContent .study-card.revealed').forEach(el => el.classList.remove('revealed'));
+                this.applyStudyHideState();
+            },
+
+            applyStudyHideState() {
+                const content = document.getElementById('studyContent');
+                if (content) content.classList.toggle('study-hide', this.studyHideAnswers);
+                const btn = document.getElementById('studyHideToggle');
+                if (btn) btn.innerHTML = this.studyHideAnswers
+                    ? '<i class="ph-bold ph-eye"></i> 정답 보이기'
+                    : '<i class="ph-bold ph-eye-slash"></i> 정답 가리기';
+            },
+
+            revealStudyCard(btn) {
+                const card = btn.closest('.study-card');
+                if (card) card.classList.add('revealed');
+            },
+
+            scrollToStudySection(id) {
+                const el = document.getElementById(id);
+                if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            },
+
+            // **굵게** 만 지원하는 간단한 서식 (먼저 이스케이프)
+            studyFmt(text) {
+                return this.escapeHtml(text || '').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+            },
+
+            cohortShort(c) {
+                const m = String(c || '').match(/(\d{2})\s*학번/);
+                return m ? m[1] : String(c || '').replace(/\s*기출$/, '');
+            },
+
+            renderStudyQuestionCard(q, extraHead) {
+                const esc = (v) => this.escapeHtml(v);
+                const answers = getAnswerList(q);
+                const opts = Array.isArray(q.options) ? q.options : [];
+                const p = this.getQuestionProgress(q.id) || {};
+                const status = p.solved ? (p.isCorrect ? '<span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700">맞힘</span>' : '<span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-rose-50 text-rose-700">틀림</span>') : '';
+                const imgs = (Array.isArray(q.images) ? q.images : []).map(src =>
+                    `<img src="${esc(src)}" alt="문제 사진" loading="lazy" class="max-h-[320px] max-w-full w-auto object-contain rounded-lg border border-slate-200">`).join('');
+                const optHtml = opts.map((o, i) => {
+                    const n = i + 1;
+                    const ok = answers.includes(n);
+                    return `<li class="study-opt ${ok ? 'study-opt-correct' : ''}"><span class="study-opt-mark shrink-0 font-bold text-slate-500">${n}.</span><span class="flex-1">${esc(o)}</span></li>`;
+                }).join('');
+                const ansText = answers.length ? formatAnswerNums(answers) : '주관식';
+                const expl = (q.explanation || '').trim();
+                return `
+                    <div class="study-card rounded-xl border border-slate-200 bg-slate-50/60 p-3 sm:p-4 space-y-2.5">
+                        <div class="flex flex-wrap items-center gap-1.5">
+                            <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-amber-50 text-amber-800">${esc(q.cohort)}</span>
+                            ${extraHead || ''}
+                            ${status}
+                            <button type="button" onclick="app.startStudyQuizFrom('${esc(q.id)}')" class="ml-auto text-[11px] font-bold text-brand-600 hover:text-brand-800 inline-flex items-center gap-0.5"><i class="ph-bold ph-pencil-simple"></i>직접 풀기</button>
+                        </div>
+                        <p class="text-sm font-semibold text-slate-900 leading-relaxed" style="white-space:pre-line">${esc(q.question)}</p>
+                        ${imgs ? `<div class="flex flex-wrap gap-2">${imgs}</div>` : ''}
+                        ${opts.length ? `<ol class="space-y-1.5 text-xs sm:text-sm text-slate-800">${optHtml}</ol>` : ''}
+                        <button type="button" onclick="app.revealStudyCard(this)" class="study-reveal-btn items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold bg-white border border-slate-300 hover:bg-slate-100 text-slate-700"><i class="ph-bold ph-eye"></i>정답·해설 보기</button>
+                        <div class="study-expl space-y-1.5">
+                            <p class="text-xs font-extrabold text-emerald-700">정답: ${esc(ansText)}</p>
+                            ${expl ? `<details class="rounded-lg bg-white border border-slate-200"><summary class="cursor-pointer select-none px-3 py-1.5 text-[11px] font-bold text-slate-600">해설 펼치기</summary><div class="px-3 pb-3 text-xs text-slate-700 leading-relaxed" style="white-space:pre-line">${esc(expl)}</div></details>` : ''}
+                        </div>
+                    </div>`;
+            },
+
+            renderStudyGroups(groups) {
+                const byId = new Map(this.questions.map(q => [q.id, q]));
+                return (groups || []).map(ids => {
+                    const qs = ids.map(id => byId.get(id)).filter(Boolean);
+                    if (!qs.length) return '';
+                    const first = qs[0];
+                    if (qs.length === 1) return this.renderStudyQuestionCard(first);
+                    const cohorts = [...new Set(qs.map(q => this.cohortShort(q.cohort)))];
+                    const badge = `<span class="text-[11px] font-extrabold px-2 py-0.5 rounded bg-rose-100 text-rose-700">🔁 ${qs.length}회 출제 · ${this.escapeHtml(cohorts.join(', '))}</span>`;
+                    const rest = qs.slice(1).map(q => this.renderStudyQuestionCard(q)).join('');
+                    return `<div class="space-y-2">
+                        ${this.renderStudyQuestionCard(first, badge)}
+                        <details class="ml-3 sm:ml-5 border-l-2 border-rose-200 pl-3">
+                            <summary class="cursor-pointer select-none text-[11px] font-bold text-rose-700 py-1">다른 학번에서 나온 같은 유형 ${qs.length - 1}문항 보기</summary>
+                            <div class="space-y-2 pt-1">${rest}</div>
+                        </details>
+                    </div>`;
+                }).join('');
+            },
+
+            renderStudyView() {
+                const t = this.getStudyTopic();
+                const box = document.getElementById('studyContent');
+                if (!t || !box) return;
+                const esc = (v) => this.escapeHtml(v);
+                const fmt = (v) => this.studyFmt(v);
+                const list = (items, cls) => (items || []).length ? `<ul class="space-y-1 ${cls || ''}">${items.map(x => `<li class="flex gap-1.5"><span class="shrink-0">•</span><span>${fmt(x)}</span></li>`).join('')}</ul>` : '';
+                const qCount = (s) => (s.questionGroups || []).reduce((a, g) => a + g.length, 0);
+                const sections = t.sections || [];
+
+                const toc = sections.map((s, i) => `
+                    <button type="button" onclick="app.scrollToStudySection('study-${esc(s.id)}')" class="text-left px-3 py-2 rounded-lg bg-white border border-slate-200 hover:border-brand-400 hover:bg-brand-50 transition-colors flex items-center gap-2">
+                        <span class="w-5 h-5 shrink-0 rounded-full bg-indigo-600 text-white text-[10px] font-extrabold flex items-center justify-center">${i + 1}</span>
+                        <span class="flex-1 text-xs font-bold text-slate-800">${esc(s.title)}</span>
+                        ${qCount(s) ? `<span class="shrink-0 text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-amber-100 text-amber-800">기출 ${qCount(s)}</span>` : ''}
+                    </button>`).join('');
+
+                const secHtml = sections.map((s, i) => {
+                    const n = qCount(s);
+                    return `
+                    <article id="study-${esc(s.id)}" class="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden scroll-mt-16">
+                        <header class="px-4 sm:px-5 py-3 border-b border-slate-200 bg-indigo-50/60 flex items-center gap-2">
+                            <span class="w-6 h-6 shrink-0 rounded-full bg-indigo-600 text-white text-xs font-extrabold flex items-center justify-center">${i + 1}</span>
+                            <h3 class="font-extrabold text-sm sm:text-base text-slate-900">${esc(s.title)}</h3>
+                        </header>
+                        <div class="p-4 sm:p-5 space-y-3 text-xs sm:text-sm text-slate-800 leading-relaxed">
+                            ${list(s.body)}
+                            ${(s.emphasis || []).length ? `<div class="rounded-xl border border-emerald-200 bg-emerald-50 p-3"><p class="text-xs font-extrabold text-emerald-800 mb-1">🟩 교수님 강조</p>${list(s.emphasis, 'text-emerald-900')}</div>` : ''}
+                            ${(s.jokbo || []).length ? `<div class="rounded-xl border border-violet-200 bg-violet-50 p-3"><p class="text-xs font-extrabold text-violet-800 mb-1">🟪 족보 포인트</p>${list(s.jokbo, 'text-violet-900')}</div>` : ''}
+                            ${s.tip ? `<div class="rounded-xl border border-amber-200 bg-amber-50 p-3"><p class="text-xs font-extrabold text-amber-800 mb-1">💡 암기 팁</p><p class="text-amber-900">${fmt(s.tip)}</p></div>` : ''}
+                            ${(s.traps || []).length ? `<div class="rounded-xl border border-rose-200 bg-rose-50 p-3"><p class="text-xs font-extrabold text-rose-800 mb-1">⚠️ 함정</p>${list(s.traps, 'text-rose-900')}</div>` : ''}
+                        </div>
+                        ${n ? `<div class="px-4 sm:px-5 pb-4 sm:pb-5 space-y-2.5">
+                            <p class="text-xs font-extrabold text-slate-600 flex items-center gap-1"><i class="ph-bold ph-exam"></i>이 개념으로 나온 기출 ${n}문항 <span class="font-semibold text-slate-400">(자주 나온 순)</span></p>
+                            ${this.renderStudyGroups(s.questionGroups)}
+                        </div>` : ''}
+                    </article>`;
+                }).join('');
+
+                const otherN = (t.otherQuestionGroups || []).reduce((a, g) => a + g.length, 0);
+                const other = otherN ? `
+                    <article class="bg-white rounded-2xl border border-slate-200 shadow-xs p-4 sm:p-5 space-y-2.5">
+                        <h3 class="font-extrabold text-sm sm:text-base text-slate-900">📎 기타 기출 ${otherN}문항</h3>
+                        ${this.renderStudyGroups(t.otherQuestionGroups)}
+                    </article>` : '';
+
+                const traps = (t.traps || []).length ? `
+                    <article class="bg-rose-50 rounded-2xl border border-rose-200 p-4 sm:p-5">
+                        <h3 class="font-extrabold text-sm sm:text-base text-rose-800 mb-2">⚠️ 이 주제의 함정 모음</h3>
+                        ${list(t.traps, 'text-xs sm:text-sm text-rose-900 leading-relaxed')}
+                    </article>` : '';
+                const check = (t.checklist || []).length ? `
+                    <article class="bg-white rounded-2xl border border-slate-200 shadow-xs p-4 sm:p-5">
+                        <h3 class="font-extrabold text-sm sm:text-base text-slate-900 mb-2">✅ 시험 전 체크리스트</h3>
+                        <ul class="space-y-1.5 text-xs sm:text-sm text-slate-800">${t.checklist.map(c => `<li><label class="flex gap-2 items-start cursor-pointer"><input type="checkbox" class="mt-0.5 accent-emerald-600"><span>${fmt(c)}</span></label></li>`).join('')}</ul>
+                    </article>` : '';
+
+                const total = this.getHierarchyFilteredQuestions().length;
+                box.innerHTML = `
+                    <div class="bg-slate-900 text-white rounded-2xl p-5 sm:p-6 shadow-md space-y-3">
+                        <p class="text-[11px] font-bold text-slate-300">📖 학습 모드 · ${esc(this.selectedSubject)} · 기출 ${total}문항</p>
+                        <h2 class="text-lg sm:text-xl font-extrabold">${esc(this.selectedTopic)}</h2>
+                        ${t.flow ? `<div class="rounded-xl bg-white/10 p-3"><p class="text-[11px] font-extrabold text-teal-300 mb-1">🧭 공부 흐름</p><p class="text-xs sm:text-sm text-white/90 leading-relaxed">${fmt(t.flow)}</p></div>` : ''}
+                        <p class="text-[11px] text-slate-400">개념을 읽고 → 초록(교수님 강조)·보라(족보)를 외운 뒤 → 바로 아래 기출로 확인하세요. 정답이 초록색으로 표시됩니다.</p>
+                    </div>
+                    ${sections.length ? `<div class="bg-slate-100 rounded-2xl p-3 sm:p-4"><p class="text-xs font-extrabold text-slate-600 mb-2">목차</p><div class="grid sm:grid-cols-2 gap-1.5">${toc}</div></div>` : ''}
+                    ${secHtml}
+                    ${other}
+                    ${traps}
+                    ${check}
+                    <button type="button" onclick="app.startStudyQuiz()" class="w-full p-4 rounded-2xl bg-brand-600 hover:bg-brand-500 text-white font-extrabold text-sm sm:text-base transition-colors flex items-center justify-center gap-2">
+                        <i class="ph-bold ph-play-circle text-xl"></i> 이제 이 주제 ${total}문항 직접 풀어보기
+                    </button>`;
+                this.applyStudyHideState();
+            },
+
 
             getHierarchyFilteredQuestions() {
                 return this.questions.filter(q => {
@@ -2347,6 +2596,7 @@
                 if (tab === 'ADMIN') {
                     this.setViewVisible('userDashboardView', false);
                     this.setViewVisible('quizSolveView', false);
+                    this.setViewVisible('studyView', false);
                     this.setViewVisible('adminPageView', true);
 
                     if (adminTabBtn && userTabBtn) {
@@ -2357,6 +2607,7 @@
                 } else {
                     this.setViewVisible('adminPageView', false);
                     this.setViewVisible('quizSolveView', false);
+                    this.setViewVisible('studyView', false);
                     this.setViewVisible('userDashboardView', true);
 
                     if (adminTabBtn && userTabBtn) {
@@ -3143,6 +3394,7 @@
             openQuizView() {
                 this.setViewVisible('userDashboardView', false);
                 this.setViewVisible('adminPageView', false);
+                this.setViewVisible('studyView', false);
                 this.setViewVisible('quizSolveView', true);
                 this.renderCurrentQuizQuestion();
                 window.scrollTo({ top: 0, behavior: 'smooth' });

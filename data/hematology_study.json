@@ -1,0 +1,5206 @@
+{
+ "subject": "혈액과 종양_혈액",
+ "version": 1,
+ "source": "교수님별 수업 요약본(이승신pf 임상·진단검사, 박무림pf, 최두영pf) + 녹음·족보 정리",
+ "topics": {
+  "이승신pf · 범혈구감소증·재생불량(무형성)빈혈": {
+   "flow": "혈구감소 만나면 → \"골수 문제냐, 골수 밖 문제냐\" → 골수 밖 원인 5묶음 배제 → 골수검사로 저세포성 확인(AA) → 중증도(SAA) → 지지요법 → 나이로 치료 결정(젊으면 이식, 고령이면 IST) → 감별(MDS·PNH·골수로성)",
+   "sections": [
+    {
+     "title": "혈구감소 접근법 — 골수 문제인가, 골수 밖 문제인가",
+     "body": [
+      "single cytopenia / bicytopenia / pancytopenia — 임상적으로는 호중구 감소(ANC <1,500)가 감염 위험이라 가장 중요",
+      "골수 밖 원인 5묶음: ① 약물·독성물질(항암제, 면역억제제, 술, 항균제) ② 감염(HIV, 간염, EBV, CMV, parvovirus B19, 패혈증) ③ 비장에 갇힘(간경화 등 비장비대) ④ 조혈 재료 부족(거대적모구빈혈) ⑤ 전신 자가면역(SLE)",
+      "비장절제 상태는 혈구감소 원인이 아님(오히려 혈소판↑)",
+      "골수 자체 질환: 골수부전 증후군(AA, MDS, PRCA) + 혈액암(급성백혈병)",
+      "기본 검사: CBC + 망상적혈구 + 일반화학 + 말초혈액도말(PBS) / ANA / LDH / 바이러스 표지자",
+      "골수검사 해야 할 때: PBS에 비정상 세포, LDH 상승, 병력으로 골수 외 원인이 설명 안 될 때",
+      "골수 cellularity ≈ 100 − 나이(%)"
+     ],
+     "emphasis": [
+      "호중구감소 환자의 levofloxacin 예방은 MDS뿐 아니라 AA 등 모든 호중구감소 환자에서 유효"
+     ],
+     "jokbo": [
+      "골수 외 혈구감소 원인: HIV, 패혈증, SLE, 거대적모구빈혈 — 비장절제 상태는 해당 없음"
+     ],
+     "tip": "골수 밖 원인 5묶음 = \"약·감·비·재·자\"(약물, 감염, 비장, 재료부족, 자가면역)",
+     "id": "s1",
+     "keywords": [
+      "범혈구감소",
+      "혈구감소",
+      "비장",
+      "골수 외",
+      "패혈증",
+      "SLE",
+      "HIV",
+      "비장절제",
+      "단일",
+      "두 계열",
+      "세 계열"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_13"
+      ],
+      [
+       "q_hem_old_17_s3"
+      ],
+      [
+       "q_hem_old_16_06"
+      ]
+     ]
+    },
+    {
+     "title": "재생불량빈혈(AA) 정의·병인·임상",
+     "body": [
+      "AA = 혈구 감소 + 저세포성 골수(지방으로 대체)",
+      "성인의 후천성 AA는 대부분(70~80%) 면역 매개 — 활성화된 세포독성 T세포(CD34+ 조혈모세포 공격). 근거: 항림프구글로불린(ATG) 후 회복",
+      "증상: 감소한 계열대로 — 빈혈(피로·호흡곤란), 호중구↓(감염), 혈소판↓(멍·잇몸출혈·코피·월경과다)",
+      "수치에 비해 멀쩡해 보임. 전신증상·체중감소·림프절비대·비장비대가 있으면 AA 아님 → 다른 원인 의심",
+      "혈액: MCV >100 흔함, 망상적혈구 감소, PBS에 세포가 적게 보임 / 미성숙 골수세포 → 백혈병·MDS, 유핵적혈구(nRBC) → 골수섬유화·골수로 의심",
+      "골수: 흡인이 잘 안되고 희석 → 생검(양측, 1cm 이상)으로 판정"
+     ],
+     "emphasis": [
+      "AA와 MDS는 CBC·PBS로 구별하기 어렵다. 고령일수록, MCV가 높을수록 MDS 가능성이 높다"
+     ],
+     "jokbo": [
+      "LDH가 오르지 않는 혈액질환 = 재생불량빈혈(철결핍빈혈도 해당)"
+     ],
+     "id": "s2",
+     "keywords": [
+      "재생불량",
+      "무형성",
+      "AA",
+      "저세포성",
+      "지방",
+      "T세포",
+      "면역",
+      "MCV",
+      "망상적혈구"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_aa_21_07"
+      ]
+     ]
+    },
+    {
+     "title": "AA 진단검사와 중증도(SAA)",
+     "body": [
+      "AA 진단에 필요한 검사: 양측 골수생검 / 저세포성 MDS 감별 위해 염색체검사(+체성변이 NGS) / PNH 감별 위해 유세포분석(AA 진단 시 routine) / EBV·HIV·간염 혈청검사 / 소아·해당 소견 성인은 germline gene panel",
+      "중증 AA(SAA) = 세 가지 중 두 가지 이상: ANC <500/μL, 혈소판 <20,000/μL, 망상적혈구 보정 <1%(절대수 <60,000)",
+      "예후: 망상적혈구 절대수 >25k, 림프구 >1k, PNH 클론 존재는 좋음 / ASXL1 변이, 짧은 텔로미어는 나쁨"
+     ],
+     "jokbo": [
+      "AA 진단 검사: 바이러스(EBV·간염), B12·엽산, 유세포분석(PNH), 골수검사 — haptoglobin은 불필요"
+     ],
+     "tip": "SAA = \"5·2·1\" → ANC 500, 혈소판 2만, 망상 1% 중 2개",
+     "id": "s3",
+     "keywords": [
+      "중증",
+      "SAA",
+      "ANC",
+      "500",
+      "20",
+      "000",
+      "망상적혈구",
+      "PNH",
+      "유세포",
+      "진단 검사",
+      "haptoglobin"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_aa_21_41"
+      ],
+      [
+       "q_hem_old_16_s3"
+      ]
+     ]
+    },
+    {
+     "title": "AA·MDS·급성백혈병 공통 지지요법",
+     "body": [
+      "호중구감소성 발열 → 배양 결과 기다리지 않고 즉시 항녹농균 경험적 항생제(piperacillin/tazobactam, cefepime, imipenem, meropenem) + 혈액·소변·객담 배양, 흉부 X선, galactomannan",
+      "카테터 감염, 피부·연조직 감염, 쇼크 → glycopeptide(vancomycin, teicoplanin) 추가",
+      "빈혈: 방사선 조사·백혈구 제거 적혈구로 Hb 7(심폐질환 있으면 9) 목표",
+      "잦은 수혈 → 이차성 혈색소증 → 철 킬레이트(deferoxamine, deferasirox), 평가는 ferritin",
+      "혈소판: 조사·필터 혈소판 또는 단일공여자 성분채집 혈소판으로 10,000/μL 이상 유지",
+      "aspirin과 NSAID는 피하고, 월경 억제에 경구피임약"
+     ],
+     "jokbo": [
+      "중증 AA 지지요법: 방사선 조사 + 백혈구 제거 혈액제제 / 예방적 혈소판 수혈 기준 1만 / 혈색소증은 ferritin / 해열에 NSAID 금기 / 발열 시 배양 기다리지 않고 즉시 항생제"
+     ],
+     "id": "s4",
+     "keywords": [
+      "지지요법",
+      "수혈",
+      "방사선 조사",
+      "백혈구 제거",
+      "혈소판 수혈",
+      "10",
+      "000",
+      "철 킬레이트",
+      "ferritin",
+      "NSAID",
+      "발열",
+      "항생제",
+      "levofloxacin"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_15",
+       "q_hem_aa_20_12",
+       "q_hem_aa_17_26"
+      ],
+      [
+       "q_hem_old_16_05"
+      ]
+     ]
+    },
+    {
+     "title": "AA 치료 — 젊으면 이식, 고령이면 IST",
+     "body": [
+      "근본 치료 = 조혈모세포이식 vs 면역억제치료(IST)",
+      "IST 표준 = ATG + cyclosporine A (+ eltrombopag) → 반응률 약 80%, 완전반응 50% 정도로 느리고 감량·중단 시 재발 잦음. 나중에 MDS(~15%), 급성백혈병, PNH 클론 확장 등 클론성 질환",
+      "ATG 투여 약 10일 뒤 독감 같은 증상·발진·관절통의 혈청병 → methylprednisolone 예방",
+      "이식과 IST 성적 비슷 → 젊고 HLA 일치 형제 공여자 있으면 이식, 고령이면 IST",
+      "기타: TPO 유사체(eltrombopag, romiplostim), 남성호르몬(oxymetholone)",
+      "순적혈구무형성증(PRCA): 적혈구계만 사라진 상태 → 스테로이드·cyclosporine 면역억제"
+     ],
+     "jokbo": [
+      "고령(61세, 67세) AA 1차 치료 = ATG + cyclosporine (+eltrombopag), 25세 젊은 환자 = HLA 일치 형제 이식"
+     ],
+     "tip": "나이로 가른다 — \"젊으면 형제 이식, 늙으면 ATG+CsA(+엘트롬보팩)\"",
+     "id": "s5",
+     "keywords": [
+      "ATG",
+      "cyclosporine",
+      "eltrombopag",
+      "이식",
+      "형제",
+      "HLA",
+      "IST",
+      "면역억제",
+      "고령",
+      "젊은",
+      "PRCA",
+      "순적혈구"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_14",
+       "q_hem_aa_21_34",
+       "q_hem_aa_20_10"
+      ],
+      [
+       "q_hem_aa_19_56"
+      ]
+     ]
+    },
+    {
+     "title": "골수로성 빈혈·백적모구증 / 약물 유발 혈구감소 / PNH",
+     "body": [
+      "골수로성 빈혈(myelophthisic): 골수가 다른 것으로 채워져 생긴 이차 골수섬유화 + 백적모구증(말초혈액에 nRBC·미성숙 골수구, 눈물방울적혈구)",
+      "원인: 고형암 침윤(유방, 폐, 전립선, 신경모세포종), 결핵, 진균, HIV, 사르코이드증, Gaucher병, 방사선, 다른 혈액질환(PV·ET 같은 MPN, 일차골수섬유증). 골수흡인이 dry tap",
+      "AA는 골수가 비어 있을 뿐 섬유화·침윤이 아니므로 백적모구증 원인이 아님",
+      "약물 유발 혈구감소: β-lactam(10일 이상 투여 후 서서히, 중단 시 재발 안 잦음), vancomycin(7일 이상, 20일 이후 호중구감소, 혈소판 평균 8일째 최저)"
+     ],
+     "jokbo": [
+      "백적모구증의 원인이 아닌 것 = 무형성빈혈 (일차골수섬유증·유방암·폐암·결핵은 원인)",
+      "PNH 가장 흔한 사망원인 = 혈전증 / PNH 치료 = 보체 C5 억제제 ravulizumab(eculizumab)"
+     ],
+     "id": "s6",
+     "keywords": [
+      "골수로",
+      "백적모구",
+      "leukoerythroblastosis",
+      "눈물방울",
+      "dry tap",
+      "결핵",
+      "유방암",
+      "폐암",
+      "섬유화",
+      "PNH",
+      "혈전",
+      "eculizumab",
+      "ravulizumab",
+      "약물",
+      "vancomycin"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_17"
+      ],
+      [
+       "q_hem_aa_19_55"
+      ]
+     ]
+    },
+    {
+     "title": "한 장 정리 — 범혈구감소 감별표",
+     "body": [
+      "AA: 골수 저세포성(지방) / MCV 높은 편 / LDH 정상 / PBS 세포가 적음",
+      "MDS: 골수 정상~과세포 / MCV 100~110 / LDH ± / PBS 이형성 호중구·혈소판, 일부 모세포",
+      "급성백혈병: 골수 모세포 ≥20% / MCV 다양 / LDH 상승 / PBS 모세포, Auer rod",
+      "거대적모구빈혈: 골수 과세포(무효조혈) / MCV >110 / LDH 크게 상승 / PBS 과분엽 호중구",
+      "골수로·PMF: 골수 섬유화, dry tap / MCV 다양 / LDH 상승 / PBS nRBC + 미성숙 골수구 + teardrop",
+      "PNH: 골수 다양 / MCV 정상~높음 / LDH 매우 상승 / Coombs 음성 용혈, CD55/59 결손"
+     ],
+     "id": "s7",
+     "keywords": [
+      "감별",
+      "범혈구감소",
+      "거대적모구",
+      "골수로",
+      "PNH",
+      "MDS",
+      "급성백혈병"
+     ],
+     "questionGroups": []
+    }
+   ],
+   "traps": [
+    "같은 AA 증례를 나이만 바꿔 출제(25세 이식 / 61·67세 IST) — 문제를 보면 먼저 나이에 동그라미",
+    "지지요법 문항은 선지 다섯 개가 매년 같은 틀(항생제 시기, 혈액제제 처리, 혈소판 기준 1만, ferritin, NSAID 금기) — 선지별 정답 문장을 외우면 AA·급성백혈병 어느 쪽으로 나와도 풀림",
+    "\"GVHD 예방 = 방사선 조사\", \"발열·동종면역 예방 = 백혈구 제거\"를 바꿔치기하는 함정",
+    "LDH 문항: 세포가 \"깨지는가\"로 판단. 정답은 늘 AA 또는 IDA",
+    "PNH 증례(아침 혈색소뇨 + Coombs 음성 용혈 + CD55/59 결손) → 치료는 C5 억제제 ravulizumab(eculizumab)"
+   ],
+   "checklist": [
+    "혈구감소: 골수냐 골수 밖이냐 — 약물·감염·비장비대·B12/엽산·SLE(비장절제는 아님)",
+    "중증 AA = ANC <500, 혈소판 <2만, 망상 <1% 중 2개 / 젊으면 형제 이식, 고령이면 ATG+CsA+eltrombopag",
+    "지지요법: 즉시 항녹농균 항생제, 조사·필터 혈액, 혈소판 1만(DIC 5만), ferritin, NSAID 금기, acetaminophen",
+    "백적모구증 = 골수 대체(PMF, 암, 결핵) — AA는 아님"
+   ]
+  },
+  "이승신pf · 골수형성이상증후군 (MDS)": {
+   "flow": "MDS = 골수부전 + AML 진행 위험 → 골수는 과세포성인데 말초는 감소(비효율적 조혈) → 클론·유전자(del5q, SF3B1 좋음 / TP53 나쁨) → 이형성 ≥10% → 분류는 흐름만(WHO 2022 유전이상 먼저) → IPSS-R/M 예후 → 저위험(빈혈 교정) vs 고위험(이식/HMA) → 전단계 CHIP·ICUS·CCUS",
+   "sections": [
+    {
+     "title": "MDS 정의·역학·원인",
+     "body": [
+      "MDS = 골수부전으로 생긴 혈구 감소 + AML로 진행할 높은 위험. 비효율적 조혈(ineffective hematopoiesis) → 골수엔 세포가 있는데 말초는 감소 → 골수는 AA와 달리 대개 정상~과세포성(저세포성 MDS는 약 20%)",
+      "생존이 수개월~10년 이상으로 매우 이질적(heterogeneous)",
+      "대부분 원인 미상 de novo MDS, 노화 과정. 평균 70세 이상, 남성↑",
+      "치료 관련 MDS: 항암치료 지연 독성 — alkylating agent 5~7년, topoisomerase 억제제 약 2년 뒤. de novo보다 예후 나쁨",
+      "AA·Fanconi 빈혈에서 전환, 젊은 환자 MDS는 선천성 골수부전 가능성"
+     ],
+     "emphasis": [
+      "MDS는 헤테로지니어스 — 1년 안에 사망하는 환자부터 10년 넘게 사는 환자까지 한 병명에 섞여 있다"
+     ],
+     "jokbo": [
+      "MDS 골수는 과세포성이 흔하다(말초는 혈구감소)"
+     ],
+     "id": "s1",
+     "keywords": [
+      "MDS",
+      "골수형성이상",
+      "무효조혈",
+      "과세포성",
+      "치료 관련",
+      "alkylating",
+      "topoisomerase",
+      "de novo",
+      "70세"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_mds_20_54"
+      ]
+     ]
+    },
+    {
+     "title": "병태생리 — 클론과 유전자",
+     "body": [
+      "약 50%에서 염색체 이상, 전위보다 수적 이상(결손)이 흔함: −7/del(7q), del(5q), i(17q), −13/del(13q), del(11q), del(12p)",
+      "7번 염색체 이상은 어디서든 예후가 나쁨. 11q23(MLL)은 topoisomerase II 억제제와, trisomy 8은 면역 매개 기전과 연관(일부에서 IST)",
+      "SF3B1 변이 = 환상철적모구(ring sideroblast)와 강하게 연관, 예후 좋음",
+      "EZH2, TP53, RUNX1, ASXL1 변이는 예후 나쁨"
+     ],
+     "emphasis": [
+      "7번 염색체 이상은 어디서든 예후 불량 / trisomy 8은 면역 기전 — 일부에서 IST"
+     ],
+     "jokbo": [
+      "TP53 biallelic/multi-hit = 예후 매우 나쁨(좋다는 선지는 오답) / del(5q) 단독 = 예후 좋음 / de novo가 치료 관련보다 예후 좋음",
+      "−Y는 좋은 예후, 11q23은 topoisomerase II 억제제와 연관"
+     ],
+     "tip": "좋은 3개 \"5q·SF3B1·−Y\", 나쁜 것 \"7번·TP53·복잡핵형\"",
+     "id": "s2",
+     "keywords": [
+      "del(5q)",
+      "5q",
+      "-7",
+      "7번",
+      "trisomy 8",
+      "11q23",
+      "SF3B1",
+      "환상철적모구",
+      "TP53",
+      "EZH2",
+      "RUNX1",
+      "ASXL1",
+      "염색체"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_mds_18_44"
+      ]
+     ]
+    },
+    {
+     "title": "임상·검사 소견과 이형성",
+     "body": [
+      "절반은 무증상, 증상은 혈구 감소 합병증(특히 ANC <200이면 패혈증)",
+      "빈혈 단독 또는 두·세 계열 감소, 일부 아형에서 말초 모세포. 경도 대구성(MCV 100~110)",
+      "호중구: 과립·분엽 저하(pseudo-Pelger), Döhle body / 골수: 적혈구계 이형성(핵 변화, 환상철적모구), 거핵구 이형성(핵 수 감소)",
+      "한 계열 세포의 10% 이상이 이형성이면 그 계열 이형성 있음",
+      "이형성 자체는 악성 증거가 아님 → B12·엽산·구리 결핍, 바이러스 감염, 중금속, 과음, 약물(항암제, cotrimoxazole, tacrolimus, valproic acid, ganciclovir, G-CSF), HIV·parvovirus B19 먼저 배제"
+     ],
+     "emphasis": [
+      "CBC·PBS로 AA와 구별 불가. 원인불명 혈구감소 + MCV 상승 + 고령이면 MDS를 의심하고 골수검사",
+      "골수검사 시 염색체검사와 NGS는 반드시 함께 — 그래야 예후를 정확히 예측"
+     ],
+     "id": "s3",
+     "keywords": [
+      "대구성",
+      "MCV",
+      "pseudo-Pelger",
+      "과립 저하",
+      "이형성",
+      "10%",
+      "B12",
+      "엽산",
+      "구리",
+      "환상철적모구",
+      "골수검사",
+      "NGS"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_mds_19_66"
+      ]
+     ]
+    },
+    {
+     "title": "분류와 예후(IPSS-R/M)",
+     "body": [
+      "분류는 외우지 말고 흐름만: 과거 형태(이형성 계열 수, 환상철적모구, 모세포) → 지금(WHO 2022)은 유전 이상으로 정의하는 MDS를 먼저 떼어냄: MDS with low blasts and isolated del(5q), MDS with low blasts and SF3B1, MDS with biallelic TP53 inactivation → 나머지는 형태로 MDS-LB, MDS-h(저세포), MDS-IB1/IB2(모세포 증가), MDS-f(섬유화)",
+      "예후 모델: IPSS(1997) → IPSS-R(2012, 핵형 5군·모세포·Hb·혈소판·ANC, 임상에서 가장 많이 씀) → IPSS-M(2022, 유전자 변이 추가)",
+      "핵형 good: 정상, −Y, del(5q), del(20q) / poor: −7, 복잡핵형"
+     ],
+     "emphasis": [
+      "분류는 외울 것 없다, 분류법이 이렇게 바뀌어 왔다는 흐름만 이해"
+     ],
+     "id": "s4",
+     "keywords": [
+      "WHO",
+      "분류",
+      "IPSS",
+      "IPSS-R",
+      "IPSS-M",
+      "예후",
+      "모세포",
+      "핵형"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_21"
+      ],
+      [
+       "q_hem_mds_16_59"
+      ],
+      [
+       "q_hem_mds_16_07"
+      ]
+     ]
+    },
+    {
+     "title": "MDS 치료 — 저위험 vs 고위험",
+     "body": [
+      "저위험: 목표 = 혈구감소(주로 빈혈) 교정, 삶의 질. 수혈 + 철 킬레이트 / ESA(darbepoetin α) — EPO 낮은 빈혈 / del(5q) → lenalidomide / SF3B1(환상철적모구) → luspatercept / 저세포성·HLA-DR15·젊은(<60) → ATG+CsA / TPO 작용제 / 반복 감염 시 G-CSF",
+      "고위험: 목표 = 생존 연장·완치. 동종 조혈모세포이식 = 유일한 완치(70세 미만) / 이식 불가 시 HMA(azacitidine, decitabine) / 임상시험",
+      "HMA = 탈메틸화로 유전자 발현 회복 → 혈구 수·생존 개선, AML 진행 늦춤. 부작용 골수억제",
+      "저위험군에 이식이나 HMA를 일괄 투여하지 않음"
+     ],
+     "emphasis": [
+      "치료는 저위험/고위험 두 가지로 나뉜다. 저위험은 주로 빈혈 교정(ESA, 철 킬레이트), 고위험은 이식 — 이식 못 하면 azacitidine·decitabine",
+      "del(5q) = lenalidomide(보험 됨), SF3B1 = luspatercept(고가). 저위험 환자에게 이식은 절대 안 된다"
+     ],
+     "jokbo": [
+      "환상철적모구 25% + 대구성 빈혈 + 모세포 거의 없음 = SF3B1 변이 / 저위험 환상철적모구 빈혈 = luspatercept(GDF-11 등 억제)",
+      "del(5q) = lenalidomide (7번 이상 아님) / EPO 낮은 고령 빈혈 = EPO 제제 / 저위험군도 지지요법(수혈·darbepoetin) 가능",
+      "IST 대상은 \"고령\"이 아니라 젊고 저위험·저세포성 / 이식은 고위험에서 동종 이식(자가 이식 아님)"
+     ],
+     "tip": "\"5q엔 레날리도마이드, 고리(ring)엔 루스파터셉트\" — 저위험은 빈혈 교정, 고위험은 이식 or HMA(아자·데시)",
+     "id": "s5",
+     "keywords": [
+      "저위험",
+      "고위험",
+      "lenalidomide",
+      "luspatercept",
+      "ESA",
+      "EPO",
+      "azacitidine",
+      "decitabine",
+      "HMA",
+      "이식",
+      "ATG"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_mds_21_56",
+       "q_hem_mds_20_55",
+       "q_hem_mds_16_60"
+      ],
+      [
+       "q_hem_22_22"
+      ],
+      [
+       "q_hem_mds_19_69"
+      ],
+      [
+       "q_hem_mds_18_45"
+      ],
+      [
+       "q_hem_mds_17_10"
+      ],
+      [
+       "q_hem_co_17_70"
+      ]
+     ]
+    },
+    {
+     "title": "MDS 전단계 — CHIP·ICUS·CCUS",
+     "body": [
+      "CHIP: 클론 변이 O, 혈구감소 X, 이형성 X — 나이와 함께 증가, 혈액암 위험 + 심혈관질환 위험 증가(염증 매개). DNMT3A, TET2, ASXL1",
+      "ICUS: 클론 X, 혈구감소 O, 이형성 X — 원인불명 혈구감소",
+      "CCUS: 클론 O, 혈구감소 O, 이형성 X — MDS 진행 위험이 ICUS·CHIP보다 10배 이상"
+     ],
+     "emphasis": [
+      "CHIP은 나이에 따라 증가하고 심혈관질환과 연결된다는 점이 중요"
+     ],
+     "jokbo": [
+      "CHIP의 full name = clonal hematopoiesis of indeterminate potential (DNMT3A, TET2; AML·심혈관질환 위험)"
+     ],
+     "tip": "이름 그대로 — I(idiopathic)=클론 없음, C(clonal)=클론 있음, CHIP=혈구감소 없음",
+     "id": "s6",
+     "keywords": [
+      "CHIP",
+      "ICUS",
+      "CCUS",
+      "DNMT3A",
+      "TET2",
+      "ASXL1",
+      "클론성",
+      "심혈관"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_s1"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "약제–대상 바꿔치기가 핵심 함정: lenalidomide ↔ luspatercept, 5q ↔ 7번, 동종 ↔ 자가, 젊은 ↔ 고령, 빈혈 ↔ 혈소판감소",
+    "\"예후 좋은 것\" 세트(del5q, SF3B1, −Y, de novo)와 \"나쁜 것\" 세트(TP53, −7, 복잡핵형, 치료관련)를 한 묶음으로",
+    "주관식은 용어 full name(CHIP)처럼 영어 철자를 요구 — clonal hematopoiesis of indeterminate potential",
+    "고령 + 대구성 빈혈 + 모세포 거의 없음 + 환상철적모구 25% = MDS with low blasts and SF3B1 → luspatercept"
+   ],
+   "checklist": [
+    "MDS: 과세포성 골수, del(5q)=lenalidomide, SF3B1=luspatercept, TP53 biallelic 최악, 고위험만 동종이식/HMA",
+    "CHIP = clonal hematopoiesis of indeterminate potential(DNMT3A, TET2) — AML·심혈관 위험"
+   ]
+  },
+  "이승신pf · 골수증식종양 (MPN: PV·ET·PMF)": {
+   "flow": "혈구 증가 → 먼저 반응성(이차성) 배제 → 설명 안 되면 MPN → 드라이버(JAK2·CALR·MPL) → PV(Hb↑, EPO↓) / ET(혈소판↑, 반응성 배제) / PMF(비장 가장 큼, 눈물방울·백적모구) → 치료는 위험도(고령·혈전력)로",
+   "sections": [
+    {
+     "title": "MPN 개념과 드라이버 변이",
+     "body": [
+      "MPN = 의미 있는 이형성 없이 적혈구·백혈구·혈소판 중 하나 이상이 과다 생산되는 클론성 질환(이형성까지 있으면 MDS/MPN). 대부분 만성, 건강검진에서 우연히 발견, 일부 골수섬유증·급성백혈병 진행",
+      "혈구 증가를 만나면 먼저 반응성(이차성) 원인을 찾고, 설명 안 될 때 MPN",
+      "배울 것: CML(BCR::ABL1, 따로 배움)과 BCR::ABL1 음성인 PV·ET·PMF",
+      "JAK2 V617F(9번 염색체, 617번 valine→phenylalanine), CALR, MPL(TPO 수용체) → 외부 자극 없이 JAK-STAT 신호 상시 활성 → JAK 억제제 ruxolitinib은 MPN 전반에 사용",
+      "드라이버 빈도: PV = JAK2 V617F 90% 이상(나머지 exon 12, CALR·MPL 거의 없음) / ET = JAK2 50%, CALR 30%, MPL 8%, 삼중음성 / PMF = JAK2, CALR, MPL, 삼중음성"
+     ],
+     "emphasis": [
+      "혈구가 증가하면 무조건 MPN이 아니라 이차 원인(반응성)이 훨씬 많다 — 차트 리뷰로 원인부터 찾는다"
+     ],
+     "jokbo": [
+      "JAK2 V617F가 가장 흔한 MPN = PV / JAK2 V617F 동형접합은 PV에 흔함 / ET·PMF에서도 가장 흔한 변이는 JAK2",
+      "ET에서 JAK2 V617F가 있으면 혈전 위험 증가 / PMF에서 CALR 결손(type 1)은 상대적으로 예후 좋음",
+      "JAK2 exon 12 변이는 PV(PMF의 4%는 MPL)"
+     ],
+     "id": "s1",
+     "keywords": [
+      "MPN",
+      "JAK2",
+      "V617F",
+      "CALR",
+      "MPL",
+      "JAK-STAT",
+      "ruxolitinib",
+      "exon 12",
+      "반응성"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_23"
+      ],
+      [
+       "q_hem_mpn_20_56"
+      ],
+      [
+       "q_hem_mpn_19_12"
+      ],
+      [
+       "q_hem_mpn_18_55"
+      ],
+      [
+       "q_hem_mpn_17_09"
+      ],
+      [
+       "q_hem_mpn_x_26"
+      ]
+     ]
+    },
+    {
+     "title": "진성적혈구증가증(PV)",
+     "body": [
+      "MPN 중 가장 흔함. Hb 높다고 모두 PV 아님 — 반응성이 훨씬 많음",
+      "상대적 증가(혈장량 감소: 탈수·설사·이뇨제·과음·흡연) vs 실제 증가(만성 저산소증: COPD·수면무호흡·고지대 / EPO 증가: 신장질환·EPO 분비 종양 / 약물: 남성호르몬, SGLT2 억제제) 먼저 배제",
+      "진단 핵심 = EPO 낮음 + JAK2 양성. major: Hb 기준, 골수 3계열 증식(panmyelosis), JAK2 변이 / minor: EPO 저하",
+      "철이 고갈되면 소구성 적혈구증가증(MCV 60~70대인데 RBC 700~800만) → PV에 거의 특이적",
+      "증상: 샤워 후 가려움증(aquagenic pruritus), 동·정맥 혈전(뇌·심장·장간막, Budd-Chiari 같은 특이 부위 → PV 의심), 홍색사지통증, 수축기 고혈압",
+      "치료 목표 Hct <45% / 모든 환자: 저용량 aspirin + 사혈 / 고위험(60세 이상 또는 혈전 병력): 세포감소 치료 hydroxyurea(또는 peg-IFN-α) / 가려움: 항히스타민, ruxolitinib 등"
+     ],
+     "emphasis": [
+      "PV는 Hb만이 아니라 백혈구·혈소판도 오를 수 있다. 혈소판 증가 환자도 PV가 아닌지 CBC를 잘 봐야",
+      "PV 진단 핵심 = EPO 낮음 + JAK2 양성. SGLT2 억제제·남성호르몬·흡연·음주·수면무호흡도 물어본다",
+      "소구성 적혈구증가증(MCV 낮은데 RBC 많음)은 PV에 거의 특이적",
+      "설명 안 되는 특이 부위 혈전(Budd-Chiari)이면 PV를 원인으로 생각",
+      "고위험 = 고령, 혈전 병력 중 하나라도 있으면 무조건 고위험 / PV 치료 골자 = aspirin + 사혈(저위험), + hydroxyurea(고위험)"
+     ],
+     "jokbo": [
+      "수인성 가려움증 = PV 특징 / ET 혈소판 100만↑이면 출혈 위험 증가 / 동·정맥 혈전 모두 흔함",
+      "71세 PV(Hct 56%) 치료로 가장 먼저 = 사혈 (고령이므로 hydroxyurea도 병행 대상)"
+     ],
+     "tip": "PV 진단 \"EPO↓ + JAK2+\", 치료 \"모두 아스피린+사혈, 60세↑·혈전력 → +HU\"",
+     "id": "s2",
+     "keywords": [
+      "PV",
+      "진성적혈구",
+      "EPO",
+      "적혈구증가",
+      "Hct",
+      "사혈",
+      "aspirin",
+      "hydroxyurea",
+      "수인성 가려움",
+      "소구성",
+      "Budd-Chiari",
+      "SGLT2"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_mpn_20_57"
+      ],
+      [
+       "q_hem_mpn_17_07"
+      ],
+      [
+       "q_hem_mpn_16s_58"
+      ]
+     ]
+    },
+    {
+     "title": "본태성 혈소판증가증(ET)",
+     "body": [
+      "혈소판 오르면 반응성부터: 철결핍빈혈, 수술 후(염증 자극으로 점차 상승), 반동(항암치료 후, 금주 후), 비장절제 후, 감염, 염증, 암. CML, MDS with del(5q), MDS/MPN-RS-T도 혈소판 상승 가능",
+      "간경화는 비장에 갇혀 오히려 혈소판 감소",
+      "WHO 진단 major: ① 혈소판 ≥450,000 ② 골수에서 크고 성숙한 거핵구 증식 ③ CML·PV·PMF·MDS 기준 불충족 ④ JAK2·CALR·MPL 변이",
+      "혈전(홍색사지통증, 눈 편두통, TIA)과 출혈 모두. 혈소판 100만 이상이면 후천성 vWD로 출혈 위험 → aspirin 금기",
+      "가성 고칼륨혈증(활성 혈소판이 칼륨 내놓음) — 교정 불필요",
+      "치료: aspirin 기본, 고위험군 hydroxyurea 또는 anagrelide(혈소판만 선택적으로 낮춤). 사혈은 안 함"
+     ],
+     "emphasis": [
+      "반응성 혈소판증가: IDA, 수술 후, 항암·금주 후 반동, 비장절제, 감염, 암, IBD",
+      "비장비대는 PMF > PV > ET. ET인데 비장이 크면 ET가 아닐 수 있다"
+     ],
+     "jokbo": [
+      "이차성 혈소판증가증의 원인이 아닌 것 = 간경화 (고형암, 수술 후, 금주 후, IDA는 원인)"
+     ],
+     "id": "s3",
+     "keywords": [
+      "ET",
+      "본태성",
+      "혈소판증가",
+      "450",
+      "000",
+      "반응성 혈소판",
+      "철결핍",
+      "비장절제",
+      "후천성 vWD",
+      "anagrelide",
+      "가성 고칼륨"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_24"
+      ],
+      [
+       "q_hem_mpn_21_61"
+      ],
+      [
+       "q_hem_mpn_21_63"
+      ],
+      [
+       "q_hem_mpn_17_08"
+      ]
+     ]
+    },
+    {
+     "title": "일차골수섬유증(PMF)과 호산구증가증",
+     "body": [
+      "골수 섬유화로 조혈을 못 해 비장·간에서 골수외조혈 → 비장비대가 MPN 중 가장 심함(조기포만감). 피로·야간발한·체중감소 같은 전신증상이 PV·ET보다 많음",
+      "PBS: 눈물방울적혈구와 백적모구증, 골수흡인 dry tap",
+      "진단 major: 거핵구 증식·이형 + 망상섬유/교원섬유 grade 2~3, ET·PV·CML·MDS 기준 불충족, JAK2·CALR·MPL 또는 다른 클론 표지자 / minor: 빈혈, WBC ≥11,000, 촉지되는 비장, LDH 상승, 백적모구증",
+      "예후: 빈혈·혈소판감소 심하면 나쁨. ASXL1, EZH2, SRSF2, IDH1/2 변이는 조기 사망·전환 위험. 사망원인 1위는 백혈병 전환",
+      "치료: 빈혈에 EPO·danazol·스테로이드(±thalidomide), 비장비대·전신증상에 JAK2 억제제 ruxolitinib. 유일한 완치는 동종 이식",
+      "호산구증가증: 500/μL 이상. 먼저 기생충, 알레르기, 약물, 종양, 혈관염(EGPA) 같은 이차 원인. 치료는 대부분 스테로이드, 기생충은 albendazole·praziquantel, PDGFR 변이는 imatinib, 난치성은 mepolizumab(anti-IL-5)"
+     ],
+     "emphasis": [
+      "PMF는 PBS의 teardrop cell·백적모구증 + 비장비대로 의심, 전신증상이 많다",
+      "pre-PMF와 ET의 차이, 지연경과 그림은 시험에 내지 않는다"
+     ],
+     "jokbo": [
+      "PMF 비장비대 증상 = 조기포만감 / PMF 사망 원인 1위는 백혈병 전환",
+      "비장비대 타진법(앞겨드랑선 8~9번째 늑간, 흡기·호기) = Castell's method"
+     ],
+     "tip": "비장 크기 순서 \"PMF > PV > ET\"",
+     "id": "s4",
+     "keywords": [
+      "PMF",
+      "골수섬유",
+      "조기포만감",
+      "눈물방울",
+      "teardrop",
+      "백적모구",
+      "dry tap",
+      "비장비대",
+      "호산구",
+      "ruxolitinib",
+      "imatinib",
+      "mepolizumab"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_mpn_21_62"
+      ],
+      [
+       "q_hem_mpn_16_09"
+      ],
+      [
+       "q_hem_mpn_x_27"
+      ]
+     ]
+    },
+    {
+     "title": "한 장 정리 — 혈구 증가를 만났을 때",
+     "body": [
+      "순서: Hb·혈소판·백혈구 상승 → 이차 원인(약물·흡연·탈수·저산소·IDA·수술·염증·감염) 먼저 확인 → 없으면 JAK2·CALR·MPL + BCR::ABL1 + 골수검사",
+      "PV 저위험: aspirin + 사혈(Hct <45%) / PV 고위험(≥60세 or 혈전력): + hydroxyurea(또는 peg-IFN-α) / ET: aspirin(100만↑이면 금기) ± hydroxyurea/anagrelide, 사혈 없음 / PMF: ruxolitinib(비장·증상), 빈혈 대증, 젊은 고위험 동종이식"
+     ],
+     "id": "s5",
+     "keywords": [
+      "혈구 증가",
+      "치료 선택",
+      "이차 원인"
+     ],
+     "questionGroups": []
+    }
+   ],
+   "traps": [
+    "\"가장 흔한 변이\" 문항은 PV·ET·PMF 모두 JAK2가 답이라는 것을 기억하면 오답 선지가 바로 걸러짐",
+    "PMF = 비장비대 최대 = 조기포만감 / PV = 수인성 가려움 / ET = 100만↑ 출혈 — 질환별 대표 증상 하나씩",
+    "반응성 혈소판증가 목록은 수업 발언이 그대로 출제된 대표 사례. 감소시키는 것(간경화, 비장비대, 과음 중)과 반대로 헷갈리게 냄",
+    "71세 PV(Hct 56%): 가장 먼저 사혈, 고위험이라 hydroxyurea 병행(복수정답 가능성)"
+   ],
+   "checklist": [
+    "MPN: 모두 JAK2가 최다, PV는 90%↑ / PV = EPO↓ + JAK2, aspirin + 사혈(Hct <45%), 고위험 + hydroxyurea",
+    "반응성 혈소판증가: IDA, 수술 후, 금주·항암 후, 비장절제, 암 — 간경화는 감소",
+    "PMF: 최대 비장비대(조기포만감), teardrop, dry tap, ruxolitinib"
+   ]
+  },
+  "이승신pf · 급성백혈병 (AML·APL·ALL)·CBC 증례": {
+   "flow": "CBC로 눈치채기(감별계수 이상·단핵구로 찍힌 모세포) → PBS·LDH → 즉시 골수검사(면역표현형·염색체·분자) → AML 분류·예후(ELN) → APL은 즉시 ATRA → 지지요법·TLS → 치료(7+3, 고령 venetoclax+HMA, 공고 이식) → ALL(Ph·MRD·CNS)",
+   "sections": [
+    {
+     "title": "급성백혈병 정의와 CBC로 눈치채기",
+     "body": [
+      "급성백혈병 = 미성숙 혈구(모세포)의 통제되지 않는 빠른 클론성 증식으로 조혈이 망가진 상태. 골수 모세포 20% 이상이 기준이지만 절대적이지 않음 — AML 정의 유전이상이 있으면 20% 미만이어도 AML",
+      "AA·MDS와 달리 말초혈액에 암세포가 보이고, 진단 시부터 감염·종양용해·출혈 합병증. CBC만으로 AML과 ALL 구별 불가",
+      "CBC 핵심 = 비정상적인 백혈구 감별계수. 자동분석기가 모세포를 단핵구로 분류(크기·모양 비슷) → ① 감별계수 자체가 안 나옴 ② 현저한 단핵구 증가 ③ 백혈구 증가에 비해 심한 호중구 감소 ④ immature cell 분획 검출 = 단서",
+      "범혈구감소만 있고 감별계수가 정상이면 CBC만으로는 알 수 없음",
+      "증상: 빈혈·감염·출혈, 뼈 통증, 백혈구 극도로 높으면 백혈구정체(leukostasis)로 호흡곤란·폐출혈·어지럼·경련·뇌출혈. myeloid sarcoma(피부), 단핵구계·11q23 → 잇몸·피부·연조직 침윤",
+      "검사: 요산·LDH 상승, PT·aPTT 경도 연장, FDP·D-dimer 상승, 저섬유소원혈증(APL <100)",
+      "진단 순서: ① CBC 이상 → ② PBS·LDH(모세포 보이면) → ③ 즉시 골수검사 → ④ 모세포 %·면역표현형·염색체·분자검사"
+     ],
+     "emphasis": [
+      "수업 목표: 응급실에서 CBC만 보고 급성백혈병을 눈치챌 수 있어야 한다",
+      "CBC에서 디퍼렌셜을 꼭 봐라 — 단핵구로 찍힌 모세포, immature cell, 백혈구에 비해 너무 적은 호중구",
+      "범혈구감소만 있는 CBC는 그것만 보고 백혈병이라 하면 안 된다",
+      "20%는 알아야 하지만 절대적 기준은 아니다(정의 유전이상이 있으면 미만도 AML)"
+     ],
+     "jokbo": [
+      "CBC 중 급성백혈병 가능성 가장 낮은 것 = 감별계수 정상인 범혈구감소(25년), CML·CLL 양상의 CBC도 급성은 아님",
+      "LDH가 오르지 않는 질환 = 철결핍빈혈·무형성빈혈 (급성백혈병, CML, 거대적모구빈혈, 용혈, PNH는 상승)"
+     ],
+     "tip": "CBC 단서 4개 \"디퍼 안 나옴 · 단핵구 폭증 · 호중구만 바닥 · immature 분획\"",
+     "id": "s1",
+     "keywords": [
+      "급성백혈병",
+      "모세포",
+      "20%",
+      "CBC",
+      "감별계수",
+      "단핵구",
+      "immature",
+      "백혈구정체",
+      "leukostasis",
+      "myeloid sarcoma",
+      "요산",
+      "LDH"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_20"
+      ],
+      [
+       "q_hem_old_18_49"
+      ],
+      [
+       "q_hem_al_17_31"
+      ]
+     ]
+    },
+    {
+     "title": "골수검사 — 계열 정하기",
+     "body": [
+      "골수검사 당일 유세포분석(immunophenotyping)으로 계열 결정(항원 20% 이상 발현이면 양성)",
+      "미성숙 세포는 CD34·HLA-DR, 골수계는 MPO·CD13·CD33",
+      "염색체(핵형, 수일), FISH(빠르고 재현성), PCR(정량, MRD 추적), 백혈병 융합유전자 패널(HemaVision 5~7일), NGS",
+      "Auer rod는 골수계 모세포의 표지, 여러 개가 다발로 있는 faggot cell은 APL에 매우 특이적"
+     ],
+     "id": "s2",
+     "keywords": [
+      "유세포",
+      "면역표현형",
+      "CD34",
+      "MPO",
+      "CD13",
+      "CD33",
+      "Auer",
+      "faggot",
+      "FISH",
+      "PCR",
+      "NGS"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_al_18_52"
+      ],
+      [
+       "q_hem_al_17_27"
+      ],
+      [
+       "q_hem_al_17_29"
+      ]
+     ]
+    },
+    {
+     "title": "AML 분류·예후(ELN 2022)와 치료",
+     "body": [
+      "WHO 2022: 정의 유전이상이 있으면 모세포 수와 무관하게 AML — PML::RARA t(15;17), RUNX1::RUNX1T1 t(8;21), CBFB::MYH11 inv(16), NPM1 변이 등. 선행 MDS나 MDS 관련 이상 → AML-MR(예후 불량)",
+      "원인은 대부분 불명, 나이에 따라 쌓이는 돌연변이(CHIP: DNMT3A, TET2, ASXL1)",
+      "ELN 2022 Favorable: t(15;17)(완치율 >85%), CBF AML = t(8;21), inv(16), NPM1 변이(FLT3-ITD 없음), CEBPA bZIP in-frame",
+      "Intermediate: 정상핵형 무변이, wild-type NPM1 + FLT3-ITD, CBF + c-kit",
+      "Adverse: −5/del(5q), −7, 17p/TP53, 복잡핵형, KMT2A(11q23) 재배열, t(6;9), inv(3), t(9;22), 이차성·치료관련 AML, RUNX1·ASXL1 변이",
+      "그 밖 예후: CR 달성 여부, 나이, 선행 혈액질환, 수행능력, 진단 시 높은 백혈구, 3개월 이상 혈구감소",
+      "완전관해(CR): 말초 모세포 없음, 호중구 ≥1,000, 혈소판 ≥100,000 / 골수 세포충실도 >20% 3계열 성숙, 모세포 <5%, Auer rod 없음, 골수외 백혈병 없음. 분자 수준까지 → undetectable MRD",
+      "관해유도: 비APL \"7+3\" = cytarabine 7일 + anthracycline(idarubicin/daunorubicin) 3일 / 고령·unfit: venetoclax + HMA(또는 저용량 cytarabine) / CBF AML: + gemtuzumab ozogamicin(CD33 ADC) / AML-MR: liposomal daunorubicin+cytarabine / FLT3 변이: + midostaurin, 재발 FLT3: gilteritinib",
+      "관해 후(공고): Favorable(CBF AML 등) = 고용량 cytarabine 3~4주기로 항암만 / intermediate·adverse = 동종 조혈모세포이식 / 유지: 일부 경구 azacitidine / 재발: 구제 항암으로 CR2 후 반드시 동종 이식",
+      "MRD는 NGS, RT-PCR(정량), 유세포분석으로 측정. undetectable MRD가 생존의 대리지표"
+     ],
+     "emphasis": [
+      "AML: 7+3이 표준, 고령·unfit은 venetoclax + HMA. 좋은 그룹 외(중·하)는 무조건 이식",
+      "CR2는 반드시 동종 이식"
+     ],
+     "jokbo": [
+      "APL 이외 AML에서 관해 후 치료가 다른 것 = inv(16) (나머지 t(9;22), 복잡핵형, FLT3-ITD, 치료관련 AML은 이식)",
+      "ELN 2022 adverse가 아닌 것 = wild-type NPM1 + FLT3-ITD(intermediate)"
+     ],
+     "tip": "좋은 예후 3총사 \"15·17 / 8·21 / inv16 + NPM1(FLT3 없음)\" → 항암만, 나머지는 이식",
+     "id": "s3",
+     "keywords": [
+      "AML",
+      "ELN",
+      "favorable",
+      "adverse",
+      "NPM1",
+      "FLT3",
+      "CBF",
+      "t(8;21)",
+      "inv(16)",
+      "7+3",
+      "cytarabine",
+      "idarubicin",
+      "daunorubicin",
+      "venetoclax",
+      "azacitidine",
+      "완전관해",
+      "MRD",
+      "midostaurin",
+      "gilteritinib"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_19",
+       "q_hem_al_20_18"
+      ],
+      [
+       "q_hem_al_19_63",
+       "q_hem_al_18_51"
+      ],
+      [
+       "q_hem_al_17_30",
+       "q_hem_old_16_69"
+      ],
+      [
+       "q_hem_22_18"
+      ],
+      [
+       "q_hem_al_21_40"
+      ],
+      [
+       "q_hem_al_17_s4"
+      ],
+      [
+       "q_hem_old_16_s2"
+      ]
+     ]
+    },
+    {
+     "title": "APL — 가장 응급인 AML",
+     "body": [
+      "전골수구 단계에서 분화가 멈춘 AML 아형 = t(15;17) PML::RARA",
+      "대개 범혈구감소 + 심한 출혈 경향(DIC: 저섬유소원, PT·aPTT 연장, FDP·D-dimer 상승) — 혈소판 수에 비해 지혈이 안 되는 이상한 출혈(발치 후 계속 출혈)",
+      "초기 1주 출혈 사망이 높음. 유세포분석에서 CD34·HLA-DR 음성, 말초 faggot cell이면 유전검사 결과 기다리지 말고 즉시 ATRA",
+      "DIC 보충: 동결침전제제(섬유소원), 혈소판(5만 이상 유지)",
+      "분화증후군(ATRA syndrome): 분화된 호중구가 폐혈관 내피에 붙어 발열·폐침윤·호흡곤란·저산소증·흉막/심낭삼출 → 1차 dexamethasone, 심하면 ATRA 중단",
+      "저위험(WBC <10,000) = ATRA + ATO(arsenic trioxide), 고위험(>10,000) = ATRA + anthracycline ± cytarabine(국내는 ATO를 저위험·재발에만 사용)"
+     ],
+     "emphasis": [
+      "APL은 출혈로 초기 사망률이 높아 조기 의심·즉시 치료가 핵심 — 확진 전이라도 ATRA 바로 시작",
+      "APL 단서: 혈소판 수에 비해 지혈이 안 되는 출혈, CD34·HLA-DR 음성, multiple Auer rod(faggot cell)",
+      "백혈병 의심 시 PT·aPTT·섬유소원·FDP·D-dimer를 내는 이유 = APL을 빨리 알아차리려고",
+      "분화증후군 = 1차 dexamethasone, 심하면 ATRA 중단"
+     ],
+     "jokbo": [
+      "APL 증례(출혈, INR 2.1, 섬유소원 100, D-dimer 상승, faggot cell) = PML::RARA, t(15;17)"
+     ],
+     "tip": "APL \"15·17 → 출혈(DIC) → 확진 전 ATRA → 분화증후군엔 덱사\"",
+     "id": "s4",
+     "keywords": [
+      "APL",
+      "PML",
+      "RARA",
+      "t(15;17)",
+      "ATRA",
+      "ATO",
+      "arsenic",
+      "DIC",
+      "섬유소원",
+      "faggot",
+      "분화증후군",
+      "dexamethasone",
+      "CD34",
+      "HLA-DR"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_al_21_38"
+      ],
+      [
+       "q_hem_al_19_62"
+      ],
+      [
+       "q_hem_al_18_50"
+      ],
+      [
+       "q_hem_al_17_28"
+      ],
+      [
+       "q_hem_old_16_70"
+      ]
+     ]
+    },
+    {
+     "title": "급성백혈병 지지요법과 종양용해증후군",
+     "body": [
+      "혈소판 1만 이상(발열·출혈 시 더 높게, DIC면 5만 이상), 단일공여자 성분채집이 좋고, 적혈구는 Hb 7~8. 백혈구 필터, 방사선 조사(수혈 GVHD 예방)",
+      "호중구감소성 발열은 원인균이 40~50%에서만 나옴 → 배양과 동시에 항녹농균 광범위 항생제, 4~7일 지속되면 항진균제(caspofungin, liposomal amphotericin)",
+      "해열제 acetaminophen, NSAID 금기",
+      "진단 시 모세포 많으면 백혈구성분채집이나 hydroxyurea",
+      "TLS 예방 = 수액(충분히), allopurinol 또는 rasburicase",
+      "TLS 고위험군: ALL / 백혈구 >50,000인 급성백혈병 / 골수침범 B세포 림프종 / Burkitt 림프종 / 기저 신기능 저하 / 신장 침범 악성종양 (APL 자체는 목록에 없음)"
+     ],
+     "emphasis": [
+      "호중구감소성 발열은 검사 기다리지 말고 즉시 광범위 항생제, 해열제는 acetaminophen(NSAID 금기)"
+     ],
+     "jokbo": [
+      "TLS 고위험이 아닌 것 = APL / TLS 예방은 수액을 충분히(최소화 아님)",
+      "지지요법: 수혈 GVHD 예방은 방사선 조사(필터 아님), 예방적 혈소판 기준 1만"
+     ],
+     "id": "s5",
+     "keywords": [
+      "종양용해",
+      "TLS",
+      "수액",
+      "allopurinol",
+      "rasburicase",
+      "혈소판 수혈",
+      "10",
+      "000",
+      "방사선 조사",
+      "호중구감소성 발열",
+      "acetaminophen",
+      "NSAID",
+      "hydroxyurea",
+      "백혈구성분채집"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_al_21_36"
+      ],
+      [
+       "q_hem_al_19_64"
+      ],
+      [
+       "q_hem_old_16_72"
+      ]
+     ]
+    },
+    {
+     "title": "ALL — 소아 최다, Ph와 MRD",
+     "body": [
+      "소아에서 가장 흔한 백혈병(3~4세 정점), 고령에서 다시 증가. 고령 B-ALL의 절반이 Ph 양성",
+      "PB 소견만으로 AML과 구별 어려움. 중추신경 침범(5~10%)이 많아 진단 시 요추천자를 routine으로, 예방적 MTX 척수강 투여(AML은 안 함)",
+      "불량 인자: 나이 >30세, 높은 초기 백혈구(B >30k, T >100k), early T, 저배수체, t(4;11)·11q23, t(9;22), 복잡핵형, Ph-like ALL, iAMP21 / 양호: 고배수체, t(12;21) ETV6-RUNX1",
+      "MRD가 가장 중요한 예후 인자 — 표준위험이라도 치료 후 MRD 양성이면 고위험",
+      "Ph+ ALL은 TKI(imatinib 등) 도입 후 장기생존 10~30% → 50~70%로 향상, 이제 고위험군으로 보지 않음(TKI는 반드시 병용)",
+      "이식은 고위험 또는 MRD 양성일 때 CR1에서 권고, 표준위험 + 분자관해 지속이면 CR1 이식 권고 안 함",
+      "면역치료: Rituximab = CD20 단클론항체 / Inotuzumab ozogamicin = CD22 ADC(calicheamicin) / Blinatumomab = CD19 + CD3 이중특이항체 BiTE(T세포를 암세포에 연결) / CAR-T(tisagenlecleucel) = CD19, 환자 자신의 T세포를 유전자 조작해 주입"
+     ],
+     "emphasis": [
+      "ALL은 진단 시 요추천자 + 척수강 내 MTX, Ph 양성·음성이 치료를 가른다",
+      "T-ALL은 알 필요 없다"
+     ],
+     "jokbo": [
+      "Blinatumomab = CD3·CD19, Inotuzumab = CD22 ADC(BiTE 아님), Rituximab = CD20, CAR-T = 환자 유래 T세포(가족 공여 불필요), Ph+ ALL은 imatinib 이후 생존 향상"
+     ],
+     "tip": "항체 표적 \"리툭시 20, 이노투주 22, 블리나투모 19+3, CAR-T 19\"",
+     "id": "s6",
+     "keywords": [
+      "ALL",
+      "림프모구",
+      "Ph",
+      "필라델피아",
+      "t(9;22)",
+      "imatinib",
+      "MRD",
+      "척수강",
+      "MTX",
+      "CNS",
+      "blinatumomab",
+      "inotuzumab",
+      "rituximab",
+      "CAR-T",
+      "요추천자",
+      "ETV6-RUNX1"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_16",
+       "q_hem_al_21_39",
+       "q_hem_al_20_16"
+      ],
+      [
+       "q_hem_al_20_17"
+      ],
+      [
+       "q_hem_al_19_65"
+      ]
+     ]
+    },
+    {
+     "title": "CBC 증례 읽기 — 순서와 패턴",
+     "body": [
+      "모든 CBC는 ① 어느 계열이 늘었나·줄었나 ② MCV·RDW ③ 감별계수(디퍼렌셜)와 immature cell ④ 망상적혈구 순서로 읽음",
+      "망상적혈구는 빈혈 정도로 보정: RPI = 망상적혈구% × (환자 Hct/45) ÷ 성숙시간 보정(Hct 25%면 2). 망상적혈구 9% 정도면 RPI 약 2.25로 무조건 과증식 상태(용혈·출혈 회복)로 봄",
+      "증례 패턴: Hb 9, MCV 70.1, RDW 16.5, PLT 430k, 호산구 0.6k → 철결핍빈혈 의심, 호산구증가는 기생충·알레르기 확인 / PLT 12k, 나머지 정상 → 고립성 혈소판감소 — ITP(가성·약물 배제) / WBC 125k, 감별계수 판독불가(****), PLT 24k → 급성백혈병 — 즉시 PBS·골수검사 / Hb 6.0, MCV 115, 망상 21% → 과증식성 빈혈 — 용혈(대구성은 망상적혈구 때문) / Hb 2.1, 정구성, 망상 0.25%, WBC·PLT 정상 → 적혈구계만 소실 — PRCA / Hb 4.7, MCV 104, WBC 54.5k인데 분획 합 28k, nRBC, PLT 80k → 분류 안 된 세포가 많음 — 백혈병 등 골수 질환 의심 / Hb 4.3, MCV 108, ANC 0.99k, PLT 59k → 대구성 범혈구감소 — B12·엽산 결핍, MDS, AA 감별 / Hb 20.3, Hct 63, RBC 8.87, MCV 71, WBC 24.7k, PLT 472k → 소구성 적혈구증가 + 3계열 증가 — PV / WBC 252k, PLT 1,809k, 호산구 8.8k → 백혈구·혈소판 극단적 증가 — CML"
+     ],
+     "jokbo": [
+      "\"급성백혈병 가능성 가장 낮은 CBC\" 문항이 3년 연속 출제 — 감별계수 정상 범혈구감소, CML형(혈소판↑ 호염기↑), CLL형(림프구만↑)을 구별",
+      "WBC 74k인데 호중구 0.9k(과도한 호중구 감소), 단핵구 6.26k(모세포가 단핵구로 분류), 판독불가(**)는 모두 급성백혈병 단서"
+     ],
+     "tip": "CBC 읽는 순서 \"계열 → MCV·RDW → 디퍼 → 망상\"",
+     "id": "s7",
+     "keywords": [
+      "CBC",
+      "증례",
+      "MCV",
+      "RDW",
+      "망상적혈구",
+      "RPI",
+      "감별계수",
+      "호산구",
+      "소구성",
+      "대구성",
+      "과증식",
+      "순적혈구",
+      "범혈구감소",
+      "극단적"
+     ],
+     "questionGroups": []
+    }
+   ],
+   "traps": [
+    "CBC 문항은 3년 연속 같은 표에서 한 줄만 교체 — 바뀐 줄(CML형·CLL형·거대적모구형)부터 보고, 나머지 네 줄의 \"백혈병 단서\"(호중구 과소, 단핵구 과다, 판독불가)를 확인",
+    "APL 증례는 수치·사진 고정, 오답 선지만 교체. 출혈 + DIC + Auer rod 다발 = PML::RARA",
+    "관해 후 치료 문항: 다섯 개 중 favorable 하나(inv(16), t(8;21), NPM1 단독)를 찾으면 끝",
+    "ALL 약제 표적은 \"틀린 것/맞는 것/기전\" 세 가지 방식으로 반복 — CD3·CD19 / CD22 ADC / CD20 / 자가 T세포",
+    "ELN 2022에서 FLT3-ITD는 NPM1 상태·allelic ratio와 무관하게 intermediate",
+    "TLS 고위험 목록에 APL은 없다(APL은 범혈구감소로 오고 문제는 DIC)",
+    "고령·unfit AML 관해유도 = venetoclax + HMA(azacitidine)",
+    "ALL에서 진단 시 척수강 내 MTX는 \"AML에서도 동일하게\" 하지 않는다 — ALL에서만"
+   ],
+   "checklist": [
+    "급성백혈병 CBC 단서: 호중구 과소, 단핵구 과다, immature cell, 판독불가",
+    "APL = t(15;17) PML::RARA, DIC, faggot cell, CD34·HLA-DR 음성, 즉시 ATRA, 분화증후군은 dexamethasone",
+    "AML: 7+3 / 고령 venetoclax+HMA / favorable(CBF, NPM1 단독)은 고용량 cytarabine, 나머지 이식 / FLT3-ITD는 intermediate",
+    "TLS 고위험: ALL, WBC >5만, Burkitt, 골수침범 B림프종, 신기능 저하 — 예방은 충분한 수액 + allopurinol/rasburicase",
+    "ALL 표적: blinatumomab CD3·CD19, inotuzumab CD22 ADC, rituximab CD20, CAR-T 자가 T세포, Ph+ = TKI"
+   ]
+  },
+  "이승신pf · 조혈모세포이식": {
+   "flow": "조혈모세포 특성(CD34, CXCR4–SDF-1, 귀소·생착·가동화) → 이식 분류(공여자·출처·HLA) → HLA 확률 → 과정(탐색→전처치→채집·주입→생착) → 자가 vs 동종(고용량 항암 vs GVL) → 합병증(GVHD, VOD, CMV, PJP) → 적응증",
+   "sections": [
+    {
+     "title": "조혈모세포의 특성 — 귀소·생착·가동화",
+     "body": [
+      "조혈모세포 = CD34+CD38−(골수세포의 약 0.01%), 자기재생·재생능. 표면의 CXCR4가 골수 기질세포의 SDF-1(CXCL12)과 결합해 골수에 머묾",
+      "귀소(homing): 정맥으로 넣은 줄기세포가 골수를 찾아가는 것 / 생착(engraftment): 자리 잡고 조혈 시작 / 가동화(mobilization): 골수에서 말초로 끌어내는 것",
+      "얼렸다 녹여도 기능 → 자가이식 가능",
+      "가동화: 정상 공여자(동종)는 G-CSF 단독(4~5일째 채집). 환자 본인(자가)은 항암치료 + G-CSF, 부족하면 CXCR4 억제제 plerixafor 추가",
+      "목표 CD34+ >2(~2.5) × 10⁶/kg. 자가이식은 반드시 동결(−1℃/분, 액체질소 −180℃)",
+      "생착: 수혈 없이 3일 연속 ANC >500, 혈소판 >20,000인 날"
+     ],
+     "emphasis": [
+      "귀소·생착·가동화 개념을 알아 둘 것 — 줄기세포는 CXCR4–SDF-1로 골수에 붙어 있다",
+      "정상 공여자는 G-CSF만 쓴다(항암제 절대 안 됨). 환자 자가채집은 항암 + G-CSF, 부족하면 plerixafor"
+     ],
+     "jokbo": [
+      "Plerixafor를 쓰면 채집량이 늘어난다",
+      "공여자 줄기세포 양을 측정하는 표지자 = CD34 (진단검사의학과 문항)"
+     ],
+     "id": "s1",
+     "keywords": [
+      "CD34",
+      "CD38",
+      "CXCR4",
+      "SDF-1",
+      "CXCL12",
+      "귀소",
+      "homing",
+      "생착",
+      "engraftment",
+      "가동화",
+      "mobilization",
+      "G-CSF",
+      "plerixafor"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_sct_17_15",
+       "q_hem_old_16s_66",
+       "q_hem_old_16_67"
+      ],
+      [
+       "q_hem_22_40"
+      ]
+     ]
+    },
+    {
+     "title": "이식 분류와 HLA",
+     "body": [
+      "분류: ① 공여자·수혜자 관계(동종/자가) ② 줄기세포 출처(골수 BMT / 말초혈액 PBSCT / 제대혈 CBT) ③ HLA 일치 정도. 지금은 말초혈액 조혈모세포이식(PBSCT)이 가장 흔함",
+      "HLA는 6번 염색체, 부모에게 하나씩 → 형제 한 명이 완전일치일 확률 1/4, 반일치 1/2, 완전불일치 1/4. 부모·자식은 항상 반일치. HLA-A, B, C, DR 네 자리(각 두 대립유전자 8자리)를 고해상도 비교",
+      "반일치(haploidentical) 이식: 이식 후 cyclophosphamide(PTCy) 전략으로 크게 늘어남 — 급격히 증식하는 동종반응 T세포를 죽이고 조혈모세포는 ALDH가 많아 살아남음. 성적 비혈연 완전일치와 비슷 → 공여자를 찾을 확률↑",
+      "출처 비교: 골수(BMT) — 전신마취, 1L 채취, 생착 2~3주 / 말초혈액(PBSCT) — 채집 쉽고 CD34+ 많아 생착 빠름(약 2주 이내), T세포 많아 동종이식 시 GVHD 증가 / 제대혈(CBT) — T세포 미성숙해 GVHD 적음, 세포 수 적어 생착 느림"
+     ],
+     "emphasis": [
+      "지금은 거의 PBSCT. T세포가 많아 GVHD는 많지만 채집량이 많아 생착이 빠르다",
+      "형제 완전일치 1/4, 반일치 1/2, 불일치 1/4. 반일치는 PTCy 도입 후 활발, 성적 비혈연 일치와 대등"
+     ],
+     "jokbo": [
+      "반일치 이식 도입으로 공여자 찾을 확률이 높아졌다 / RIC 도입으로 고령에서도 이식 가능",
+      "골수이식은 생착이 느리다(빠른 건 PBSCT) / 제대혈은 GVHD가 적다 / 형제 일치 확률 1/4"
+     ],
+     "tip": "형제 HLA \"1/4 일치 · 1/2 반 · 1/4 불일치\", 부모자식은 무조건 반일치",
+     "id": "s2",
+     "keywords": [
+      "HLA",
+      "형제",
+      "완전일치",
+      "반일치",
+      "haploidentical",
+      "1/4",
+      "1/2",
+      "PBSCT",
+      "골수",
+      "제대혈",
+      "cyclophosphamide",
+      "PTCy"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_38"
+      ]
+     ]
+    },
+    {
+     "title": "이식 과정·전처치와 자가 vs 동종",
+     "body": [
+      "과정: HLA로 공여자 탐색 → 전처치(conditioning) → 줄기세포 채집·주입 → 생착 확인",
+      "전처치 목적: ① 질병 제거 ② 거부를 막는 면역억제 ③ 공여세포 자리 확보. fludarabine, busulfan, cyclophosphamide, melphalan 조합(BuCy, FluBu, FluMel). 골수제거(myeloablative) 대신 강도 낮춘 RIC → 독성 사망↓ → 고령도 이식 가능(재발은 늘어 전체 생존 비슷)",
+      "자가이식 핵심 = 고용량 항암치료(미리 모은 자기 줄기세포로 골수 회복 — 다발골수종, 림프종) / 동종이식 = 일종의 세포치료, 공여 T세포가 암세포를 공격하는 GVL(graft-versus-leukemia) 효과",
+      "생착 확인(키메리즘): 성별이 다르면 성염색체 FISH, ABO가 다르면 혈액형 전환(약 6개월), 같으면 VNTR·STR DNA 지문으로 공여자형 100%면 완전 생착"
+     ],
+     "emphasis": [
+      "자가이식의 방점은 고용량 항암(전처치), 동종이식은 세포치료(GVL)"
+     ],
+     "id": "s3",
+     "keywords": [
+      "전처치",
+      "conditioning",
+      "골수제거",
+      "myeloablative",
+      "RIC",
+      "감소강도",
+      "fludarabine",
+      "busulfan",
+      "자가이식",
+      "동종이식",
+      "GVL",
+      "생착 확인",
+      "VNTR",
+      "STR",
+      "키메리즘"
+     ],
+     "questionGroups": []
+    },
+    {
+     "title": "이식 합병증 — GVHD와 감염",
+     "body": [
+      "급성 GVHD: 대개 100일 이내, 피부(발진)·간(황달)·장(설사·출혈). 발생 30%(형제)~60%(비혈연). Grade 2 이상 1차 고용량 스테로이드",
+      "만성 GVHD: 100일 이후, 전신 어디든 자가면역질환 양상(건조증후군, 발진, 색소침착, 폐쇄세기관지염, 관절구축). 삶의 질 저하, 폐 침범 시 사망률 높음",
+      "예방: 공여 T세포 억제 ATG + cyclosporine/tacrolimus + MTX(제대혈은 MMF), 반일치는 PTCy",
+      "GVHD와 GVL은 같은 T세포가 일으키는 동전의 양면 — 일란성 쌍둥이 이식, T세포 제거 이식, GVHD 없던 환자는 재발률 높고, 만성 GVHD가 있던 환자는 재발률 낮음",
+      "그 밖: 고용량 cyclophosphamide에 의한 출혈성방광염·심근염, 간정맥폐쇄병(VOD/SOS: 첫 1개월, busulfan 관련, 체중증가·복수·압통 있는 간비대·황달, 사망률 30%, 치료 defibrotide), 감염(세균, 헤르페스·CMV, 진균, P. jirovecii), 불임, 재발, 생착 실패",
+      "CMV: 질병 진행 시 치명적 → letermovir로 예방, PCR 양성이면 100일까지 ganciclovir 선제치료(2차 maribavir). P. jirovecii는 모든 환자 TMP-SMX 6개월 예방. 흉부 CT 간유리음영(GGO)은 비정형 폐렴(PJP, CMV 폐렴, 간질성 폐질환, 약물)",
+      "적응증: 동종이식 — AML(55~60%), ALL(40~50%), MDS(45%), 중증 AA(90%), SCID, 지중해빈혈, CML 급성기, 젊은 고위험 PMF / 자가이식 — 다발골수종(<70세), 림프종(고위험 CR, 항암 감수성 재발)"
+     ],
+     "emphasis": [
+      "급성 GVHD 3대 장기 = 간, 피부, 장. 1차 치료는 스테로이드",
+      "GVHD와 GVL은 동전의 양면 — 생활에 불편 없을 정도의 GVHD가 있는 게 재발이 적다",
+      "CMV: letermovir 예방, ganciclovir 선제치료 / CT의 GGO는 기회감염·간질성 폐질환을 먼저 의심"
+     ],
+     "jokbo": [
+      "급성 GVHD 호발 3곳 = 피부, 위장관(장), 간 (폐·눈 아님)",
+      "형제 일치 확률 1/4 / 만성 GVHD가 있으면 재발률이 낮다"
+     ],
+     "tip": "급성 GVHD \"피·간·장\" / 자가이식 대상 \"골수종(<70)·림프종\"",
+     "id": "s4",
+     "keywords": [
+      "GVHD",
+      "이식편대숙주",
+      "피부",
+      "간",
+      "장",
+      "스테로이드",
+      "VOD",
+      "SOS",
+      "간정맥폐쇄",
+      "defibrotide",
+      "CMV",
+      "letermovir",
+      "ganciclovir",
+      "P. jirovecii",
+      "TMP-SMX",
+      "폐렴"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_sct_21_42",
+       "q_hem_sct_20_19",
+       "q_hem_sct_19_05",
+       "q_hem_sct_19_06",
+       "q_hem_sct_18_46",
+       "q_hem_sct_17_16"
+      ],
+      [
+       "q_hem_22_s5"
+      ],
+      [
+       "q_hem_sct_18_47"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "3년간 오답 선지 4개가 거의 그대로(골수 생착 빠름, 제대혈 GVHD 높음, 형제 0.5, 만성 GVHD 재발 높음) — 반대로만 기억하면 됨",
+    "정답 선지는 매년 \"최근 발전\"(RIC, 반일치 이식, plerixafor)으로 바뀜",
+    "주관식 급성 GVHD 3장기는 2번 출제 — 학생 답안에 \"신장, 심장\"으로 쓴 흔적이 있으니 주의",
+    "부모 HLA A·B, C·D / 환자 A·C → 형제 A·C 완전일치, A·D·B·C 반일치, B·D 불일치. 부모는 항상 반일치"
+   ],
+   "checklist": [
+    "HSCT: PBSCT 생착 빠르고 GVHD 많음, 제대혈 반대 / 형제 일치 1/4 / 반일치(PTCy)·RIC 발전 / plerixafor",
+    "급성 GVHD = 피부·간·장, 1차 스테로이드 / 만성 GVHD 있으면 재발↓ / CMV letermovir"
+   ]
+  },
+  "이승신pf · 만성백혈병 (CML·CLL)": {
+   "flow": "CML(t(9;22)→BCR::ABL1→left-shift leukocytosis) → CBC로 의심·BCR::ABL1로 확진 → 검사(핵형·FISH·PCR·RQ-PCR IS%) → TKI와 반응 목표(3개월 EMR, 12개월 MR2, MMR) → T315I=ponatinib → TFR / CLL(성숙 B 림프구, CD5+) → 말초 유세포로 진단 → 예후(IGHV·TP53) → 대부분 관찰, 치료는 BTK·venetoclax",
+   "sections": [
+    {
+     "title": "CML 병태생리 — t(9;22) BCR::ABL1",
+     "body": [
+      "t(9;22)(q34;q11.2) 필라델피아 염색체 → BCR::ABL1 융합유전자가 티로신 키나아제를 상시 활성화하는 골수증식성 줄기세포 종양",
+      "원래 ABL은 N말단 myristoyl pocket에 결합해 스스로 꺼지는데, BCR이 붙으면 자가억제가 사라지고 ATP 결합 부위로 신호",
+      "major(e13a2/e14a2, p210) = CML, minor(e1a2, p190) = Ph+ ALL의 2/3, micro(e19a2, p230)는 드물고 경과 완만",
+      "모든 단계의 골수계 세포가 증식 → \"leukocytosis with left-shift hematopoiesis\" — 말초에 호중구부터 모세포까지 골수계 전구세포 모든 단계, 호염기구·호산구 증가, 혈소판 증가 흔함. 골수는 세포충실도 100%, M:E 15~20:1. 빈혈(1/3). 혈소판감소는 드물고 예후 불량. LDH, 요산, 비타민 B12 상승. 골수 모세포 <5%",
+      "절반 이상 검진에서 발견(남성 약간 우세, 진단 55~65세). 증상: 비장비대(좌상복부 덩이, 조기포만감), 빈혈, 체중감소, 드물게 과점도",
+      "TKI 이전엔 만성기(4~6년) → 가속기 → 급성기(AML 60%, ALL 25%). 가속기: TKI 반응 없는 백혈구 증가, 혈소판 증가(>100만)·감소(<10만), 말초 호염기구 ≥20%, 모세포 10~19%, 추가 염색체 이상(이중 Ph, +8, i(17q), del(20q), 3q26) 및 TP53·RUNX1 변이"
+     ],
+     "id": "s1",
+     "keywords": [
+      "CML",
+      "필라델피아",
+      "t(9;22)",
+      "BCR",
+      "ABL1",
+      "p210",
+      "p190",
+      "티로신",
+      "myristoyl",
+      "left-shift",
+      "호염기구",
+      "호산구",
+      "비장비대",
+      "가속기",
+      "급성기"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_s2"
+      ],
+      [
+       "q_hem_cl_21_08"
+      ],
+      [
+       "q_hem_cl_20_59"
+      ],
+      [
+       "q_hem_cl_19_09"
+      ],
+      [
+       "q_hem_cl_18_53"
+      ]
+     ]
+    },
+    {
+     "title": "CML 진단과 검사",
+     "body": [
+      "백혈구 수만~수십만인데 혈소판이 오히려 높고, 호염기구·호산구가 있고 immature cell이 찍히면 CML(급성백혈병은 혈소판 낮음, CLL은 림프구에 몰려 있고 혈소판 오르지 않음)",
+      "감염이 아무리 심해도 백혈구가 5만을 넘는 일은 드묾. 확진은 골수 또는 말초혈액에서 BCR::ABL1 증명",
+      "염색체(핵형): Ph 증명 + 추가 염색체 이상(ACA) — 골수검사 시 기본 / FISH: 빠르고 위양성 거의 없음, Ph+ 비율 정량, ACA는 못 봄 / PCR: 전사체 유형(major/minor) 결정 — 추적 시 위음성 방지 / RQ-PCR: major BCR::ABL1 정량, IS%(International Scale)로 치료 반응 평가, 말초혈액으로 가능",
+      "감별: atypical CML(BCR::ABL1 음성, SETBP1), CNL(CSF3R, 호중구만 증가 — ruxolitinib 반응), CMML, MDS/MPN-RS-T(SF3B1) — 모두 TKI 반응 없음",
+      "예후 점수: Sokal·Hasford(나이, 비장 크기, 모세포 %, 혈소판, 호산구·호염기구 %), 현재 ELTS. TKI 시대에는 치료 반응이 생존을 가장 잘 예측"
+     ],
+     "emphasis": [
+      "CML은 CBC 보는 순간 알아야 한다 — 백혈구 수십만인데 혈소판이 오히려 증가하면 급성백혈병이 아니다",
+      "1년 전 CBC에서도 호염기구 증가가 있었다 — 디퍼렌셜을 봐야 놓치지 않는다",
+      "CML PBS는 크고 작은 다양한 단계의 세포가 드글드글, CLL은 일정한 작은 림프구만 짝 깔림 — 국시에도 나옴",
+      "FISH는 위양성 거의 없음, PCR은 유형 결정, RQ-PCR(IS%)로 반응 평가"
+     ],
+     "jokbo": [
+      "CML PBS 핵심 = leukocytosis with left-shift hematopoiesis (골수계 모든 분화단계 세포 증식)",
+      "CML 염색체 = t(9;22) / 예후 인자 = 비장 크기, 호염기구 %(그 외 나이, 모세포, 혈소판, 호산구)"
+     ],
+     "id": "s2",
+     "keywords": [
+      "BCR::ABL1",
+      "FISH",
+      "PCR",
+      "RQ-PCR",
+      "IS",
+      "핵형",
+      "추가 염색체",
+      "Sokal",
+      "ELTS",
+      "atypical CML",
+      "CNL",
+      "CSF3R"
+     ],
+     "questionGroups": []
+    },
+    {
+     "title": "CML 치료 — TKI와 반응 목표",
+     "body": [
+      "반응: CHR(CBC 정상화, 첫 1개월) / MR1(EMR) ≤10% = 3개월 목표, 조기분자반응 — 달성하면 MMR 가능성↑ / MR2 ≈ CCyR ≤1% = Ph 0%와 비슷, 12개월 목표, 달성하면 정상인에 가까운 생존 / MR3 = MMR ≤0.1% = 재발·진행 위험 감소(생존 연장은 아님) / MR4·MR4.5(DMR) ≤0.01/0.0032% = 깊은 분자반응, TFR 고려",
+      "Imatinib(1세대, ATP 결합 부위 경쟁)이 생존을 극적으로 바꿈(만성기 10년 생존 85%). 지금 국내 1차는 2세대 dasatinib·nilotinib(MMR 도달률 더 높음)",
+      "저항 변이 100개 이상, T315I(threonine→isoleucine)는 1·2세대 모두 저항 → 3세대 ponatinib과 asciminib 효과. Asciminib은 ATP 부위가 아닌 myristoyl pocket에 결합하는 최초의 STAMP 억제제, 부작용 적어 1차로 올라오는 중",
+      "최근: 최대 내약 용량보다 최적 생물학적 용량(dasatinib 50mg)으로 오래 유지. 반응 이정표는 실패/경고 대신 색깔(red/orange), MR2 미달이라도 잘 지내면 그대로 감",
+      "TFR(treatment-free remission): TKI 5년 이상 + DMR(MR4 이상) 2~5년 유지 + 정량 가능한 major 전사체 + 저~중간 Sokal → 약을 끊어 볼 수 있음(성공 40~60%, 5년 이상 DMR이면 80%), MMR을 잃으면 재치료 시 97% MMR 회복. MMR만으로는 중단하지 않음",
+      "특징적 부작용: Imatinib — 눈주위 부종, 체액저류, 오심·설사, 장기 신기능 저하 / Dasatinib — 골수억제, 흉막삼출(100mg보다 50mg에서 적음), 폐동맥고혈압 / Nilotinib — 고혈당, 혈관폐쇄 사건, 췌장염, QTc 연장(공복 복용, 하루 2회) / Ponatinib — 혈관폐쇄 사건, 고혈압, 췌장염",
+      "TKI 시대 동종이식 적응증: 2세대 TKI 저항, T315I(ponatinib·asciminib도 적응), 가속기로 진행, 급성기"
+     ],
+     "emphasis": [
+      "MR2만 달성하면 생존은 보장, MR3(MMR)은 재발·진행 감소. 3개월에 10% 미만(EMR)이 중요",
+      "T315I = ponatinib이 가장 중요한 내용 / asciminib은 myristoyl pocket — 퍼스트 인 클래스, 곧 1차로",
+      "dasatinib 50mg 선호, 흉막삼출 / nilotinib은 혈관폐쇄·QTc 연장, 공복 복용",
+      "TFR: DMR을 2~3년 이상 유지한 환자에서만, MMR 잃으면 바로 재치료"
+     ],
+     "jokbo": [
+      "CCyR과 비슷한 분자반응 = MR2 / T315I에 효과 = ponatinib / myristoyl pocket = asciminib",
+      "Dasatinib: T315I 억제 못 함, 흉막삼출(장기 내성 급증 없음), 2~3년 내 급성기 진행 2~5%, MMR 획득만으로 중단 불가"
+     ],
+     "tip": "반응 이정표 \"3개월 10% → 12개월 1% → MMR 0.1%\", 약물 부작용 \"다사=물(흉막), 닐로=혈관·QT·당, 포나=T315I+혈관\"",
+     "id": "s3",
+     "keywords": [
+      "TKI",
+      "imatinib",
+      "dasatinib",
+      "nilotinib",
+      "ponatinib",
+      "asciminib",
+      "T315I",
+      "MMR",
+      "MR2",
+      "CCyR",
+      "EMR",
+      "3개월",
+      "12개월",
+      "TFR",
+      "흉막삼출",
+      "QTc",
+      "혈관폐쇄"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_27",
+       "q_hem_cl_19_10"
+      ],
+      [
+       "q_hem_22_26"
+      ],
+      [
+       "q_hem_cl_20_60"
+      ],
+      [
+       "q_hem_cl_20_61"
+      ],
+      [
+       "q_hem_cl_18_54"
+      ],
+      [
+       "q_hem_cl_18_s2"
+      ]
+     ]
+    },
+    {
+     "title": "CLL — 진단·예후·치료",
+     "body": [
+      "성숙 B림프구의 클론성 종양, 서양 성인에서 가장 흔한 백혈병(진단 중앙 71세, 남성 2:1, 직계가족 위험 8.5배). 말초혈액·골수에 있으면 CLL, 림프절 생검으로 진단하면 SLL — 같은 세포",
+      "대부분 무증상, 림프구 비율 높은 백혈구 증가로 발견(바이러스 감염 같은 반응성 먼저 배제)",
+      "진단: 말초 B림프구 >5,000/μL + 유세포분석 pan-B(CD19, 20, 22, 23) + CD5 양성, 표면 Ig 약함 — 골수검사 없이 말초혈액 유세포분석만으로 진단. PBS에 크기 일정한 작은 성숙 림프구와 smudge cell. CD5 양성 B세포 종양은 CLL과 외투세포림프종(MCL)",
+      "진행: 빈혈·혈소판감소(말기 또는 AIHA·ITP 같은 자가면역), 저감마글로불린혈증 → 감염이 사인의 30~50%, 이차암, Richter 전환(LDH·림프절 갑작스런 증가)",
+      "예후: IGHV 변이형(60%)은 완만, 비변이형(40%)은 빠름(ZAP-70, CD38). del(17p)/TP53 = 최악, del(13q) 단독은 양호. Rai/Binet 병기, 최고위험은 Hb <10 또는 혈소판 <10만",
+      "치료: 대부분 watchful waiting. 적응: Rai III/IV 또는 Binet C, 증상성(전신증상, 진행성 골수부전, 거대 비장·림프절, 자가면역 합병증). 과거 FCR, BR → 현재 BTK 억제제(ibrutinib — 심방세동·고혈압·출혈, 2세대 zanubrutinib·acalabrutinib) 장기 복용 또는 venetoclax(BCL-2 억제) + obinutuzumab(anti-CD20) 고정기간 — chemo-free"
+     ],
+     "emphasis": [
+      "CLL은 CD5 양성(MCL과 공통), 골수검사 없이 말초 유세포분석으로 진단, 대부분 치료하지 않고 지켜본다",
+      "국내 보험상 Rai III/IV 또는 Binet C여야 1차 치료 시작 / 자가면역(AIHA, ITP)이 생기면 치료 / Richter 전환을 염두에"
+     ],
+     "jokbo": [
+      "초기 무증상 저위험 CLL = 추적 관찰이 표준",
+      "CLL 형태 문항: 성숙 림프구, CD5 양성 — 골수 림프모구 25% 이상은 CLL이 아님"
+     ],
+     "tip": "CLL = \"늙은(71) 남자 · 작은 림프구 + smudge · CD5+CD23+ · 지켜보기\"",
+     "id": "s4",
+     "keywords": [
+      "CLL",
+      "SLL",
+      "CD5",
+      "CD19",
+      "CD20",
+      "CD23",
+      "smudge",
+      "림프구증가",
+      "5",
+      "000",
+      "Richter",
+      "IGHV",
+      "TP53",
+      "del(17p)",
+      "Rai",
+      "Binet",
+      "ibrutinib",
+      "BTK",
+      "venetoclax",
+      "obinutuzumab",
+      "watchful waiting"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_25"
+      ],
+      [
+       "q_hem_cl_21_10"
+      ]
+     ]
+    },
+    {
+     "title": "한 장 정리 — CML 반응 평가 축",
+     "body": [
+      "1개월 CHR(CBC 정상) / 3개월 MR1(EMR) ≤10% — 이후 MMR 예측 / 12개월 MR2 ≈ CCyR ≤1% — 생존 보장 / 이후 MR3 = MMR ≤0.1% — 재발·진행 감소 / 수년 DMR(MR4~4.5) ≤0.01% — TFR 시도",
+      "MR 숫자는 기준값 대비 몇 log 줄었는가: MR1 = 10%, MR2 = 1%, MR3 = 0.1%, MR4 = 0.01%",
+      "TKI: imatinib(1세대) / dasatinib·nilotinib(2세대, 국내 1차) / ponatinib(3세대, T315I) / asciminib(myristoyl, STAMP)"
+     ],
+     "id": "s5",
+     "keywords": [
+      "반응",
+      "IS",
+      "CHR",
+      "EMR",
+      "MR2",
+      "MMR",
+      "DMR",
+      "TFR"
+     ],
+     "questionGroups": []
+    }
+   ],
+   "traps": [
+    "약제 문항은 T315I = ponatinib, myristoyl = asciminib 두 가지가 매년 번갈아 출제",
+    "CML 증례는 \"백혈구↑ + 혈소판↑ + 호염기구\"를 보면 바로 t(9;22). 신체진찰 Castell's method 2년 연속",
+    "CLL은 \"무증상이면 지켜본다\"가 핵심. 진단검사의학 문항에서도 CLL 형태(성숙 림프구, CD5+)를 물음",
+    "CML 예후 인자 고르기: 비장 크기, 호염기구 %(혈색소·간종대 아님)",
+    "TFR은 MMR이 아니라 DMR(MR4 이상) 수년 유지 후"
+   ],
+   "checklist": [
+    "CML: left-shift 백혈구증가 + 호염기·호산구 + 혈소판↑ / MR2 ≈ CCyR / T315I = ponatinib / myristoyl = asciminib",
+    "CLL: CD5+ B세포, 유세포분석으로 진단, 대부분 관찰, Rai III/IV·Binet C에서 치료"
+   ]
+  },
+  "이승신pf · 성인 악성림프종": {
+   "flow": "림프절병증(LAP) 평가가 핵심(크기·경도·압통·고정, 쇄골상부는 무조건 병적) → 생검은 절제생검(FNA·스테로이드 금지) → 림프구 분화 단계와 기원(배중심 유래가 가장 흔함) → indolent vs aggressive, B증상 → Ann Arbor·IPI → 치료 원칙 → 아형별 핵심(DLBCL·여포·MALT·MCL·Burkitt·NK/T) → 호지킨",
+   "sections": [
+    {
+     "title": "림프절병증(LAP) 평가 — 임상에서 가장 중요",
+     "body": [
+      "림프절은 면역반응의 집합소라 균이 들어올 때마다 커지므로 그만큼 림프종은 어디에나 생길 수 있음. 건강인에서도 턱밑·겨드랑이·서혜부는 만져질 수 있음. 크기·경도·개수가 비정상적이면 병적, 감염이나 면역 반응으로 커지므로 무조건 비정상은 아님",
+      "범위: 국소(localized)·제한(limited)·전신(generalized). 전신 림프절병증은 거의 항상 의미 있는 전신질환(감염, 림프종, 백혈병, 자가면역)",
+      "원인: 악성(림프종, 전이암, 백혈병, Kaposi), 감염(연쇄상구균 인두염, 결핵, 매독, EBV·CMV 단핵구증, HIV, 쯔쯔가무시, 톡소플라스마), 자가면역(RA, SLE, Still병), 기타(사르코이드증, Castleman, Kikuchi, Kimura), 약물(phenytoin, allopurinol, carbamazepine), 혈청병",
+      "병력: 시작·경과, 인후통·기침·발열·야간발한·체중감소, 압통, 나이·직업·애완동물·성생활, 최근 약물 / 진찰: 쇄골상부, 겨드랑이, 서혜부 좌우 비교, 크기·경도·압통·고정, 비장비대",
+      "림프종 시사: 크고 분리됨, 고무 같은(rubbery) 단단함, 잘 움직임, 압통 대개 없음 / 전이암 시사: 돌처럼 딱딱(hard), 주변 조직에 고정",
+      "쇄골상부 림프절은 무조건 병적(백혈병·림프종·고형암 전이, 좌측 쇄골상부(Virchow)는 위장관·비뇨생식기·하반신에서 올라옴)",
+      "생검 대상: ① 흔한 고령자의 단단하고 압통 없는 단발 경부 림프절 ② 쇄골상부 림프절 ③ 림프종을 시사하는 단단하고 움직이는 단발·전신 림프절. 일차진료에서 생검이 필요한 LAP는 5% 미만"
+     ],
+     "emphasis": [
+      "앞부분(림프절병증 평가)이 임상적으로 더 중요 — 이비인후과·내과 누구든 써먹는 지식, CT 판독에도 림프절 언급은 항상 있다",
+      "림프절 하나를 만지면 만질 수 있는 모든 부위(목·겨드랑이·서혜부)를 만지는 게 원칙",
+      "쇄골상부 림프절은 무조건 병적 — 백혈병·림프종·고형암 전이, 그리고 결핵도 잘 침범한다",
+      "야간발한은 림프종이나 결핵을 시사 / 단단한 돌덩이는 고형암 전이, 고무 같으면 림프종, 아프면 염증"
+     ],
+     "jokbo": [
+      "경부 + 서혜부 침범 = Ann Arbor III (병리 문항)"
+     ],
+     "id": "s1",
+     "keywords": [
+      "림프절병증",
+      "림프절",
+      "쇄골상부",
+      "Virchow",
+      "고무",
+      "단단",
+      "압통",
+      "결핵",
+      "키쿠치",
+      "전이암",
+      "야간발한",
+      "생검"
+     ],
+     "questionGroups": []
+    },
+    {
+     "title": "생검 방법 — FNA 말고 절제생검",
+     "body": [
+      "림프종이 조금이라도 의심되면 세침흡인(FNA)을 첫 검사로 하지 않음 — 세포 몇 개로는 아형 판정 불가, 림프절 구조 전체를 봐야 함 → 절제생검(excisional)이 최선, 너무 크면 절개생검(incisional), 위치가 나쁘면 초음파 유도 중심부 바늘생검(core needle)",
+      "FNA는 두경부암 전이가 분명할 때만",
+      "진단 전 스테로이드 투여 금지(림프종 세포가 줄어 위음성)"
+     ],
+     "emphasis": [
+      "림프종 의심되면 FNA 절대 금지, 절제생검이 최선 — 림프절 구조를 봐야 아형 구분",
+      "림프종이 배제 안 되면 스테로이드 함부로 쓰지 말 것(위음성)"
+     ],
+     "jokbo": [
+      "쇄골상부 3cm + 원인불명 발열 + 체중감소일 때 다음 처치 = 절제생검 (FNA·스테로이드·PET 먼저 아님)"
+     ],
+     "id": "s2",
+     "keywords": [
+      "FNA",
+      "세침흡인",
+      "절제생검",
+      "excisional",
+      "스테로이드",
+      "조직검사",
+      "생검"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_28",
+       "q_hem_ly_18_56"
+      ]
+     ]
+    },
+    {
+     "title": "림프구 분화와 림프종의 기원·분류",
+     "body": [
+      "골수에서 B·T 계열로 나뉜 뒤 B세포는 미경험(naive) 상태로 림프절에 들어가 항원을 만나 배중심(germinal center)에서 훈련. 크고 활발히 분열하는 centroblast(dark zone)와 작은 centrocyte가 체성 과돌연변이(SHM)와 클래스 전환(CSR)을 거치고 선별된 세포가 형질세포·기억 B세포가 됨 → DNA 절단·재배열이 반복되어 우연한 염색체 전위가 생기기 쉬움 → 배중심 유래 림프종(DLBCL, 여포림프종)이 가장 흔함",
+      "분화 단계별: 골수 전구 B세포 → B-ALL / naive B(primary follicle) → CLL/SLL, 외투세포림프종(mantle zone) / 배중심 centroblast → DLBCL, Burkitt / centrocyte → 여포림프종 / marginal zone → 변연부 림프종(MALT) / 형질세포 → 다발골수종, Waldenström / 흉선 T전구·말초 T → T-ALL·림프모구림프종 / PTCL, 균상식육종",
+      "비호지킨(B > T)과 호지킨(약 10%, Reed-Sternberg 세포). 증식 속도로 indolent(완만)·aggressive(공격적). 가장 흔한 것은 DLBCL(31%), 여포(21%), MALT(8%)",
+      "위험요인: 나이(40세 이후 증가), 면역결핍(HIV, 장기이식, 자가면역). 감염원: EBV — Burkitt, 일차 CNS DLBCL, 호지킨, 이식 후 림프증식질환, 림프절외 NK/T세포림프종 / HTLV-1 — ATLL(일본 남부) / HIV — DLBCL·호지킨 등 / H. pylori — 위 MALT"
+     ],
+     "emphasis": [
+      "배중심에서 재배열이 많이 일어나 DLBCL·여포림프종이 가장 흔하다 — 세포 이름(centroblast/centrocyte)에 익숙해지면 아형이 연결된다"
+     ],
+     "tip": "배중심 \"blast(큰 세포) → DLBCL·Burkitt, cyte(작은 세포) → 여포\"",
+     "id": "s3",
+     "keywords": [
+      "배중심",
+      "germinal center",
+      "centroblast",
+      "centrocyte",
+      "여포",
+      "외투",
+      "marginal",
+      "형질세포",
+      "비호지킨",
+      "호지킨",
+      "indolent",
+      "aggressive",
+      "DLBCL",
+      "EBV",
+      "H. pylori",
+      "HTLV-1",
+      "HIV"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_ly_19_08"
+      ],
+      [
+       "q_hem_ly_19_11"
+      ]
+     ]
+    },
+    {
+     "title": "임상 평가·병기(Ann Arbor, IPI)와 치료 원칙",
+     "body": [
+      "B 증상 = 발열, 야간발한, 6개월간 10% 이상 체중감소. 림프절 밖 침범(골수, 위장관, 피부)이 있으면 뼈 통증·소화기 불편감. 혈액검사(CBC, 화학, LDH, β2-microglobulin, 단백전기영동, 바이러스 표지자, 호지킨은 ESR)는 진단이 아니라 예후·치료 대비용, 진단은 반드시 조직검사. 병기는 경부·흉부·복부·골반 CT와 PET-CT",
+      "Ann Arbor: I 림프절 한 구역 / II 횡격막 같은 쪽 두 구역 이상 / III 횡격막 위아래 양쪽 / IV 림프절 외 장기 미만성 침범(간, 폐, 골수 등)",
+      "IPI(비호지킨) 각 1점: 나이 >60, LDH 상승, ECOG ≥2, Ann Arbor III–IV, 림프절외 침범 >1곳 → 0~1 low / 2 low-int / 3 high-int / 4~5 high. 변형: FLIPI(여포), MIPI(외투세포)",
+      "치료 원칙: Indolent + 국한 → 방사선 / Indolent + 진행 → 무증상이면 경과관찰(일찍 치료해도 생존 이득 없음) / Aggressive + 국한 → (R-)CHOP 3~4주기 ± 방사선 / Aggressive + 진행 → (R-)CHOP 6주기, 완치 목표 / 림프모구림프종 → ALL처럼 / Burkitt → 즉시 강력한 병합항암 + CNS 예방",
+      "CHOP = cyclophosphamide, doxorubicin(H; 탈모 100%), vincristine(O), prednisolone. Rituximab(anti-CD20) 추가 R-CHOP으로 생존 향상",
+      "Rituximab은 B형간염 재활성화 — HBsAg 양성은 물론 HBsAg 음성·anti-HBc 양성이어도 항바이러스 예방(entecavir, tenofovir)을 치료 종료 후 1년까지"
+     ],
+     "emphasis": [
+      "Indolent는 무증상이면 기다려도 된다(일찍 치료해도 생존 이득 없음), aggressive는 즉시 치료하고 완치를 노린다",
+      "Rituximab은 HBV 재활성화 — HBsAg 음성이라도 anti-HBc 양성이면 예방, 치료 후 1년까지"
+     ],
+     "jokbo": [
+      "76세 DLBCL IPI 계산(나이, LDH, 병기, 수행능력, 림프절외) / 1차 치료는 항암치료"
+     ],
+     "tip": "IPI = \"APLES\" — Age>60, Performance(ECOG≥2), LDH↑, Extranodal>1, Stage III–IV",
+     "id": "s4",
+     "keywords": [
+      "B증상",
+      "발열",
+      "야간발한",
+      "체중감소",
+      "Ann Arbor",
+      "병기",
+      "IPI",
+      "LDH",
+      "ECOG",
+      "PET-CT",
+      "R-CHOP",
+      "rituximab",
+      "HBV",
+      "B형간염",
+      "경과관찰",
+      "방사선"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_ly_21_59"
+      ],
+      [
+       "q_hem_ly_21_60"
+      ],
+      [
+       "q_hem_ly_21_66"
+      ],
+      [
+       "q_hem_ly_20_62"
+      ],
+      [
+       "q_hem_ly_20_64"
+      ],
+      [
+       "q_hem_ly_19_14"
+      ],
+      [
+       "q_hem_ly_19_15"
+      ],
+      [
+       "q_hem_ly_19_18"
+      ],
+      [
+       "q_hem_ly_18_58"
+      ],
+      [
+       "q_hem_ly_17_35"
+      ],
+      [
+       "q_hem_ly_16_40"
+      ],
+      [
+       "q_hem_ly_16_41"
+      ]
+     ]
+    },
+    {
+     "title": "비호지킨 아형별 핵심",
+     "body": [
+      "DLBCL: 가장 흔한 비호지킨, 공격적이지만 완치 가능. 국한(I, 비거대 II)은 R-CHOP 3~4 ± 방사선(완치 70~90%), 진행은 6~8주기(60~70%). 최근 1차 치료가 Pola-R-CHP — polatuzumab vedotin은 CD79b 표적 ADC(MMAE 결합), 같은 미세관 억제제인 vincristine을 빼고 넣어 무진행생존 좋아짐(전체생존 이득은 미증명). GCB형이 ABC형보다 예후 좋음. 골수·고환 침범 등은 CNS 예방. 재발: 구제항암 후 자가이식, 12개월 내 조기 재발·불응이면 CAR-T, 이중특이항체(glofitamab·epcoritamab: CD20×CD3), pola-BR",
+      "여포림프종: t(14;18), BCL2 과발현(아폽토시스 억제). Centroblast 수로 grade I~III, 3B는 DLBCL처럼 치료. Indolent — 무증상이면 경과관찰(GELF 기준), 치료 시 R-bendamustine(R-CHOP보다 독성 적음, 탈모 없음). 거의 항상 재발, 약 40%가 DLBCL로 전환",
+      "MALT 림프종(림프절외 변연부): 만성 염증과 연관 — 위 H. pylori, 침샘 Sjögren, 갑상선 하시모토, 눈 Chlamydia psittaci, 피부 Borrelia, 소장 Campylobacter jejuni. t(11;18) API2-MALT1. H. pylori 양성 위 MALT는 제균치료만으로 호전(t(11;18) 양성은 제균에 반응 낮음), 국한은 방사선, 진행은 R-bendamustine",
+      "외투세포림프종(MCL): t(11;14), cyclin D1(BCL1) 과발현, CD5+CD23−CD10−. 남성, 63세, 진단 시 70%가 IV기(골수·말초혈액), 위장관을 용종 모양으로 침범(lymphomatous polyposis). 중간 등급이며 SOX11 음성형은 완만, blastic형은 공격적. BTK 억제제",
+      "Burkitt: MYC 전위 t(8;14)(t(2;8), t(8;22)), CD10+, 배가시간 <24시간으로 극도로 공격적, CNS 침범 잦아 R-hyper-CVAD(사이클로포스파미드 증량)와 CNS 예방. 종양용해 고위험",
+      "림프절외 NK/T세포림프종(비강형): 아시아에 많고 거의 모두 EBV 연관, 코막힘·코피·부비동 종괴. 국한은 동시항암방사선 + 항암. B세포가 아니므로 rituximab은 도움 안 됨. 말초 T세포림프종은 대체로 예후 나쁨(ALK+ ALCL, 피부 T세포 제외), CD30+ 아형은 brentuximab"
+     ],
+     "emphasis": [
+      "DLBCL 1차가 Pola-R-CHP로 바뀜(CD79b, vincristine 빼고). 무진행생존은 좋지만 전체생존은 미증명",
+      "H. pylori 위 MALT는 제균만으로 좋아진다"
+     ],
+     "jokbo": [
+      "Rituximab이 도움 안 되는 것 = 림프절외 NK/T세포림프종 / CD20 표적 = rituximab, obinutuzumab",
+      "EBV와 관련 없는 림프종 = 위 MALT(H. pylori) / H. pylori 제균으로 호전 = 위 MALT, ITP",
+      "DLBCL R-CHOP보다 나은 PFS의 ADC = polatuzumab vedotin(CD79b)",
+      "DLBCL 예후: LDH 정상이면 좋다, GCB형 > ABC형, B증상·골수침범·double hit은 나쁨",
+      "외투세포림프종 = t(11;14) 특이적"
+     ],
+     "tip": "전위 짝 \"8;14 Burkitt(MYC) · 14;18 여포(BCL2) · 11;14 외투(cyclin D1) · 11;18 MALT\"",
+     "id": "s5",
+     "keywords": [
+      "DLBCL",
+      "Pola-R-CHP",
+      "polatuzumab",
+      "CD79b",
+      "GCB",
+      "ABC",
+      "여포",
+      "t(14;18)",
+      "BCL2",
+      "MALT",
+      "H. pylori",
+      "t(11;18)",
+      "외투세포",
+      "MCL",
+      "t(11;14)",
+      "cyclin D1",
+      "SOX11",
+      "Burkitt",
+      "MYC",
+      "t(8;14)",
+      "NK/T",
+      "비강형",
+      "CD30",
+      "brentuximab"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_29",
+       "q_hem_ly_18_57"
+      ],
+      [
+       "q_hem_22_30",
+       "q_hem_ly_16_12"
+      ],
+      [
+       "q_hem_22_s3"
+      ],
+      [
+       "q_hem_ly_21_64"
+      ],
+      [
+       "q_hem_ly_20_63"
+      ],
+      [
+       "q_hem_ly_20_65"
+      ],
+      [
+       "q_hem_ly_17_33"
+      ],
+      [
+       "q_hem_ly_16_38"
+      ]
+     ]
+    },
+    {
+     "title": "호지킨림프종",
+     "body": [
+      "고전적 호지킨(cHL): 결절경화형, 림프구풍부형, 혼합세포형, 림프구고갈형. 배중심 B세포 유래 Reed-Sternberg 세포(CD30+, CD15+)가 PD-L1을 과발현해 T세포를 무력화",
+      "두 번의 발병 정점, HIV·EBV 연관. 무통성 림프절비대(목, 쇄골상부, 겨드랑이), 절반 이상 종격동 침범, 횡격막 아래는 드묾, B 증상 1/3, 드물게 가려움·음주 시 림프절 통증",
+      "비호지킨보다 인접 림프절로 연속적으로 퍼짐",
+      "치료: 초기 ABVD ± 방사선, 진행 ABVD 6주기(최근 bleomycin 대신 brentuximab: A-AVD, 또는 nivolumab-AVD), 재발: brentuximab vedotin(CD30 ADC), 구제항암 + 자가이식, 항PD-1(pembrolizumab, nivolumab)",
+      "결절성 림프구우세형(NLPHL): popcorn(L&H) 세포, CD20+, CD30·CD15 음성, 완만한 B세포 림프종에 가까움"
+     ],
+     "emphasis": [
+      "호지킨은 CD30, PD-L1 — 그래서 brentuximab·면역관문억제제"
+     ],
+     "jokbo": [
+      "호지킨 = 연속적 림프절 침범"
+     ],
+     "tip": "호지킨 \"RS세포 · CD15/30 · 인접 연속 전파 · 음주 통증\"",
+     "id": "s6",
+     "keywords": [
+      "호지킨",
+      "Reed-Sternberg",
+      "CD30",
+      "CD15",
+      "PD-L1",
+      "결절경화",
+      "ABVD",
+      "brentuximab",
+      "nivolumab",
+      "pembrolizumab",
+      "NLPHL",
+      "popcorn",
+      "음주 시 통증",
+      "종격동"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_ly_17_34"
+      ]
+     ]
+    },
+    {
+     "title": "한 장 정리 — 림프종 아형 한눈에",
+     "body": [
+      "DLBCL: GCB/ABC, CD20, CD79b / 공격 / (Pola-)R-CHOP/CHP, 재발 CAR-T·이중항체",
+      "여포: t(14;18) BCL2 / 완만 / 무증상 관찰, R-bendamustine",
+      "MALT: t(11;18), H. pylori / 완만 / 위: 제균, 국한 RT",
+      "외투세포: t(11;14) cyclin D1, CD5+ / 중간 / BTK 억제제 등",
+      "Burkitt: MYC t(8;14), CD10+ / 극공격 / 강력 항암 + CNS 예방",
+      "NK/T 비강형: EBV / 공격 / CCRT, rituximab 무효",
+      "cHL: CD30, CD15, PD-L1 / — / ABVD, brentuximab, anti-PD-1"
+     ],
+     "id": "s7",
+     "keywords": [
+      "아형",
+      "유전",
+      "표지",
+      "속도",
+      "치료"
+     ],
+     "questionGroups": []
+    }
+   ],
+   "traps": [
+    "림프절병증 평가(절제생검, FNA·스테로이드 금지)는 교수님이 \"가장 중요\"라 한 파트 — 증례형으로 계속 나올 가능성 높음",
+    "감염원 문항은 \"아닌 것\"과 \"맞는 것\"이 번갈아: 위 MALT = H. pylori(EBV 아님), NK/T = EBV",
+    "MALT 원인균 선지는 다른 부위 MALT 원인(눈 Chlamydia, 피부 Borrelia, 소장 Campylobacter) — 부위를 정확히",
+    "신약 이름(polatuzumab, obinutuzumab)을 영어 철자로 쓰는 주관식 대비",
+    "CD20 표적 = rituximab, obinutuzumab (alemtuzumab = CD52, caplacizumab = vWF(TTP), bendamustine = 알킬화제)",
+    "H. pylori 제균으로 호전 = 위 MALT와 ITP",
+    "배가시간 <24시간 = Burkitt / MYC·BCL2 동시 = double-expressor DLBCL / Hb <12는 FLIPI(여포)"
+   ],
+   "checklist": [
+    "림프절: 쇄골상부 무조건 병적, 림프종 의심 시 절제생검(FNA·스테로이드 금지)",
+    "IPI 5인자: 나이 >60, LDH, ECOG ≥2, III–IV기, 림프절외 >1 / DLBCL 1차 Pola-R-CHP(CD79b)",
+    "위 MALT = H. pylori 제균 / NK/T = EBV, rituximab 무효 / 호지킨 = CD30·PD-L1, 연속 전파"
+   ]
+  },
+  "이승신pf · 출혈·혈전질환 (ITP·DIC·항응고)": {
+   "flow": "지혈 2단계(1차 혈소판·vWF / 2차 응고인자) → 1차 vs 2차 장애 구별 → 검사 패턴(PT·aPTT·PFA·혼합검사) → 혈소판감소증(가성 먼저) → ITP 치료 → TTP/HUS·vWD·후천성 억제제 → 혈전과 DIC → 항혈전제 표적",
+   "sections": [
+    {
+     "title": "지혈의 두 단계와 1차 vs 2차 장애",
+     "body": [
+      "1차 지혈 = 혈소판 마개: 혈관 손상 → 드러난 collagen에 vWF 붙고 혈소판이 GPIb-IX-V로 vWF에 부착(adhesion) → 활성화되어 ADP·TXA2·serotonin 분비, GPIIb/IIIa 구조 변화로 fibrinogen 매개 응집(aggregation). 주인공 = 혈소판, 내피세포, vWF, collagen",
+      "2차 지혈 = 응고인자 연쇄로 fibrin 생성: tissue factor(조직인자)-VIIa가 시작, 활성 혈소판 인지질 위에서 증폭",
+      "평상시 내피세포는 NO, prostacyclin, CD39(ADPase), thrombomodulin, t-PA, TFPI, heparan sulfate로 항혈전 유지. vWF는 내피세포가 만들지만 혈소판 부착을 돕는 친혈전 인자. 항응고계 antithrombin, protein C/S, TFPI / 섬유소용해 plasminogen activator가 plasmin 만들고 PAI·TAFI·α2-antiplasmin이 브레이크",
+      "1차(혈소판) 장애: 외상 직후 출혈, 표재성(피부·점막·코·위장관·비뇨기), 점상출혈(petechiae 2mm), 반상출혈(>1cm), 국소 압박 효과적 / 2차(응고인자) 장애: 수 시간~수일 지연, 심부(관절·근육·후복막), 혈종·혈관절증, 지속적 전신 치료 필요",
+      "입안의 혈액 물집(wet purpura)과 망막출혈은 생명을 위협하는 출혈의 전조"
+     ],
+     "jokbo": [
+      "1차 지혈에 관여하지 않는 것 = tissue factor / 내피세포 작용 중 다른 하나 = vWF(친혈전)"
+     ],
+     "tip": "\"1차 = 피부·점막·즉시·압박 OK(혈소판), 2차 = 관절·근육·지연(응고인자)\"",
+     "id": "s1",
+     "keywords": [
+      "1차 지혈",
+      "2차 지혈",
+      "vWF",
+      "GPIb",
+      "GPIIb/IIIa",
+      "collagen",
+      "tissue factor",
+      "내피세포",
+      "점상출혈",
+      "혈종",
+      "관절",
+      "NO",
+      "prostacyclin",
+      "thrombomodulin"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_34"
+      ],
+      [
+       "q_hem_bl_21_48"
+      ],
+      [
+       "q_hem_bl_21_53"
+      ],
+      [
+       "q_hem_bl_20_69"
+      ],
+      [
+       "q_hem_bl_20_72"
+      ],
+      [
+       "q_hem_bl_19_67"
+      ]
+     ]
+    },
+    {
+     "title": "응고검사와 패턴 판독",
+     "body": [
+      "PT(INR): 외인성 VII, X, V, II, fibrinogen. INR = (환자 PT/정상 평균)^ISI",
+      "aPTT: 내인성 XII, XI, IX, VIII, X, V, II, PK, HMWK",
+      "PFA-100: 혈소판 기능 선별(closure time). 혈소판 <10만, Hct <30%, NSAID, 아칸 채혈, O형(vWF 낮음)에서 연장. 연장 시 재검·병력·가족력 확인. 모든 수술 전 routine은 비용 대비 효과 낮음",
+      "혼합검사: PT/aPTT 연장 시 정상혈장과 섞어 교정되면 인자 결핍, 교정 안 되면 억제제(inhibitor). 결핍이면 특정 인자 검사: PT 단독이면 VII / aPTT 단독이면 VIII, IX, XI, XII / 둘 다면 I, II, V, X",
+      "패턴: 혈소판 정상 + PT·aPTT 정상 + PFA 연장 → 혈소판 기능 이상/vWD 의심(혈소판응집검사, vWF 항원·활성) / aPTT 단독 연장(과거력 없는 성인) → 혼합검사(교정 안 되면 후천성 억제제 — 주로 VIII, 또는 lupus anticoagulant) / 혈소판만 감소 → ITP(가성 혈소판감소·약물 먼저 배제) / PT·aPTT 연장 + 섬유소원 감소 + D-dimer 상승 + 혈소판 감소 → DIC"
+     ],
+     "jokbo": [
+      "PFA만 연장 + 혈소판·PT·aPTT 정상 소아 출혈의 다음 검사 = 혈소판응집검사 / 성인 aPTT 단독 연장의 다음 검사 = mixing test"
+     ],
+     "tip": "PT = 외인성(7) \"PeT(7) — 와파린\", aPTT = 내인성 \"PiTT(8·9·11·12) — 헤파린\"",
+     "id": "s2",
+     "keywords": [
+      "PT",
+      "INR",
+      "aPTT",
+      "PFA-100",
+      "혼합검사",
+      "mixing",
+      "억제제",
+      "inhibitor",
+      "외인성",
+      "내인성",
+      "VII",
+      "VIII",
+      "IX",
+      "XI",
+      "XII",
+      "lupus anticoagulant"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_37"
+      ],
+      [
+       "q_hem_bl_21_57"
+      ],
+      [
+       "q_hem_bl_19_68"
+      ]
+     ]
+    },
+    {
+     "title": "혈소판감소증과 ITP",
+     "body": [
+      "혈소판은 거핵구에서 나오며 TPO는 간에서(신장 아님). 수명 7~10일, 1/3은 비장에 있어 비장비대 시 감소하지만 4만 미만은 드묾",
+      "기전: 생산 감소(골수), 비장 격리, 파괴 증가(약물·바이러스·ITP / 비면역 HUS, TTP, DIC), 그리고 가성 혈소판감소(EDTA에서 혈소판 응집 → 시트르산 튜브로 재검). 약물 유발은 노출 후 중앙 21일(재노출 시 24시간 내), 중단 후 7~10일 회복",
+      "ITP: 다른 원인 없이 혈소판 <10만, 항혈소판 항체(주로 GPIIb/IIIa)가 붙은 혈소판을 비장 대식세포가 Fc 수용체로 잡아먹고 거핵구 생성도 억제. 소아는 바이러스 후 급성·자연호전, 성인은 만성. 이차성 원인(SLE, HIV, HCV, H. pylori — 양성이면 제균) 배제. PBS 거대혈소판. Coombs 양성 용혈 동반이면 Evans 증후군. 골수검사는 routine 아님 — 스테로이드 무반응, 설명 안 되는 소견, 60세 이상(MDS 감별)일 때",
+      "치료 적응: 혈소판 <2~3만 / 입원: 의미 있는 출혈, <5,000, wet purpura. 혈소판 수혈은 출혈 시 가능하나 대부분 반응 없음",
+      "1차: 스테로이드(dexamethasone, prednisolone) — 심한 출혈은 + IVIG 또는 anti-Rh(D)(Rh 양성에서만) / 2차: TPO 수용체 작용제(eltrombopag, romiplostim, avatrombopag), 비장절제(진단 1년 후, 백신 후 — 요즘 거의 안 함), 난치성: rituximab, azathioprine, Syk 억제제 fostamatinib"
+     ],
+     "jokbo": [
+      "ITP 병인 = GPIIb/IIIa 항체 / 1차 실패 시 TPO 작용제 = eltrombopag / 고립성 혈소판감소 = ITP",
+      "주로 정맥혈전 = protein C 결핍 / PNH 사망 1위 = 혈전 / TPO는 간에서 생성, 비장비대로 2만 이하는 드묾"
+     ],
+     "tip": "ITP 치료 사다리 \"스테로이드(±IVIG) → TPO작용제 → 비장절제·리툭시맙\"",
+     "id": "s3",
+     "keywords": [
+      "혈소판감소",
+      "가성 혈소판감소",
+      "EDTA",
+      "시트르산",
+      "ITP",
+      "면역혈소판감소",
+      "GPIIb/IIIa",
+      "스테로이드",
+      "IVIG",
+      "anti-D",
+      "eltrombopag",
+      "romiplostim",
+      "비장절제",
+      "rituximab",
+      "Evans",
+      "H. pylori"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_bl_21_58"
+      ],
+      [
+       "q_hem_bl_20_70"
+      ],
+      [
+       "q_hem_bl_19_70"
+      ],
+      [
+       "q_hem_bl_17_17"
+      ],
+      [
+       "q_hem_bl_17_18"
+      ],
+      [
+       "q_hem_bl_17_19"
+      ]
+     ]
+    },
+    {
+     "title": "TTP/HUS·vWD·후천성 억제제",
+     "body": [
+      "TTP/HUS: 혈소판감소 + 미세혈관병성 용혈빈혈(MAHA, schistocyte) + 발열·신부전·의식변화. Coombs 음성, 간접 빌리루빈·LDH 상승, haptoglobin 감소. TTP는 ADAMTS13에 대한 자가항체로 vWF 다량체를 못 잘라 생기며 치료는 혈장교환(치료 전 ADAMTS13 검사). HUS는 E. coli O157:H7 등으로 주로 신장 침범, 지지요법",
+      "von Willebrand병: 가장 흔한 유전성 출혈질환(상염색체 우성, 0.1~1%). vWF는 ① 혈소판 부착 ② VIII 인자 운반(반감기 연장) → 출혈시간과 aPTT 연장. 점막·월경 출혈. O형은 vWF가 AB형의 절반. 치료 DDAVP, tranexamic acid",
+      "후천성 응고인자 억제제: 주로 VIII 자가항체(고령, 자가면역, 암, 임신). aPTT 연장, PT·TT 정상, 혼합검사로 교정 안 됨. 초기 심한 출혈, 사망 8~22%, 스테로이드·cyclophosphamide",
+      "Lupus anticoagulant는 여러 인자를 억제하지만 임상적으로는 동·정맥 혈전"
+     ],
+     "jokbo": [
+      "TMA = Coombs 음성 / TTP 의심(발열·경련·신부전·schistocyte)이면 치료 전 ADAMTS13 검사"
+     ],
+     "id": "s4",
+     "keywords": [
+      "TTP",
+      "HUS",
+      "ADAMTS13",
+      "미세혈관병성",
+      "분열적혈구",
+      "schistocyte",
+      "혈장교환",
+      "vWD",
+      "von Willebrand",
+      "DDAVP",
+      "desmopressin",
+      "tranexamic",
+      "VIII 억제제",
+      "lupus anticoagulant"
+     ],
+     "questionGroups": []
+    },
+    {
+     "title": "혈전과 DIC",
+     "body": [
+      "Virchow 삼요소(정체, 혈관손상, 과응고) → 동맥혈전(관상동맥, 뇌졸중)과 정맥혈전(DVT, 폐색전)",
+      "DIC 원인: 패혈증, 암(APL), 산과 합병증, 외상, 독소. 혈관 안에서 광범위하게 응고 → 장기에 허혈 + 응고인자·혈소판 소모로 정작 출혈이 주 증상",
+      "검사: PT/aPTT 연장(인자 소모), 섬유소원 감소, FDP/D-dimer 증가(섬유소 생성·용해), 혈소판 감소, AT-III 감소, PBS schistocyte. 사망률 30~80%",
+      "치료: ① 원인 제거 ② 보충 — FFP(1.5배 연장 시 5~10 mL/kg), 동결침전제제(섬유소원 <100), 혈소판(1~2만 이하) ③ 만성 DIC·혈전 시 heparin(출혈 주의)",
+      "간부전에서는 비타민 K 의존 인자(II, VII, IX, X, protein C/S)와 V 인자(비타민 K 비의존 — 간부전 지표)가 감소. 과교정하면 혈전 위험"
+     ],
+     "jokbo": [
+      "DIC = 인자 소모와 fibrin 생성으로 PT/aPTT 연장 + D-dimer 증가, 섬유소원 감소, 혈소판 감소"
+     ],
+     "id": "s5",
+     "keywords": [
+      "Virchow",
+      "DIC",
+      "파종성",
+      "섬유소원",
+      "FDP",
+      "D-dimer",
+      "FFP",
+      "동결침전",
+      "cryoprecipitate",
+      "헤파린",
+      "간부전",
+      "비타민 K",
+      "패혈증"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_bl_18_48",
+       "q_hem_bl_17_20"
+      ],
+      [
+       "q_hem_22_35"
+      ]
+     ]
+    },
+    {
+     "title": "항혈전제 — 표적과 부작용",
+     "body": [
+      "Aspirin — COX(TXA2 억제), 비가역 / Clopidogrel·prasugrel·ticagrelor — P2Y12(ADP 수용체), thienopyridine 비가역, ticagrelor 가역·빠름 / Abciximab·eptifibatide·tirofiban — GPIIb/IIIa, 주사제",
+      "Heparin(UFH) — antithrombin 활성화(트롬빈·Xa 억제), aPTT 감시, 해독제 protamine, HIT·골다공증 / LMWH·fondaparinux — AT 경유 Xa ≫ 트롬빈, 감시 불필요(신기능 CCr<50·비만은 anti-Xa)",
+      "Warfarin — 비타민 K 길항(II, VII, IX, X, protein C/S 카르복실화 억제), PT/INR 2~3, 비경구 항응고와 최소 5일 겹침 / DOAC: rivaroxaban·apixaban·edoxaban(Xa), dabigatran(트롬빈). argatroban은 정맥 트롬빈 억제제",
+      "Warfarin은 VII 인자 반감기가 가장 짧아 PT가 먼저 반영. 부작용 ① 피부괴사(반감기 짧은 protein C가 먼저 떨어져 초기 일시적 과응고) ② 출혈(해독: 비타민 K, 급하면 FFP) ③ 태아 독성 — 임신 중 금기",
+      "Heparin은 대식세포가 제거(반감기 30~60분). HIT: heparin이 PF4에 붙어 새 항원 → 그 항체가 혈소판 활성화 → 혈소판감소는 심하지 않고(<2만 드묾) 오히려 혈전. 치료: heparin 중단, 대체 항응고제(직접 트롬빈·Xa 억제제), 혈소판 수혈 금지, 혈소판 회복 전 warfarin 금지(피부괴사), DVT 평가",
+      "혈전용해제: streptokinase, urokinase, alteplase, tenecteplase, reteplase"
+     ],
+     "jokbo": [
+      "Anti-Xa assay는 aPTT보다 헤파린 농도에 특이적 / DOAC 농도 표준검사는 PT·aPTT 아님 / LMWH는 감시 필수 아님 / 와파린은 VIII이 아닌 II·VII·IX·X",
+      "Heparin = aPTT, warfarin = PT / 안티트롬빈 강화 + TFPI 방출 = heparin",
+      "약제-표적 오류 = clopidogrel–GPIIb/IIIa(정답 P2Y12) / warfarin = vitamin K 길항(수용체 억제 표현은 오류)",
+      "Warfarin 틀린 것 = 임신 중 안전 1차 약제 / 초기 병용 필요, 과량 출혈 시 FFP"
+     ],
+     "tip": "\"헤파린-aPTT-protamine, 와파린-PT-비타민K\" / HIT = 혈소판↓인데 혈전, 수혈·와파린 금지",
+     "id": "s6",
+     "keywords": [
+      "aspirin",
+      "clopidogrel",
+      "P2Y12",
+      "ticagrelor",
+      "GPIIb/IIIa",
+      "abciximab",
+      "heparin",
+      "LMWH",
+      "anti-Xa",
+      "warfarin",
+      "비타민 K",
+      "DOAC",
+      "rivaroxaban",
+      "apixaban",
+      "edoxaban",
+      "dabigatran",
+      "HIT",
+      "피부괴사",
+      "protamine"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_36"
+      ],
+      [
+       "q_hem_bl_19_s2"
+      ],
+      [
+       "q_hem_bl_18_s5"
+      ]
+     ]
+    },
+    {
+     "title": "한 장 정리 — 출혈 검사 알고리즘과 혈소판감소 질환",
+     "body": [
+      "CBC·PT·aPTT·섬유소원 → 혈소판 정상·응고 정상이면 PFA·vWF·혈소판응집 / PT 또는 aPTT 연장이면 혼합검사 → 교정됨 = 인자 결핍(특정 인자 검사), 교정 안 됨 = 억제제/LA",
+      "ITP: 혈소판만↓, 응고 정상 → 스테로이드 ± IVIG, 2차 TPO 작용제",
+      "TTP: MAHA, Coombs 음성, ADAMTS13↓ → 혈장교환",
+      "DIC: PT·aPTT↑, 섬유소원↓, D-dimer↑ → 원인 제거, FFP·동결침전·혈소판",
+      "HIT: heparin 후 5~10일, 혈전 → heparin 중단, 대체 항응고제, 혈소판 수혈·warfarin 금지"
+     ],
+     "id": "s7",
+     "keywords": [
+      "알고리즘",
+      "혼합검사",
+      "ITP",
+      "TTP",
+      "DIC",
+      "HIT"
+     ],
+     "questionGroups": []
+    }
+   ],
+   "traps": [
+    "25년도부터 지혈 문항 비중이 크게 늘어남(9~12, 34~37번 등 8문항)",
+    "검사 선택형: \"어떤 검사가 이상한가\"로 결정 — PFA만 이상이면 혈소판 기능, aPTT만 이상이면 혼합검사, 혈소판만 이상이면 ITP",
+    "약제 문항 함정: clopidogrel = P2Y12(GPIIb/IIIa 아님), warfarin 인자에 VIII 끼워넣기, LMWH 감시 필수, DOAC를 PT로 감시",
+    "TMA 증례는 발열·신경·신장·MAHA + Coombs 음성 = ADAMTS13. PF4(HIT), O157(HUS)이 오답 단골",
+    "주로 정맥혈전 = protein C 결핍 (PV·APS·고호모시스테인혈증은 동·정맥 모두, PNH도 정맥 위주라 이의 소지)",
+    "heparin 7일째 혈소판 25만→9만 + 부종 = HIT → heparin 중단, argatroban 등 대체(LMWH도 교차반응)"
+   ],
+   "checklist": [
+    "지혈: 1차 = 혈소판·vWF·collagen·내피 / PFA만 연장 = 혈소판 기능 / aPTT만 연장 = 혼합검사",
+    "항혈전: clopidogrel = P2Y12, heparin = AT(aPTT), warfarin = II·VII·IX·X(PT, 임신 금기), LMWH 감시 불필요, anti-Xa가 헤파린 특이적",
+    "DIC: PT/aPTT↑, 섬유소원↓, D-dimer↑, 혈소판↓ / ITP: GPIIb/IIIa, 스테로이드 후 TPO 작용제 / TTP: ADAMTS13, 혈장교환"
+   ]
+  },
+  "이승신pf · 형질세포종양 (다발골수종)": {
+   "flow": "형질세포·M단백(SPEP·IFE·FLC) → CRAB(고칼슘·신부전·빈혈·뼈) + 감염 → MGUS vs 무증상 vs MM 정의 → ISS(β2M·알부민) → 치료(이식 가능 여부 → 고용량 melphalan + 자가이식, 약제군) → Waldenström·POEMS·아밀로이드증",
+   "sections": [
+    {
+     "title": "형질세포와 M단백",
+     "body": [
+      "형질세포는 항체를 만드는 최종 분화 B세포, 그 단클론 종양이 다발골수종, Waldenström, 원발성 아밀로이드증, 중쇄병. 단클론 단백(M단백)은 혈청·24시간 소변 단백전기영동(정량)에서 γ 영역의 뾰족한 spike, 면역전기영동/면역고정(IFE)으로 중쇄·경쇄 종류 판정",
+      "M단백 양은 종양 부담을 반영하는 좋은 치료반응 지표. M단백 계산 = 혈청 총단백 × M-peak %(예: 6.4 × 25% = 1.6 g/dL)",
+      "약 20%는 경쇄만 만들어 소변으로(Bence Jones). M단백은 CLL, 림프종, 간경화, 자가면역질환에서도 보일 수 있음",
+      "검사: SPEP, IFE(저농도 M단백에 더 민감), 면역글로불린 정량, 혈청 유리경쇄(κ/λ — 한쪽만 치솟고 비가 비정상), 골수검사(PC >10%), 24시간 소변, β2-microglobulin·알부민, PBS 연전형성(rouleaux), 전신 CT·MRI·PET"
+     ],
+     "jokbo": [
+      "M단백 계산 = 총단백 × M-peak % (6.4 × 25% = 1.6 g/dL)",
+      "IgG-λ 골수종의 유리경쇄 = λ만 크게 상승(κ 7.5 / λ 375.2)"
+     ],
+     "id": "s1",
+     "keywords": [
+      "형질세포",
+      "M단백",
+      "M-peak",
+      "SPEP",
+      "단백전기영동",
+      "IFE",
+      "면역고정",
+      "유리경쇄",
+      "FLC",
+      "κ",
+      "λ",
+      "Bence Jones",
+      "rouleaux"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_31"
+      ],
+      [
+       "q_hem_22_s4"
+      ],
+      [
+       "q_hem_mm_21_49"
+      ],
+      [
+       "q_hem_mm_18_59"
+      ],
+      [
+       "q_hem_mm_18_61"
+      ],
+      [
+       "q_hem_mm_18_s4"
+      ],
+      [
+       "q_hem_mm_17_37"
+      ],
+      [
+       "q_hem_mm_17_49"
+      ]
+     ]
+    },
+    {
+     "title": "CRAB와 병태생리",
+     "body": [
+      "중앙 70세, 남성. 흔한 염색체 이상: 고배수체, del(13q), t(11;14), t(4;14), t(14;16), amp(1q), del(17p). 골수종세포는 골수 기질세포와 상호작용(IL-6 등)하며 생존",
+      "C 고칼슘혈증 — 골흡수 증가 / R 신부전 — 기여 인자: 고칼슘혈증(강의안상 가장 흔함), 경쇄 침착·cast, 아밀로이드, 고요산, 감염, NSAID·조영제, bisphosphonate. 근위세뇨관 손상으로 후천성 Fanconi. 단백뇨는 주로 경쇄라 소변 스틱 위음성 / A 빈혈 — 정구성 정색소성(골수 대체, EPO 감소) / B 뼈 — 파골세포 활성인자(OAF)로 골용해 → 뼈 통증(가장 흔한 증상), punched-out lesion, 비정형 부위 병적골절. X선 정상인 통증은 CT/MRI(뼈스캔은 용해성 병변을 잘 못 잡음)",
+      "감염: 폐렴(폐렴구균, 클렙시엘라)·신우신염(대장균). 원인은 저감마글로불린혈증, T세포·호중구·보체 기능 이상, 스테로이드. bortezomib은 대상포진 재활성화",
+      "그 밖 출혈(혈소판 기능장애, M단백과 응고인자 상호작용, 인자 항체, 아밀로이드), 혈전(thalidomide/lenalidomide/pomalidomide + dexamethasone), 과점도(IgM >4, IgG3 >5, IgA >7 g/dL에서 두통·시야장애·코피), 신경 증상(고칼슘, 척수압박, 아밀로이드 신경병증)",
+      "다발골수종 의심 상황: 원인 불명 급성 신부전 / 원인 불명 정구성 빈혈(철분제에 반응 없음) / 비정형 부위·나이·외상 없는 골절 / 원인 불명 고칼슘혈증(저칼슘 아님) / 알부민/글로불린 비 역전 / 혈청 총단백 >8.5 g/dL"
+     ],
+     "jokbo": [
+      "MM 의심 상황이 아닌 것 = 원인 불명 저칼슘혈증",
+      "감염 기전 = 저감마글로불린혈증(호중구감소 아님) / 신부전 최다 원인 = 고칼슘혈증(강의안)"
+     ],
+     "tip": "CRAB = Calcium↑ · Renal · Anemia · Bone (+감염)",
+     "id": "s2",
+     "keywords": [
+      "CRAB",
+      "고칼슘혈증",
+      "신부전",
+      "빈혈",
+      "뼈",
+      "골용해",
+      "punched-out",
+      "감염",
+      "저감마글로불린",
+      "cast",
+      "과점도",
+      "정구성"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_mm_20_68"
+      ],
+      [
+       "q_hem_mm_19_13"
+      ],
+      [
+       "q_hem_mm_17_39"
+      ]
+     ]
+    },
+    {
+     "title": "MGUS·무증상·MM 정의와 ISS 예후",
+     "body": [
+      "MGUS: M단백 <3 g/dL, 골수 PC <10%, CRAB 없음 — 50세 이상 1%, 75세 이상 10%, 연 1% MM 진행. 진행 위험: non-IgG, FLC 비 이상, M단백 >1.5. 치료 안 함",
+      "무증상(smoldering): M단백 ≥3 g/dL 또는 골수 PC 10~60%, CRAB 없음 — PC >10% + FLC 비 이상 + M >3이면 76% 진행. 치료 안 함",
+      "MM: 골수 PC ≥10% + CRAB(또는 골수 PC ≥60%, FLC 비 ≥100, MRI 국소병변 >1) → 치료",
+      "고립성 형질세포종: 골수 형질세포 없음, 방사선에 매우 잘 반응",
+      "ISS: I = β2M <3.5 mg/L 그리고 알부민 ≥3.5 g/dL(중앙생존 62개월) / II = I도 III도 아님(44개월) / III = β2M >5.5 mg/L(29개월)",
+      "β2-microglobulin이 가장 강력한 생존 예측인자(R-ISS는 LDH·FISH 고위험 추가). FISH 표준위험(80%): t(11;14), t(6;14), del(13) / 고위험(20%): del(17p), t(4;14), t(14;16), t(14;20), amp 1q. 형질세포백혈병, 골수외 병변, 높은 LDH도 고위험"
+     ],
+     "jokbo": [
+      "ISS 인자 = β2-microglobulin(가장 강력) + 알부민 / 나쁜 예후 = t(4;14), β2M >5.5 / del(13q)는 나쁜 예후 아님",
+      "M단백 4.8 g/dL + 골수 PC 23% + CRAB 없음 = 무증상골수종"
+     ],
+     "tip": "정의 숫자 \"MGUS <3·<10% / 무증상 ≥3 또는 10~60% / MM ≥10% + CRAB\" — ISS \"β2M 3.5·5.5 + 알부민 3.5\"",
+     "id": "s3",
+     "keywords": [
+      "MGUS",
+      "smoldering",
+      "무증상",
+      "형질세포종",
+      "ISS",
+      "β2-microglobulin",
+      "알부민",
+      "R-ISS",
+      "del(17p)",
+      "t(4;14)",
+      "t(14;16)",
+      "amp 1q"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_33"
+      ],
+      [
+       "q_hem_mm_21_14"
+      ],
+      [
+       "q_hem_mm_21_50"
+      ],
+      [
+       "q_hem_mm_21_51"
+      ],
+      [
+       "q_hem_mm_20_67"
+      ],
+      [
+       "q_hem_mm_17_40"
+      ]
+     ]
+    },
+    {
+     "title": "MM 치료와 Waldenström·POEMS·아밀로이드증",
+     "body": [
+      "MGUS·SMM은 치료 안 함, 고립성 형질세포종은 방사선. MM은 이식 가능 여부(대개 <70세, 수행능력 양호)로 나눠 유도 후 고용량 melphalan + 자가조혈모세포이식, 공고, 유지",
+      "약제군: IMiD(thalidomide, lenalidomide, pomalidomide), proteasome 억제제(bortezomib — proteasome이 IκB 분해를 못 해 NF-κB 꺼진 채 유지, carfilzomib, ixazomib), 단클론항체(daratumumab·isatuximab = CD38, elotuzumab = SLAMF7), HDAC 억제제, 알킬화제, 스테로이드. 재발·불응: ADC belantamab(BCMA), selinexor, 이중특이항체 teclistamab·elranatamab(BCMA×CD3), talquetamab(GPRC5D×CD3), BCMA CAR-T(ide-cel, cilta-cel)",
+      "지지요법: 고칼슘혈증은 수액, bisphosphonate(턱뼈괴사·신독성 주의), 스테로이드, 이뇨제, calcitonin / 압박골절은 척추성형 / 과점도는 혈장교환 / 통증성 골병변은 방사선 / 빈혈은 EPO",
+      "Waldenström: IgM 분비 림프형질세포(CD20+, CD38+), MYD88 L265P(>90%). 림프종처럼 간비장비대·림프절비대, 과점도(코피, 시야장애), 항-MAG 말초신경병증, 한랭글로불린. 골용해·고칼슘·신장 질환은 드묾. 무증상은 관찰, 치료는 BTK 억제제, rituximab ± 알킬화제",
+      "POEMS: 다발신경병증, 장기비대, 내분비병, M단백, 피부변화(VEGF 상승), 경화성 골병변, 치료 자가이식",
+      "AL 아밀로이드증: 경쇄가 오접힘되어 침착(Congo red에서 편광 apple-green). 신장(70~80% 신증후군), 심장(동심성 비후, 확장기 장애), 자율신경, 거대설·눈 주위 반상출혈(병리특이), X인자 결합으로 출혈. 진단 복부지방흡인. 치료 Dara-VCD, 적합하면 자가이식. 심아밀로이드에 digitalis·β차단제·CCB 금기"
+     ],
+     "jokbo": [
+      "재발·불응 MM 이중항체 표적 = BCMA, GPRC5D / daratumumab = CD38",
+      "M단백 양으로 치료 반응 평가"
+     ],
+     "tip": "\"Waldenström = IgM·과점도·MYD88, 뼈는 멀쩡\" / 아밀로이드 \"거대설 + 너구리 눈 + apple-green\"",
+     "id": "s4",
+     "keywords": [
+      "melphalan",
+      "자가조혈모세포이식",
+      "IMiD",
+      "thalidomide",
+      "lenalidomide",
+      "pomalidomide",
+      "bortezomib",
+      "proteasome",
+      "daratumumab",
+      "CD38",
+      "BCMA",
+      "teclistamab",
+      "talquetamab",
+      "GPRC5D",
+      "bisphosphonate",
+      "Waldenström",
+      "IgM",
+      "MYD88",
+      "POEMS",
+      "아밀로이드",
+      "Congo red"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_32"
+      ],
+      [
+       "q_hem_mm_21_52"
+      ],
+      [
+       "q_hem_mm_20_66"
+      ],
+      [
+       "q_hem_mm_18_60"
+      ],
+      [
+       "q_hem_mm_17_38"
+      ]
+     ]
+    }
+   ],
+   "traps": [
+    "검사 해석형이 늘어남: 유리경쇄(한쪽만 치솟음), SPEP M단백 계산(단클론 %를 곱함 — total-γ가 아니라 mono-γ), CRAB 체크로 MGUS/무증상/MM 구분",
+    "표적 분자 문항: CD38 / BCMA / GPRC5D / SLAMF7 — 이중항체는 BCMA·GPRC5D",
+    "강의안과 교과서가 다를 수 있는 부분(신부전 최다 원인)은 강의안(고칼슘혈증) 기준",
+    "뼈스캔은 순수 골용해에 민감하지 않음, 빈혈은 정구성, 응고인자 상호작용은 출혈 경향",
+    "생존 사이토카인은 IL-6(IL-2 아님), 감염은 저감마글로불린혈증 때문(호중구감소 아님)"
+   ],
+   "checklist": [
+    "MM: CRAB, M단백 = 총단백 × 단클론%, 유리경쇄 한쪽만 상승, ISS = β2M·알부민, 표적 CD38·BCMA·GPRC5D"
+   ]
+  },
+  "이승신pf · 조혈·혈구·빈혈 검사 (진단검사의학)": {
+   "flow": "정상 조혈(\"빨간 선\" 위·아래) → 혈장·혈청·혈구와 튜브(EDTA·citrate·heparin) → CBC 읽기(Hb 하나, MCV부터) → 한랭응집이 지수를 망가뜨림 → RDW → 망상적혈구·RPI(두 번 보정, 7 and 9 rule) → 철결핍 검사(ferritin·sTfR) → PBS 적혈구·혈소판 형태(파열·구상·눈물방울, 위혈소판감소)",
+   "sections": [
+    {
+     "title": "정상 조혈 — \"빨간 선\" 위와 아래",
+     "body": [
+      "모든 혈액 질환은 정상 조혈 과정의 어느 단계에 문제가 생긴 결과 → 정상 조혈 그림을 먼저 알아야 함",
+      "조혈모세포의 대표 면역표지자 = CD34(CD34+, c-kit+, Sca-1+, Thy-1+, CD38−). 적혈구 성장인자 = erythropoietin, 과립구 = G-CSF, 혈소판 = thrombopoietin",
+      "\"빨간 선\" 위쪽(모세포, 전골수구, 골수구 등)은 원래 골수에만 있어야 하는 세포 → 말초혈액에서 보이면 비정상. 우리가 보는 건 선 아래, 말초로 나온 성숙 세포들",
+      "림프구는 초기에만 골수에 머무르고 2차 림프기관(비장·림프절)에서 \"훈련\" 받아 성숙 → 말초 림프구는 이미 훈련을 마친 세포. B세포가 최종 분화하면 형질세포(항체 분비)",
+      "빈혈을 \"공장(골수)·재료·외부 환경\"으로 나눠 설명: 재료(철, B12, 엽산) 부족 = 철결핍·거대적모구빈혈 / 공장과 재료는 멀쩡한데 외부 환경 때문 = 만성질환빈혈 / 골수는 열심히 만드는데 밖에서 깨짐 = 용혈빈혈 → RPI 해석과 연결",
+      "발생 시기 조혈 장소: 난황 → 간 → 비장 → 마지막 골수. 골수가 주된 조혈 기관이 되는 것은 태생기 7~8개월 이후. 정상인은 출생 후 간·비장이 조혈하지 않음",
+      "태아 혈색소(HbF, α2γ2)와 성인 혈색소(HbA, α2β2)는 구조가 다름"
+     ],
+     "emphasis": [
+      "빨간 선 위쪽(골수에 있어야 할 세포)과 아래쪽(말초 세포)을 완전히 구별할 수 있어야 한다. 골수 세포가 말초에 나오면 비정상",
+      "림프구는 반드시 2차 림프기관(비장·림프절)에서 성숙 — 림프종을 이해하려면 이 과정을 알아야 한다",
+      "오늘 수업은 \"외우는 게 아니라 최대한 이해\"하는 것이 목표"
+     ],
+     "jokbo": [
+      "조혈모세포 표지자 = CD34(+), CD38(−), c-kit(+), Sca-1(+), Thy-1(+) / 적혈구 = EPO, 과립구 = G-CSF가 주된 역할",
+      "골수가 주 조혈 장소가 되는 시기 = 태생기 7~8개월 이후. 정상인은 출생 후 간·비장 조혈 없음",
+      "HbF와 HbA는 구조가 다르다(α2γ2 vs α2β2)"
+     ],
+     "tip": "조혈 장소 순서 \"난(황)·간·비·골\" — 골수는 7~8개월부터",
+     "id": "s1",
+     "keywords": [
+      "조혈",
+      "CD34",
+      "조혈모세포",
+      "G-CSF",
+      "erythropoietin",
+      "EPO",
+      "태생기",
+      "난황",
+      "HbF",
+      "HbA",
+      "림프구",
+      "2차 림프기관",
+      "형질세포"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_yj_20_36",
+       "q_hem_yj_19_21"
+      ],
+      [
+       "q_hem_yj_21_01"
+      ],
+      [
+       "q_hem_yj_21_04"
+      ],
+      [
+       "q_hem_yj_21_05"
+      ]
+     ]
+    },
+    {
+     "title": "혈장·혈청·혈구와 검사 튜브(항응고제)",
+     "body": [
+      "항응고제로 처리해 원심분리하면 위는 혈장(약 55%), 아래는 혈구(적혈구 약 44% + 연층(buffy coat) 1% 미만: 백혈구·혈소판)",
+      "항응고제 없이 굳히면 응고 과정에서 피브리노겐과 응고인자가 소모 → 그 상층액이 혈청. 혈청 = 혈장에서 응고인자를 뺀 것",
+      "강의안에 \"혈장에 전해질·호르몬·알부민·글로불린\"이라 적혀 있지만 실제로 단백질·전해질을 측정하는 검체는 혈청(교수님: 오해하지 말 것). 혈구·혈장 분석(응고검사)은 굳으면 안 되므로 항응고제를 씀",
+      "CBC 튜브(보라색) = EDTA(K2/K3): Ca²⁺·Mg²⁺와 강하게 비가역 결합해 응고를 막고 세포 크기·모양 보존, 혈소판 응집 차단. 칼슘을 넣어도 응고가 재개되지 않아 PT·aPTT 불가",
+      "응고검사 튜브(하늘색) = 3.2% sodium citrate: Ca²⁺와 약하고 가역적으로 결합 → CaCl₂ 넣으면 응고 재개. 불안정한 V·VIII인자 활성 보존",
+      "Citrate 튜브는 혈액:항응고제 = 9:1을 반드시 지킴 → 항응고제 0.3 mL면 혈액 2.7 mL",
+      "채혈 순서: 하늘색(citrate) 먼저, 보라색(EDTA) 나중. EDTA가 역류해 citrate 튜브로 오염되면 칼슘이 고갈되어 PT·aPTT가 거짓으로 연장",
+      "동맥혈가스(ABGa) = heparin, 헌혈백(전혈·성분채집) = sodium citrate 계열",
+      "밀폐 공간 난방 중독 = carboxyhemoglobin, 진단은 동맥혈가스분석(ABGa)"
+     ],
+     "emphasis": [
+      "혈장·혈구·혈청의 차이는 알아야 한다. 단백질·전해질은 혈청으로 본다",
+      "튜브(EDTA vs citrate) 슬라이드는 \"각자 읽어 보면 된다\"고 넘어감"
+     ],
+     "jokbo": [
+      "CBC = EDTA, PT·aPTT = sodium citrate, ABGa = heparin (4개 연도 연속 출제, 열 순서만 바뀜)",
+      "Citrate 튜브 9:1 — 항응고제 0.3 mL면 혈액 2.7 mL",
+      "밀폐 공간 난방 중독 = carboxyhemoglobin, 진단은 동맥혈가스분석(ABGa)"
+     ],
+     "traps": [
+      "4년 연속 출제된 확실한 문제. 바뀌는 것은 열 순서·선지 배열·검사 추가(ABO/Rh)뿐 — 표 위의 열 제목을 먼저 동그라미 친 뒤 EDTA·citrate·heparin을 적어 놓고 선지와 대조",
+      "ABO/Rh 자동화 검사도 적혈구를 쓰므로 EDTA",
+      "고대기출에서는 주관식으로 \"0.3 mL citrate 튜브에 넣을 혈액량(2.7 mL)\", \"헌혈백 항응고제(citrate)\"까지 물음"
+     ],
+     "tip": "\"보라 E(EDTA) = CBC, 하늘 C(citrate) = Coagulation, 가스 H(heparin)\" / 채혈은 하늘 → 보라",
+     "id": "s2",
+     "keywords": [
+      "EDTA",
+      "citrate",
+      "sodium citrate",
+      "heparin",
+      "튜브",
+      "항응고제",
+      "혈청",
+      "혈장",
+      "ABGa",
+      "동맥혈가스",
+      "9:1",
+      "2.7",
+      "채혈 순서",
+      "일산화탄소",
+      "carboxyhemoglobin"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_41"
+      ],
+      [
+       "q_hem_yj_20_37"
+      ],
+      [
+       "q_hem_yj_20_41"
+      ]
+     ]
+    },
+    {
+     "title": "CBC 읽기 — Hb, MCV, MCH, MCHC",
+     "body": [
+      "CBC 처방에 따라 결과 항목이 다름: 단순 처방은 WBC·Hb·혈소판 세 줄. 백혈구 감별계산은 CBC D/C, 망상적혈구는 Reti 포함 처방을 내야 함. 단위 주의: RBC 4.4(×10⁶/μL) = \"440만\", WBC 10.21(×10³/μL) = \"10,210\"",
+      "Hb는 혈액 단위 부피당 혈색소 양(g/dL), Hct는 적혈구가 차지하는 부피 비율(%). 자동분석기는 Hct = RBC × MCV / 10으로 계산 → 결과지에서 봐야 할 것은 사실상 Hb 하나",
+      "Hct(%) ≈ Hb(g/dL) × 3(rule of 3) → Hct 30%면 Hb 대략 10",
+      "빈혈 하한(편의상): 소아 11, 여자 12, 남자 13 g/dL. WHO 빈혈 정의는 혈색소(Hb) 기준. (고대기출: 신생아 14, 성인 남자 13, 여자 12, 6세 이하·임산부 11)",
+      "MCV = Hct×10/RBC(80~100 fL), MCH = Hb×10/RBC(27~34 pg), MCHC = Hb×100/Hct(32~36 g/dL)",
+      "빈혈이 있으면 기계적으로 MCV부터 본다: <80 소구성(철결핍, 지중해빈혈, 만성질환빈혈 일부, 철적모구빈혈) / 80~100 정구성(급성 출혈, 용혈, 재생불량, 신질환 — 먼저 Reti 확인) / >100 대구성(B12·엽산 결핍, 간질환·알코올, MDS, 망상적혈구 급증)",
+      "MCV는 평균값이므로 철결핍 환자가 정상 적혈구를 수혈받으면 MCV 평균이 올라감",
+      "MCH·MCHC: MCHC 32 미만 hypochromic, hyperchromic은 거의 안 씀. 족보에선 형태학적 빈혈 분류 = \"MCV & MCH\", microcytic hypochromic은 MCV <80, MCH <27",
+      "국내외 수혈 결정 엄격 기준 = Hb <7 g/dL"
+     ],
+     "emphasis": [
+      "CBC 결과지에서 봐야 할 것은 Hb 하나. 빈혈이다/아니다를 말할 수 있으면 된다",
+      "Hct ≈ Hb × 3. Hb 하한은 소아 11·여 12·남 13 정도로 간편하게(참고치는 절대 외우지 말 것)",
+      "MCV는 반드시 알아야 한다. 모든 빈혈은 MCV부터 보고 시작. MCV를 보려면 CBC D/C가 포함된 처방을 내야 한다",
+      "MCH·MCHC는 못 읽어도 큰 문제 없다. hyperchromic은 거의 안 쓴다",
+      "철결핍빈혈 환자가 수혈받으면 MCV 평균이 올라간다(개념 이해용 예시)",
+      "수치는 440만, 10,210처럼 단위를 곱해서 읽어라"
+     ],
+     "jokbo": [
+      "WHO 빈혈 정의 = Hb 기준. 형태학적 분류 = MCV & MCH / 국내외 수혈 엄격 기준 = Hb < 7 g/dL",
+      "형태학적 빈혈 분류·원인 파악에 쓰는 지수가 아닌 것 = Reticulocyte"
+     ],
+     "tip": "\"Hb × 3 = Hct\", 빈혈 하한 \"11·12·13(소아·여·남)\", MCV \"80·100\"",
+     "id": "s3",
+     "keywords": [
+      "CBC",
+      "Hb",
+      "Hct",
+      "MCV",
+      "MCH",
+      "MCHC",
+      "빈혈 기준",
+      "WHO",
+      "소구성",
+      "대구성",
+      "정구성",
+      "hypochromic",
+      "수혈 기준",
+      "Hb 7",
+      "rule of 3",
+      "D/C"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_yj_21_03"
+      ],
+      [
+       "q_hem_yj_20_39"
+      ],
+      [
+       "q_hem_yj_19_25"
+      ]
+     ]
+    },
+    {
+     "title": "한랭응집과 RDW",
+     "body": [
+      "MCHC는 정상적으로 36을 넘기 어려움. 한랭응집소질환에서는 적혈구가 뭉쳐 자동분석기가 덩어리를 큰 세포 하나로 셈 → RBC 수 거짓으로 낮고 MCV 거짓으로 높게(130 fL 이상) → 계산값인 MCH·MCHC가 비정상적으로 높게(45~65). 이때 직접 측정하는 Hb만 정확, Hb × 3 = Hct 규칙도 깨짐",
+      "해결: 검체를 37℃로 데운 뒤 재측정",
+      "족보에서는 Mycoplasma pneumoniae에 의한 간질성 폐렴과 함께 출제(소아·청소년 + 응집 사진)",
+      "RDW = 적혈구 크기 분포(anisocytosis) 지표(RDW-CV = 크기 표준편차/MCV × 100, 정상 11.5~14.5%). 평균이 같아도 분포가 넓으면 RDW↑",
+      "철결핍빈혈은 RDW 증가(철이 부족해 어떤 적혈구는 못 써서 들쭉날쭉), 지중해빈혈 trait는 RDW 정상(유전적으로 모든 세포가 일관되게 작음). Mentzer index(MCV/RBC) <13 지중해빈혈, >13 철결핍"
+     ],
+     "emphasis": [
+      "RDW: 철결핍빈혈은 들쭉날쭉(증가), 지중해빈혈은 일관되게 작다(정상) — \"되게 중요한 내용\""
+     ],
+     "jokbo": [
+      "한랭응집: MCV 136.9, MCHC 45~65처럼 불가능한 값. 정확한 항목은 Hb. 간질성 폐렴(Mycoplasma) 동반",
+      "RDW가 의미하는 것 = 다양한 적혈구 크기"
+     ],
+     "traps": [
+      "MCHC가 36을 넘는 숫자를 보면 바로 \"적혈구 응집(한랭응집)\" 또는 \"구상적혈구\"를 떠올릴 것. 40 이상이면 한랭응집",
+      "간질성 폐렴(소아·청소년) + 응집 사진 = Mycoplasma 관련 한랭응집소질환",
+      "MCV가 정상 범위여도 MCH·MCHC가 불가능하게 높으면 응집 — MCV만 보고 \"정구성\"이라 판단하면 함정",
+      "\"정확한 항목은?\"으로 나오면 직접 측정하는 Hb"
+     ],
+     "tip": "\"MCHC > 36 = 뭉쳤다(한랭응집) or 동그랗다(구상)\"",
+     "id": "s4",
+     "keywords": [
+      "한랭응집",
+      "cold agglutinin",
+      "Mycoplasma",
+      "MCHC",
+      "45",
+      "간질성 폐렴",
+      "RDW",
+      "지중해빈혈",
+      "Mentzer"
+     ],
+     "questionGroups": []
+    },
+    {
+     "title": "망상적혈구와 RPI — 두 번 보정, 7 and 9 rule",
+     "body": [
+      "전적혈모구 → 적혈모구 → 핵이 빠지고 말초로 나갈 준비 된 망상적혈구. 핵은 없고 RNA(DNA 아님)가 남아 있음. 골수에서 3일, 말초 1일 지나 세포소기관 빠지며 성숙. 적혈구 수명 약 120일 → 매일 1/120(약 1%) 교체 → 정상 망상적혈구 약 1% 내외",
+      "new methylene blue(초생체 염색)로 염색, 적혈구 대비 %로 보고. Wright 염색에서는 다염성(polychromasia)",
+      "유핵 적혈구(nRBC)는 절대 말초에서 보이면 안 됨. CBC D/C만 처방하면 분석기가 nRBC를 백혈구로 세어버림 → Reti 포함 처방을 내면 nRBC 분리 보고",
+      "빈혈 환자에게는 반드시 Reti 처방 — 골수의 적혈구 생성 정도를 파악하는 지표",
+      "1차 보정: 보고값은 %인데 분모(환자 적혈구)가 작아 부풀려짐 → Reti% × 환자 Hct/45 = 교정 Reti",
+      "2차 보정: 빈혈이 심하면 미성숙 망상적혈구를 일찍 말초로 내보냄(조기 방출) → shift factor로 나눔(Hct 45% 1.0, 35% 1.5, 25% 2.0, 15% 2.5)",
+      "예시: Hb 7.5, Hct 23%, Reti 9% → 9 × 23/45 ≈ 4.6% → ÷2 ≈ 2.3(강의 2.25). RPI >2 → 골수가 열심히 일하고 있음",
+      "RPI <2 = hypoproliferative(공장이 안 돌아감) — 대표 철결핍빈혈(재료 없음), B12 부족도 재료 문제 / RPI >2 = hyperproliferative = 용혈빈혈(또는 급성 출혈 후 회복기)",
+      "\"7 and 9 rule\": Hb 7 g/dL일 때 Reti 9%를 넘으면 두 번 보정해도 RPI >2. Hb 6이면 9%보다 더 높아야, Hb 10~12면 9%까지 필요 없음",
+      "Hb 7 환자 흐름: STEP 1 Reti·RPI로 골수 생산 능력 확인(RPI >2 용혈 또는 출혈 회복기) → STEP 2(RPI <2) MCV로 감별: <80 철결핍 먼저(MCHC↓, RDW↑, 철·TIBC·ferritin), >100 거대적모구(특히 110~120 이상, LDH↑) 또는 MTX·간질환·골수부전, 정상이면 혈액암 감별(다발골수종, 급성백혈병)"
+     ],
+     "emphasis": [
+      "빈혈을 확인하면 무조건 내야 할 처방은 Reti. 먼저 볼 것은 MCV보다 골수의 반응이다",
+      "정상 Reti 약 1%(수명 120일, 매일 1/120 교체)",
+      "보고된 Reti는 분모가 작아 \"뻥튀기\"되어 있다 — 반드시 보정. 보정은 두 번(Hct 보정, shift 보정)",
+      "RPI가 2를 넘으면 골수가 열심히 일하고 있다. 표는 외우기 힘드니 이것만 기억",
+      "유일하게 RPI 2를 넘는 빈혈 = 용혈빈혈. 7 and 9 rule",
+      "핵이 있는 적혈구는 말초에서 절대 보이면 안 된다"
+     ],
+     "jokbo": [
+      "교정 망상적혈구 = Reti% × 환자 Hct / 45 (1.5%·Hct 25%면 약 0.8%, 3%·Hct 30%면 2%)",
+      "망상적혈구: 핵 없음, RNA 있음, new methylene blue 염색, % 보고, 적혈구 생성 정도의 지표",
+      "빈혈 환자에서는 망상적혈구보다 교정 망상적혈구를 파악하는 것이 더 유용"
+     ],
+     "tip": "\"Reti × Hct/45 ÷ shift(25%면 2)\" → 2 넘으면 용혈, \"Hb 7에 Reti 9%\"",
+     "id": "s5",
+     "keywords": [
+      "망상적혈구",
+      "Reticulocyte",
+      "RPI",
+      "교정",
+      "shift factor",
+      "7 and 9",
+      "new methylene blue",
+      "다염성",
+      "유핵적혈구",
+      "nRBC",
+      "과증식",
+      "hypoproliferative",
+      "용혈"
+     ],
+     "questionGroups": []
+    },
+    {
+     "title": "철결핍빈혈 검사 — ferritin의 함정과 sTfR",
+     "body": [
+      "Ferritin은 저장철을 파악하는 가장 좋은 검사지만 염증 시 증가하는 급성기 반응물질 → 염증이 동반되면 ferritin이 정상이어도 철결핍을 배제할 수 없음 → 이때 염증 영향을 받지 않는 수용성 transferrin 수용체(sTfR)가 증가하면 철결핍빈혈로 진단",
+      "철결핍빈혈에서는 망상적혈구가 증가하지 않음(hypoproliferative)",
+      "철제 치료 효과: 치료 후 1달 이내(5~10일 정점)는 망상적혈구로, 1달 이후에는 혈색소로 판정",
+      "치료 반응 순서: 증상 호전(식욕) → 망상적혈구 증가 → 혈색소 정상화 → 마지막 저장철(ferritin) 회복. 그래서 철제는 Hb 정상화 후에도 2~3개월 더 복용",
+      "소구성 빈혈 패턴: 철결핍 — MCV↓, RDW↑, 혈청 철↓, TIBC↑, ferritin↓, sTfR↑ / 만성질환(염증) — MCV 정상~약간↓, RDW 정상, 철↓, TIBC 감소~정상, ferritin 증가~정상, sTfR 정상 / 지중해 trait — MCV↓(더 낮음), RDW 정상, 철·TIBC 정상, ferritin 정상~증가, sTfR 정상~증가 / Reti(RPI) 모두 <2",
+      "흑색변 + 소구성 + 혈소판증가 = 위장관 출혈에 의한 철결핍. 불필요한 검사 = 소변 헤모시데린·골수검사"
+     ],
+     "emphasis": [
+      "철결핍빈혈: ferritin은 염증 시 증가하므로 정상이어도 배제 불가. 이때 sTfR 증가로 진단"
+     ],
+     "jokbo": [
+      "철제 치료 2주 이내 효과 판정 = 그물(망상)적혈구, 1달 이후 = 혈색소",
+      "정확한 진단(철결핍) = 혈청 페리틴. 철결핍에서 망상적혈구 증가는 예상되지 않음"
+     ],
+     "traps": [
+      "문제에 ESR·CRP가 높게 주어지면 \"ferritin 정상\"을 믿지 말 것 — 정답 키워드는 sTfR",
+      "\"망상적혈구 증가가 예상되며 철결핍\" 같은 선지는 hypoproliferative 개념으로 바로 지움(RPI >2는 용혈뿐)",
+      "치료 반응: 2주 이내는 그물적혈구, 1달 이후는 혈색소",
+      "흑색변 + 소구성 + 혈소판증가 = 위장관 출혈 철결핍 → 불필요한 검사 = 소변 헤모시데린·골수검사"
+     ],
+     "tip": "\"염증 있으면 ferritin 믿지 말고 sTfR\" / 치료 반응 \"2주 Reti, 1달 Hb, 마지막 ferritin\"",
+     "id": "s6",
+     "keywords": [
+      "철결핍",
+      "ferritin",
+      "페리틴",
+      "sTfR",
+      "transferrin 수용체",
+      "TIBC",
+      "혈청 철",
+      "그물적혈구",
+      "치료 반응",
+      "대변 잠혈",
+      "흑색변",
+      "만성질환빈혈",
+      "지중해빈혈"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_45"
+      ],
+      [
+       "q_hem_yj_20_38"
+      ],
+      [
+       "q_hem_yj_19_26"
+      ],
+      [
+       "q_hem_yj_19_27"
+      ]
+     ]
+    },
+    {
+     "title": "말초혈액도말(PBS) — 적혈구·혈소판 형태",
+     "body": [
+      "PBS는 혈액을 슬라이드에 밀어 모양을 보는 검사. 표를 다 외울 필요는 없고 판독 보고서가 크기·모양·색·봉입체·배열 순서로 기술된다는 것을 알고, 원인 모를 혈액 수치 이상이 있을 때 PBS를 처방해 혈액내과와 협진할 수 있으면 됨",
+      "크기: 소적혈구(철결핍·지중해빈혈) / 거적혈구(거대적모구빈혈, 간질환, 알코올)",
+      "모양: 구상적혈구(자가면역용혈빈혈, 유전구상적혈구증 — 구별은 직접 항글로불린검사) / 표적적혈구(간질환, 지중해빈혈, 혈색소병증) / 파열적혈구(미세혈관병증 용혈빈혈: TTP, HUS, DIC, 인공판막 — ITP는 아님) / 눈물방울(골수섬유화증, 골수 침윤) / 겸상적혈구",
+      "색: 저색소(중앙 창백부 확대 — 철결핍·지중해) / 다염성(망상적혈구 증가 — 용혈, 출혈 후 재생)",
+      "봉입체: Howell-Jolly body(비장 기능 저하, 무비증) / basophilic stippling(납 중독, 지중해빈혈, MDS)",
+      "배열: 연전형성(rouleaux — 다발골수종, 만성 염증, 혈장 단백 증가)",
+      "정상 성숙 적혈구는 가운데가 움푹 패인 도넛 모양. 파열적혈구는 적혈구가 기계적으로 찢어진 것(혈관 내 미세혈전 사이를 지나거나 인공판막 틈을 높은 압력으로 지날 때) → 인공판막 환자에서 보이면 판막 문제 의심해 심장초음파",
+      "거대적모구빈혈 PBS = 대난원적혈구(macro-ovalocyte) + 과분엽 호중구(hypersegmented neutrophil). 골수 내 무효 조혈 때문에 haptoglobin 감소할 수 있음",
+      "혈소판: 강의안 기준 14만~40만이지만 혈액내과에서는 보통 15만~45만 정상. 혈소판 1차 검사는 PBS로 EDTA에 의한 위혈소판감소증(위성·응집)을 배제하고 거대혈소판 확인",
+      "EDTA 튜브에서 혈소판이 뭉치면(platelet clumping) 분석기가 적게 셈 → 출혈 소견 없고 PT·aPTT 정상인 혈소판감소증에서 PBS에 덩어리가 보이면 위혈소판감소증. EDTA로 반복해도 감소, sodium citrate 튜브로 다시 재면 정확한 수치. 치료·혈소판 수혈·항혈소판항체·골수검사 불필요"
+     ],
+     "emphasis": [
+      "PBS 표는 다 외울 필요 없다. 원인 모를 혈액 수치 이상이면 PBS 처방해 혈액내과와 협진할 수 있으면 된다",
+      "파열적혈구: 항암제·내피 손상(종양 응급 수업), TMA/TTP, DIC, 인공판막 틈 — 판막 이상 의심 시 심장초음파",
+      "눈물방울 적혈구 = 골수가 무언가로 꽉 차 있다는 뜻",
+      "나머지 모양은 \"안 외워도 된다\". 크기·모양·배열을 본다는 것을 알면 된다",
+      "알코올 환자에서 MCV가 많이 올라간다는 것은 진료 때 참고가 된다",
+      "혈소판은 보통 15만~45만을 정상으로 본다"
+     ],
+     "jokbo": [
+      "파열적혈구 = HUS·TTP·DIC·MAHA (ITP·Guillain-Barré에서는 안 보임)",
+      "HUS: 급식·햄버거 후 설사, 신부전(BUN·Cr↑), 혈소판감소, 파열적혈구",
+      "눈물방울 적혈구 = 골수섬유화(+ 백적모구증) / 구상적혈구에서 유전 vs 면역 구별 = 직접 항글로불린검사(DAT)",
+      "Basophilic stippling = 중금속(납) 중독, Howell-Jolly = 비장 기능 저하",
+      "거대적모구빈혈 PBS = macro-ovalocyte + hypersegmented neutrophil",
+      "위혈소판감소증: EDTA에서 응집하므로 citrate로 재측정, 치료·수혈·골수검사 불필요",
+      "Rouleaux = 형질세포 질환(다발골수종)"
+     ],
+     "traps": [
+      "용혈 지표(LDH↑, 간접빌리루빈↑, haptoglobin↓)가 보이면 사진에서 구상적혈구인지 파열적혈구인지부터 가르기",
+      "구상적혈구 + \"선천 vs 후천 구분\" = 직접항글로불린검사. 직접(적혈구)과 간접(혈청)을 헷갈리지 말 것",
+      "파열적혈구 + 설사 + 신부전 = HUS, 성인이어도 마찬가지(햄버거·장출혈성 대장균)",
+      "사진에 혈소판 덩어리 + 출혈 없음 + PT·aPTT 정상이면 위혈소판감소증. 질문이 \"옳은 것\"인지 \"틀린 것\"인지 반드시 확인 — \"EDTA로 반복해도 감소\", \"citrate로 정확히 측정\", \"치료·골수검사 불필요\"는 모두 맞는 문장, \"혈소판제제 수혈\"은 틀린 문장"
+     ],
+     "tip": "모양 → 원인 \"구상 = DAT로 유전/면역, 파열 = 혈관 속 칼날(TTP·HUS·DIC·판막), 눈물 = 골수가 꽉 참\"",
+     "id": "s7",
+     "keywords": [
+      "PBS",
+      "말초혈액도말",
+      "파열적혈구",
+      "schistocyte",
+      "구상적혈구",
+      "spherocyte",
+      "눈물방울",
+      "dacrocyte",
+      "표적적혈구",
+      "Howell-Jolly",
+      "basophilic stippling",
+      "rouleaux",
+      "연전형성",
+      "위혈소판감소",
+      "EDTA",
+      "platelet clumping",
+      "직접항글로불린",
+      "DAT",
+      "HUS",
+      "TTP"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_42"
+      ],
+      [
+       "q_hem_22_44"
+      ],
+      [
+       "q_hem_22_47"
+      ],
+      [
+       "q_hem_yj_21_06"
+      ],
+      [
+       "q_hem_yj_20_43"
+      ]
+     ]
+    }
+   ]
+  },
+  "이승신pf · 백혈구질환 (백혈병 진단검사)": {
+   "flow": "WBC는 감별계수까지 정상이어야 정상 → ANC 계산 → primary vs reactive(이차성이 훨씬 많음) → 세포별 증가·감소 원인 → 좌방이동 vs 모세포 → 반응성 형태 변화(독성과립·비정형 림프구) → Auer rod = AML → 골수검사(세포충실도 100−나이, M:E) → 사진 문제(모세포·APL·AA 골수)",
+   "sections": [
+    {
+     "title": "WBC와 절대수치, primary vs reactive",
+     "body": [
+      "WBC 정상 4,000~10,000/μL. 총수가 정상이어도 감별계산(differential)까지 정상이어야 정상. 백분율만 보면 오판 → 절대수치 계산: ANC = WBC × (Seg% + Band%)/100(정상 1,500~7,000), ALC = WBC × 림프구%/100(1,000~4,800). 교수님은 WBC를 보면 거의 자동으로 ANC를 보라고 하심",
+      "호중구감소증 = ANC <1,500. 경증 1,000~1,500, 중등도 500~1,000, 중증 <500. ANC 500 미만이면 감염 위험 크게 증가(febrile neutropenia), 발열 시 즉시 경험적 항생제",
+      "백혈구 수치 이상이면 항상 일차성(primary, 혈액 질환 자체)인지 반응성·이차성(reactive/secondary)인지 먼저 생각 — 이차성이 훨씬 많음. 요로감염이면 WBC 2~3만까지 올라도 대부분 호중구가 올라가는 반응성 → 감염 치료하면 정상화. 반면 백혈병에서는 감별계산 비율 자체가 깨짐",
+      "정상 비율: 호중구 약 60%, 림프구 30~35%, 나머지 단구·호산구·호염기구",
+      "호중구(40~74%) 증가: 급성 세균감염, 스테로이드, 조직괴사, CML / 감소: 항암제, 약물, 골수억제",
+      "림프구(19~48%) 증가: 바이러스(EBV·CMV), CLL, 림프종 / 감소: HIV, 면역억제제",
+      "단구(3.4~9%) 증가: 결핵 등 만성감염, CMML, MDS",
+      "호산구(0~7%) 증가: 알레르기, 기생충, 약물, HES / 감소: 급성 스트레스, 스테로이드",
+      "호염기구(0~1.5%) 증가: CML 등 골수증식종양",
+      "형태적으로 림프구는 세포질이 적고 핵이 차지하는 비율(N/C)이 크며, 단구가 가장 큰 세포. 말초 호중구는 거의 분엽핵호중구(segmented neutrophil)"
+     ],
+     "emphasis": [
+      "백혈구는 differential까지 정상이어야 정상",
+      "CBC 이상을 보면 항상 primary인지 secondary(reactive)인지 생각하라. 원칙은 딱 하나 — 이차성이 훨씬 많으니 무조건 나쁜 쪽으로 생각하지 말 것",
+      "ANC는 WBC를 보면 자동으로 봐라. 500 미만이면 감염 위험 응급(종양 응급 수업과 연결)",
+      "단구가 가장 크다(이유는 백혈병 시간에). 림프구는 세포질 적고 N/C 큼",
+      "WBC 한 줄만 보지 말고 D/C, 모르겠으면 PBS까지 내라"
+     ],
+     "jokbo": [
+      "호중구감소증 = ANC < 1,500/μL",
+      "입원 1주 후 호산구 증가 = 약물(치료 약물 변경 권유)"
+     ],
+     "tip": "ANC = WBC × (seg + band)% — \"500 밑이면 응급\"",
+     "id": "s1",
+     "keywords": [
+      "백혈구",
+      "WBC",
+      "감별계산",
+      "ANC",
+      "절대호중구수",
+      "ALC",
+      "호중구감소증",
+      "1",
+      "500",
+      "500",
+      "발열",
+      "반응성",
+      "이차성",
+      "호산구",
+      "림프구",
+      "단구",
+      "호염기구"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_yw_21_09"
+      ],
+      [
+       "q_hem_yw_19_50"
+      ]
+     ]
+    },
+    {
+     "title": "좌방이동·모세포·반응성 형태 변화",
+     "body": [
+      "골수에 있어야 할 미성숙 과립구(전골수구, 골수구, 후골수구, band 6% 초과)가 말초로 나오는 것 = 좌방이동(left shift). 좌방이동이 무조건 병적인 것은 아님 — 심한 감염에서는 골수구까지 튀어나오는 반응성 변화(leukemoid reaction)가 흔함. 증상과 감염이 전혀 없는데 이런 세포가 나오면 CML 같은 일차성 질환(CML은 호염기구 증가, LAP score 감소, t(9;22))",
+      "모세포(blast)는 절대 말초에 나오면 안 되며, 말초에 쏟아져 나오면 급성 백혈병. 모세포는 N/C비 높고 염색질 섬세하며 핵소체 뚜렷. 세포질에 Auer rod가 보이면 골수모구(myeloblast), 즉 급성골수성백혈병(AML)의 강력한 증거",
+      "말초에 미성숙 백혈구와 유핵 적혈구가 함께 보이는 것 = 백적모구증(leukoerythroblastosis), 원인의 2/3가 암(골수 전이·침윤, 골수섬유화)",
+      "Toxic granulation, vacuolization, Döhle body: 진한 과립·공포·세포질 가장자리 푸른 봉입체 → 중증 세균감염·패혈증의 반응성 변화",
+      "비정형 림프구(atypical lymphocyte): 형태가 전형적이지 않은 반응성 림프구 → 바이러스(EBV 등) 감염, 반응성 T림프구",
+      "Pseudo-Pelger-Huët: 분엽 2개 이하(안경 모양) → MDS, 골수증식종양 / Hypogranulation(과립 현저 감소) → MDS(이형성)",
+      "Auer rod: 모세포 세포질의 붉은 막대 → AML의 강력한 증거(여러 개 다발이면 APL)",
+      "모세포 vs 골수구 계열 감별: 림프모구·거핵모구·적혈모구에는 Auer rod 없음. 단핵모구는 더 크고 세포질 풍부, 핵이 접힌 모양"
+     ],
+     "emphasis": [
+      "Left shift는 무조건 병적인 게 아니다. 감염이 심하면 골수구까지 나온다",
+      "모세포가 말초혈액에 쏟아져 나오면 급성 백혈병",
+      "CBC D/C만 내면 nRBC를 WBC로 센다. Reti까지 내면 분리 보고"
+     ],
+     "jokbo": [
+      "세균감염 시 호중구 형태 변화 3가지 = toxic granules, toxic vacuoles, Döhle body",
+      "바이러스 감염 시 백혈구 변화 = 비정형 림프구(대개 반응성 T림프구), 전염성 단핵구증(EBV)",
+      "백적모구증 = 말초에 미성숙 백혈구 + 유핵적혈구, 2/3가 암 관련(유방암 환자라면 골수 전이를 의심)",
+      "사진의 Auer rod 세포 = 골수모구(myeloblast), AML",
+      "APL: 여러 개 Auer rod(faggot cell), t(15;17), PML::RARA, DIC, ATRA. 예후는 좋음"
+     ],
+     "tip": "감염 3종 세트 \"독성과립·공포·Döhle\", 바이러스는 \"비정형 림프구\"",
+     "id": "s2",
+     "keywords": [
+      "좌방이동",
+      "left shift",
+      "band",
+      "모세포",
+      "blast",
+      "Auer rod",
+      "독성과립",
+      "toxic granulation",
+      "Döhle",
+      "비정형 림프구",
+      "atypical",
+      "단핵구증",
+      "EBV",
+      "pseudo-Pelger",
+      "백적모구증",
+      "leukemoid"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_43"
+      ],
+      [
+       "q_hem_22_48"
+      ],
+      [
+       "q_hem_yw_19_31"
+      ]
+     ]
+    },
+    {
+     "title": "골수검사 — 세포충실도와 판독",
+     "body": [
+      "혈액 질환이 의심되면 환자를 옆으로 눕히거나 엎드리게 하고 뒤쪽 골반뼈(후장골능)에서 피질을 뚫어 골수강에 들어가 주사기로 당겨 골수를 흡인(aspiration)해 슬라이드에 도말, 골수 조직(biopsy)은 병리과에서 절편(section)으로 → 진단검사의학과가 판독",
+      "판독: 첫째 세포충실도(cellularity) — hypo-/normo-/hypercellular. 나이가 들수록 낮아져 대략 (100 − 나이)%를 정상으로 봄(20대인데 20~30%면 hypocellular). 둘째 M:E비(정상 약 2.5:1)와 골수계·적혈구계·거핵구계 각각의 수, 형태 이상(이형성), 모세포 비율(정상 <2%), 철 염색(저장철, 환상철적모구)",
+      "림프구 계열은 2차 림프기관으로 가므로 골수 판독에서 굳이 언급하지 않음. 생검 절편에서는 비정상 림프구 집합, 육아종, 섬유화 등 원래 없어야 할 것이 있는지 봄",
+      "모세포 20% 이상이거나 설명되지 않는 혈구감소증이면 골수검사와 유전자 검사로 확진",
+      "무형성빈혈 골수: 세포충실도 감소(지방으로 채워진 빈 골수), 적혈구계·과립구·거핵구 모두 감소, 림프구·형질세포·비만세포는 상대적으로 증가. 중증 기준은 골수 세포충실도 25% 미만에 교정 망상적혈구 1% 미만, ANC 500 미만, 혈소판 2만 미만 중 2가지 이상(이영진 교수님 강의안 기준)",
+      "거대적모구빈혈 골수 = 세포충실도 증가, 3계열 증가, 이형성(MDS와 감별)"
+     ],
+     "emphasis": [
+      "골수검사가 어떤 과정으로 이루어지는지(흡인 도말, 생검 절편) 알면 된다",
+      "세포충실도: hypo/normo/hyper. 대략 100 − 나이",
+      "골수 판독에서 림프구 계열은 언급하지 않는다(2차 림프기관으로 가므로)",
+      "\"다 알 필요는 없지만\" 진단검사의학과가 이런 관점에서 판독한다는 것을 알 것"
+     ],
+     "jokbo": [
+      "무형성빈혈 골수 = hypocellular fatty marrow, 3계열 모두 감소, 림프구·형질세포·비만세포 상대 증가",
+      "중증 무형성빈혈: 골수 <25% + (교정 Reti <1%, ANC <500, PLT <20,000) 중 2개 이상",
+      "근본 치료 = HLA 일치 공여자의 동종 조혈모세포이식",
+      "거대적모구빈혈 골수 = 세포충실도 증가, 3계열 증가, 이형성(MDS와 감별)"
+     ],
+     "traps": [
+      "같은 사진이 해마다 재사용됨(2021 30번 = 2023 9번). 사진 속 붉은 막대 하나만 찾으면 AML/골수모구",
+      "\"세포 이름\"과 \"진단명\" 중 무엇을 묻는지 확인. 선지 순서가 바뀌어 번호가 달라짐",
+      "범혈구감소 + 빈 골수 = 무형성빈혈. 강의 연결 키워드는 세포충실도(10세면 약 90%가 정상인데 거의 비어 있음)",
+      "DIC 세트(혈소판↓ + PT·aPTT↑ + D-dimer↑) + 젊은 성인 + 골수 Auer rod 다발 = APL. \"예후 가장 나쁨\", \"t(8;21)\", \"1~2개 Auer rod\"는 틀린 선지"
+     ],
+     "tip": "정상 골수 \"충실도 100−나이, M:E 2.5:1, 모세포 <2%\"",
+     "id": "s3",
+     "keywords": [
+      "골수검사",
+      "골수흡인",
+      "생검",
+      "세포충실도",
+      "cellularity",
+      "100 - 나이",
+      "M:E",
+      "무형성빈혈",
+      "저세포성",
+      "거대적모구",
+      "세포충실도 증가"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_46"
+      ],
+      [
+       "q_hem_yw_21_11"
+      ],
+      [
+       "q_hem_yw_20_44"
+      ],
+      [
+       "q_hem_yw_20_46"
+      ],
+      [
+       "q_hem_yw_19_51"
+      ]
+     ]
+    },
+    {
+     "title": "말초에서 보이는 미성숙 세포 해석 (한 장 정리)",
+     "body": [
+      "모세포(blast) → 급성 백혈병 경보: 말초 출현 자체가 비정상, Auer rod면 AML",
+      "전골수구~후골수구, band >6% → 좌방이동: 심한 감염(반응성) vs CML(호염기구↑)",
+      "미성숙 백혈구 + 유핵적혈구 → 백적모구증: 2/3가 암 — 골수 전이, 골수섬유화",
+      "비정형 림프구 → 반응성 림프구: 바이러스(EBV) 감염",
+      "독성과립·공포·Döhle → 반응성 변화: 중증 세균감염, 패혈증"
+     ],
+     "id": "s4",
+     "keywords": [
+      "미성숙",
+      "해석",
+      "모세포",
+      "좌방이동",
+      "백적모구증",
+      "비정형 림프구",
+      "독성과립"
+     ],
+     "questionGroups": []
+    }
+   ]
+  },
+  "이승신pf · 혈소판 및 지혈검사": {
+   "flow": "1차 지혈(혈소판·혈관) vs 2차 지혈(응고인자) 구별 → 혈소판 평가(PBS·PFA·응집검사) → PT(외인성·와파린)·aPTT(내인성·헤파린) → 연장되면 무조건 혼합검사 → DIC 검사(fibrinogen·D-dimer·FDP) → 비타민 K 의존 인자",
+   "sections": [
+    {
+     "title": "1차 지혈과 2차 지혈",
+     "body": [
+      "지혈 순서: 혈관 수축 → 1차 지혈 → 2차 지혈 → 섬유소 용해. 피가 나면 혈관이 수축하고 혈소판이 손상 부위에 달라붙어 일단 막음(1차 지혈). 그러나 이 마개는 압력이 가해지면 쉽게 무너지므로 혈장 단백질인 응고인자들이 트롬빈을 만들고 섬유소망으로 단단히 고정(2차 지혈). 마지막으로 플라스민이 혈전을 녹여 혈관을 다시 엶",
+      "1차 지혈 장애(혈소판·혈관): 피부·점막 표재성, 점상출혈·자반·코피, 시술·외상 직후 즉시, 압박에 비교적 잘 반응",
+      "2차 지혈 장애(응고인자): 관절강·근육 심부, 혈관절증·심부 혈종, 지혈 후 수 시간 뒤 지연 재출혈, 압박 불충분 — 인자 보충 필요",
+      "혈소판 평가: PBS(위혈소판감소증 배제, 거대혈소판), PFA-100/200 폐쇄시간, 광투과 응집능검사(ADP·콜라겐·리스토세틴)"
+     ],
+     "emphasis": [
+      "1차 지혈은 압력에 쉽게 무너지므로 2차 지혈(응고인자)이 꼭 필요하다. 응고인자 문제를 보는 랩이 PT·aPTT"
+     ],
+     "id": "s1",
+     "keywords": [
+      "1차 지혈",
+      "2차 지혈",
+      "혈소판",
+      "응고인자",
+      "점상출혈",
+      "혈관절증",
+      "근육",
+      "혈종",
+      "PFA",
+      "응집검사",
+      "혈우병"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_lab_21_13"
+      ]
+     ]
+    },
+    {
+     "title": "PT와 aPTT — 헤파린은 aPTT, 와파린은 PT",
+     "body": [
+      "응고가 일어나려면 응고인자 단백질, 혈소판 인지질, 칼슘이 반드시 필요. 응고인자 상태를 보는 대표 검사가 PT와 aPTT이며 둘은 서로 다른 부분의 응고인자를 보는 검사",
+      "PT(prothrombin time): 1935년 Quick이 고안, 당시 조직추출물과 칼슘을 넣으면 프로트롬빈(II)만 반영한다고 생각해 붙은 이름. 지금은 외인계(VII)와 공통경로(X, V, II, I) 평가. 조직인자 + 인지질 + 칼슘 넣어 섬유소 생길 때까지 시간(약 10~13초). 와파린 모니터링, 간기능 저하에 민감",
+      "aPTT: 조직인자 뺀 부분(partial) 트롬보플라스틴, 즉 인지질만 쓰고 접촉 활성화제를 넣어 표준화. 내인계(XII, XI, IX, VIII)와 공통경로(약 25~35초). 혈우병 선별과 미분획 헤파린 감시",
+      "PT 결과는 초, %, INR 세 가지로 보고되며 INR을 읽으면 됨. INR = (환자 PT/정상 평균 PT)^ISI, 정상 0.8~1.2, 와파린 치료 범위 2.0~3.0",
+      "헤파린은 antithrombin을 통해 주로 내인계 인자를 억제 → aPTT로 감시. 와파린은 비타민 K 의존 인자(II, VII, IX, X)와 protein C·S 합성을 막는데 그중 반감기가 가장 짧은 VII인자가 가장 먼저 떨어지므로 PT(INR)에 먼저 반영",
+      "비타민 K 관련: II·VII·IX·X인자, protein C·S, PIVKA(비타민 K 없으면 생기는 비정상 단백, 간세포암 표지자). 무관: plasmin(섬유소 용해 효소), antithrombin(헤파린 보조인자)",
+      "조합: PT 연장·aPTT 정상 → VII 단독(초기 간질환, 초기 비타민 K 결핍, 와파린) / PT 정상·aPTT 연장 → VIII, IX, XI, XII(혈우병 A·B, vWD, 헤파린, 루푸스항응고인자) / 둘 다 연장 → 공통경로·다인자(DIC, 중증 간부전, 진행된 비타민 K 결핍, 대량수혈) / 둘 다 정상 → 선별검사 밖(XIII 결핍, 경증 vWD, 혈소판 기능이상) → 혈소판 수·기능, PBS",
+      "Factor Xa(anti-Xa)는 저분자량 헤파린 감시에 쓰는 검사(함정 선지)"
+     ],
+     "emphasis": [
+      "PT는 응고인자 2번(프로트롬빈)에서 이름이 왔다. 응고에는 인자 단백질, 인지질, 칼슘이 필요",
+      "PT와 aPTT는 서로 다른 부분의 응고인자를 보는 검사. 원리는 각자 읽어 보라",
+      "PT는 초·%·INR 세 가지로 나오는데 INR을 읽으면 된다"
+     ],
+     "jokbo": [
+      "헤파린 = aPTT, 와파린 = PT (3개 연도 연속, 나이·뇌 좌우만 바뀜)",
+      "비타민 K와 무관 = plasmin, antithrombin. 관련 = II·VII·IX·X, protein C·S, PIVKA",
+      "비타민 K 의존 인자 중 반감기 가장 짧은 것 = VII(PT에 먼저 반영)",
+      "Coumarin 복용 환자 용량 판정 = PT(INR)",
+      "혈우병 A: PT 정상, aPTT 연장, 혈소판 정상, 남아·가족력. 혼합검사로 교정되고 VIII·IX 정량으로 확인"
+     ],
+     "traps": [
+      "헤파린-aPTT, 와파린-PT: 3년 연속, 선지 배열만 바뀜. FDP·D-dimer는 DIC·혈전 선별 검사이지 약물 용량 검사가 아님",
+      "aPTT만 연장 + 남아 + 심부출혈 = 혈우병 A(가장 흔한 형). 혈소판 질환 선지(Glanzmann, Bernard-Soulier)는 PT·aPTT 정상이라 바로 지움",
+      "새 강의안은 \"PT·aPTT 연장 시 무조건 혼합검사\"를 강조 — 혈우병 증례에 \"다음 검사\"를 붙여 혼합검사를 묻는 변형 대비(고대기출 2011·2012 실제 출제)"
+     ],
+     "tip": "\"헤(파린)-a(PTT), 와(파린)-P(T)\" / 비타민 K 인자 \"1972년(10·9·7·2)\" + C·S",
+     "id": "s2",
+     "keywords": [
+      "PT",
+      "aPTT",
+      "INR",
+      "외인성",
+      "내인성",
+      "공통경로",
+      "헤파린",
+      "와파린",
+      "coumarin",
+      "비타민 K",
+      "VII",
+      "혈우병",
+      "Factor Xa",
+      "anti-Xa",
+      "PIVKA",
+      "protein C",
+      "plasmin",
+      "antithrombin"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_lab_20_49",
+       "q_hem_lab_19_36"
+      ],
+      [
+       "q_hem_22_10"
+      ],
+      [
+       "q_hem_lab_20_47"
+      ],
+      [
+       "q_hem_lab_18_21"
+      ],
+      [
+       "q_hem_lab_17_53"
+      ],
+      [
+       "q_hem_lab_17_54"
+      ],
+      [
+       "q_hem_lab_17_55"
+      ]
+     ]
+    },
+    {
+     "title": "혼합검사와 DIC 검사",
+     "body": [
+      "PT나 aPTT가 연장되면 무조건 혼합검사를 떠올림. 환자 혈장과 정상 혈장을 1:1로 섞어 즉시, 그리고 37℃에서 1~2시간 배양 뒤 다시 잼. 정상인의 인자 활성이 100%, 환자가 0%라 해도 섞으면 약 50% → 50%만 있어도 응고에는 문제없음",
+      "섞은 뒤 정상으로 교정되면 응고인자가 부족했던 것(결핍), 교정되지 않으면 인자를 방해하는 억제물질(루푸스항응고인자 또는 특이 인자 억제항체)",
+      "흐름: PT·aPTT 연장 → 1:1 혼합검사 → 교정됨 = 인자 결핍(인자 정량) / 교정 안 됨 = 억제물질(LA, inhibitor)",
+      "족보: PT 정상, aPTT 연장, 가족력(외삼촌·형의 출혈 사망), 혈종·혈관절증·혈뇨가 있으면 혈우병 A(VIII 결핍)를 가장 먼저 생각하고 혼합검사로 교정되면 VIII·IX 정량으로 확인",
+      "DIC 확인: fibrinogen, D-dimer, FDP, 가능하면 antithrombin III. 응고인자 소모 → fibrinogen 감소(정상 200~400 mg/dL), 섬유소 분해 → FDP·D-dimer(교차결합 섬유소 분해산물) 증가, AT III 일찍 감소",
+      "혈소판 감소(미세혈전에 소모), PT·aPTT 연장(공통경로 포함 소모), 파열적혈구(미세혈관 내 기계적 손상)",
+      "섬유소 용해의 확진 검사로 쓰이는 항목은 D-dimer",
+      "족보: 급성전골수구백혈병(APL)에 동반된 DIC(혈소판 감소, PT·aPTT 연장, fibrinogen 감소, FDP·D-dimer 증가)가 골수 사진과 함께 반복 출제"
+     ],
+     "emphasis": [
+      "PT·aPTT가 연장되면 무조건 mixing test. 50%만 있어도 응고에 문제없다. 교정되면 인자 부족, 안 되면 인자 문제가 아니다. \"여기까지 알면 학습목표 달성\"",
+      "DIC 확인 = fibrinogen, D-dimer, FDP (+ AT III)"
+     ],
+     "jokbo": [
+      "aPTT 연장 시 신속하게 할 선별검사 = 혼합검사",
+      "섬유소 용해 확진 = D-dimer",
+      "APL + DIC: Auer rod 다발, PT·aPTT 연장, fibrinogen↓, D-dimer↑"
+     ],
+     "tip": "혼합검사 \"고쳐지면 결핍, 안 고쳐지면 억제제\"",
+     "id": "s3",
+     "keywords": [
+      "혼합검사",
+      "mixing test",
+      "교정",
+      "억제제",
+      "루푸스항응고인자",
+      "LA",
+      "inhibitor",
+      "DIC",
+      "fibrinogen",
+      "D-dimer",
+      "FDP",
+      "antithrombin III",
+      "APL",
+      "파열적혈구"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_09"
+      ],
+      [
+       "q_hem_22_11"
+      ],
+      [
+       "q_hem_lab_21_12"
+      ]
+     ]
+    }
+   ],
+   "otherQuestionGroups": [
+    [
+     "q_hem_22_12"
+    ]
+   ]
+  },
+  "박무림pf · 철결핍빈혈·염증빈혈·거대적모구빈혈": {
+   "flow": "빈혈 큰 그림(첫 검사 CBC → 망상적혈구, MCV로 소구·정구·대구) → 철 흡수(십이지장, 헴철, ferrous, DMT1·ferroportin·transferrin) → hepcidin 스위치 → 저장철부터 깬다 → 진단(ferritin <15, 염증 땐 sTfR) → 원인(성인은 출혈) → 치료(이틀 간격, 6개월) → 염증빈혈(hepcidin↑, RDW 정상) → 엽산·B12(methylfolate trap, MMA) → 악성빈혈 → 대구성 빈혈 풀이 순서",
+   "sections": [
+    {
+     "title": "빈혈 접근의 큰 그림",
+     "body": [
+      "혈구는 적혈구·백혈구·혈소판 세 종류, 각각 모자라거나 넘치는 병. 적혈구가 모자라면 빈혈, 넘치면 진성적혈구증가증",
+      "혈색소가 떨어지면 신장이 EPO를 더 만들고 EPO가 골수를 자극 → 빈혈은 ① 신장이 EPO를 못 만들 때 ② 골수가 적혈구를 잘 못 만들 때 ③ 말초에서 적혈구가 파괴될 때 생김",
+      "헴이나 글로빈이 부족하면 적혈구가 작아짐 = 소구성 빈혈(철결핍, 지중해빈혈) / DNA 합성에 문제가 생기면 적혈구가 커짐 = 대구성 빈혈(거대적모구빈혈)",
+      "망상적혈구 낮음 + MCV 감소 → 철결핍, 지중해빈혈(드물게 철적모구, 염증빈혈 일부) / 낮음 + 정상 → 염증빈혈, 만성콩팥병, 재생불량빈혈 / 낮음 + 증가 → 코발라민·엽산 결핍, MDS, 갑상선기능저하, 간질환, 약물 / 높음(말초 파괴) + 약간 증가 → 용혈빈혈, 급성 출혈",
+      "빈혈 환자의 첫 검사는 CBC, 그다음 검사는 망상적혈구 수. 망상적혈구는 골수에서 막 나온 어린 적혈구로 하루이틀이면 성숙. 낮으면 골수가 충분히 못 만듦, 높으면 골수는 정상인데 말초에서 빨리 없어짐. 크기가 커서 수가 늘면 MCV도 약간 오름. CBC와 백혈구 감별계산에 망상적혈구는 포함되지 않으므로 따로 처방",
+      "혈색소 정상치 남자 13, 여자 12 — 테스토스테론은 조혈을 자극하고 여성호르몬은 억제"
+     ],
+     "emphasis": [
+      "빈혈의 첫 검사는 CBC, 그다음 검사는 망상적혈구 수. 국가고시가 이 순서를 묻는다",
+      "망상적혈구가 낮으면 골수 생산의 문제, 높으면 말초 파괴의 문제",
+      "소구성 저색소 빈혈을 일으키는 질환은 사실상 철결핍빈혈과 지중해빈혈 둘뿐. CBC, 망상적혈구, ferritin 세 가지로 진단",
+      "혈색소 정상치는 남자 13, 여자 12. 테스토스테론은 조혈을 자극하고 여성호르몬은 억제"
+     ],
+     "jokbo": [
+      "대구성 빈혈 중 망상적혈구가 감소하지 않는 질환은 자가면역용혈빈혈",
+      "거대적모구빈혈과 자가면역용혈빈혈은 망상적혈구로 감별 / 망상적혈구가 증가해 있으면 거대적모구빈혈은 배제 가능",
+      "빈혈에 대한 골수의 반응을 보는 검사는 망상적혈구 수"
+     ],
+     "tip": "\"CBC → Reti\" — Reti 낮으면 공장(골수) 문제, 높으면 밖(말초)에서 깨짐",
+     "id": "s1",
+     "keywords": [
+      "빈혈",
+      "망상적혈구",
+      "MCV",
+      "소구성",
+      "대구성",
+      "정구성",
+      "EPO",
+      "신장",
+      "감별",
+      "첫 검사",
+      "혈색소 정상치"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_ida_21_s1"
+      ],
+      [
+       "q_hem_ida_21_s2"
+      ],
+      [
+       "q_hem_ida_19_60"
+      ],
+      [
+       "q_hem_ida_19_61"
+      ]
+     ]
+    },
+    {
+     "title": "철 흡수 — 아주 엄격하게 흡수된다",
+     "body": [
+      "음식으로 하루 11~15 mg 철을 먹지만 실제 흡수는 하루 1~1.5 mg. 철은 많으면 세포에 독 — 반복 수혈받는 환자는 철이 쌓여 심부전으로 사망하기도 함. 몸은 피부·장 점막이 떨어져 나가거나 생리로 잃은 만큼만 흡수",
+      "정상인은 철분제를 먹어도 흡수량이 늘지 않으므로 저장철이 증가하지 않음. 빈혈이 있거나 임신 중이면 흡수가 3~5배까지 늘어남",
+      "몸속 철의 대부분은 적혈구 안의 혈색소에 있고 ferritin 형태의 저장철은 일부. 비장 대식세포가 매일 늙은 적혈구를 처리하며 철 20~25 mg을 재활용 → 하루 필요한 철의 99% 이상은 재활용",
+      "흡수 부위 = 십이지장과 상부 공장(회장 말단은 B12 흡수 부위 — 헷갈리지 말 것)",
+      "흡수 과정: ① 위산이 음식 속 철을 떼어내 흡수할 수 있는 형태로(위산이 줄면 철 흡수도 줄어듦 — 위절제, PPI) ② 헴철은 그대로 흡수되며 흡수율이 가장 높음(헴철 > 간 > 계란 > 채소) ③ 비헴철은 대부분 Fe³⁺(ferric) → 장 점막 환원효소가 Fe²⁺(ferrous)로 바꾼 뒤 DMT1로 세포 안으로 ④ 장세포 안의 철은 ferroportin을 통해 혈액으로 나가고 Fe³⁺로 산화되어 transferrin에 실림(transferrin 하나는 철 두 개 운반) ⑤ 세포 안에 남는 철은 해가 없는 ferritin 형태로 저장",
+      "흡수 방해: phytate, tannate(차), phosphate, 채소, 위산 중화 / 흡수 도움: 비타민 C",
+      "Fe²⁺ = ferrous = 2가철 = 제1철, Fe³⁺ = ferric = 3가철 = 제2철. 활성형은 ferric이지만 흡수가 잘 되는 것은 ferrous"
+     ],
+     "jokbo": [
+      "철 흡수 부위는 십이지장(회장 말단 아님) / 비헴철은 Fe³⁺가 Fe²⁺로 환원된 뒤 DMT1으로 흡수. 헴철의 흡수율이 가장 높음",
+      "위산 중화와 PPI는 철 흡수를 줄임. phytate, phosphate, tannate는 흡수 방해, 비타민 C는 도움",
+      "정상인이 철분제를 먹어도 저장철은 늘지 않음"
+     ],
+     "traps": [
+      "해마다 흡수 부위, 철의 형태, 위산, 음식, hepcidin의 다섯 가지를 뒤집어서 냄 — 각각의 방향만 정확히",
+      "\"활성형은 ferric\"이라는 말에 끌려가지 말 것. 흡수가 잘 되는 것은 ferrous",
+      "위산은 철을 \"안정화\"하는 게 아니라 음식에서 떼어냄. ferric은 반드시 환원을 거쳐야 흡수",
+      "철이 필요한 장기: 골수, 심장, 골격근, 이번에 추가된 뇌(신장 없음)"
+     ],
+     "tip": "\"철은 위(산)에서 떼고, 십이지장에서 2가(ferrous)로 DMT1 타고 들어가, ferroportin으로 나가 transferrin에 탄다\"",
+     "id": "s2",
+     "keywords": [
+      "철 흡수",
+      "십이지장",
+      "상부 공장",
+      "헴철",
+      "ferrous",
+      "ferric",
+      "DMT1",
+      "ferroportin",
+      "transferrin",
+      "ferritin",
+      "위산",
+      "PPI",
+      "phytate",
+      "tannate",
+      "비타민 C"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_ida_21_29",
+       "q_hem_ida_18_41",
+       "q_hem_ida_17_01",
+       "q_hem_ida_16_60"
+      ],
+      [
+       "q_hem_22_01",
+       "q_hem_ida_16s_52"
+      ],
+      [
+       "q_hem_ida_20_06"
+      ]
+     ]
+    },
+    {
+     "title": "Hepcidin — 철 조절의 스위치",
+     "body": [
+      "Hepcidin은 간에서 만들어지며 하는 일은 ferroportin 억제 → ferroportin이 막히면 장세포의 철이 혈액으로 나가지 못하고 대식세포와 간세포에 저장된 철도 풀려나지 못함",
+      "철이 충분하거나 염증으로 IL-6가 오르면 hepcidin이 올라가 철을 묶어 둠. 철이 부족하면 hepcidin이 내려가 흡수가 늘어남",
+      "철 충분: 철을 실은 transferrin이 TfR2·HFE를 자극, 혈관내피세포가 BMP 분비해 SMAD 신호로 hepcidin 전사↑ / 염증: IL-6가 JAK-STAT3 경로로 hepcidin↑ / 철결핍: BMP 생산 줄고 TMPRSS6가 발현되어 hemojuvelin을 자름, 골수는 erythroferrone 분비 → hepcidin 감소, 흡수 증가",
+      "HFE 유전자 이상은 유전성 혈색소증(흡수가 멈추지 않아 철이 쌓임). TMPRSS6 돌연변이는 IRIDA(hepcidin이 계속 높아 먹는 철에는 반응하지 않고 주사 철에만 반응)"
+     ],
+     "jokbo": [
+      "Hepcidin이 오르면 ferroportin이 억제되어 흡수가 줄어듦. 철결핍에서는 BMP 감소와 TMPRSS6 발현으로 hepcidin이 줄어듦"
+     ],
+     "traps": [
+      "25년도부터 BMP, TMPRSS6 같은 분자 기전과 이틀 간격 복용 같은 Harrison 최신 내용 — 강의에서 \"새로 바뀌었다\"고 한 부분이 출제됨",
+      "철결핍 상태에서 \"BMP 증가, TMPRSS6 발현 억제로 hepcidin 감소\"는 두 방향이 모두 반대인 오답",
+      "\"hepcidin은 장에서 생성된다\"는 틀린 문장(간에서). 고대기출 2017에서 함정으로 나옴"
+     ],
+     "tip": "hepcidin = \"철 문지기\" — 철 많거나 염증(IL-6)이면 문(ferroportin)을 잠근다",
+     "id": "s3",
+     "keywords": [
+      "hepcidin",
+      "ferroportin",
+      "IL-6",
+      "BMP",
+      "TMPRSS6",
+      "HFE",
+      "혈색소증",
+      "IRIDA",
+      "erythroferrone",
+      "간"
+     ],
+     "questionGroups": []
+    },
+    {
+     "title": "철결핍의 단계·증상·진단",
+     "body": [
+      "철이 부족해지면 몸은 적혈구 생산에 쓰는 철은 건드리지 않고 저장철(ferritin)부터 먼저 씀 → 저장철이 바닥나면 혈청철과 transferrin 포화도가 떨어지고, 가장 마지막에 적혈구가 작아짐 → MCV와 MCH가 감소했다면 이미 말기. 교수님: \"30일 굶은 해골처럼 보이는데 초기일 리가 없다\"",
+      "단계(Harrison): 정상 — 골수 저장철 1~3+, ferritin 50~200, TIBC 300~360, 혈청철 50~150, TSAT 30~50% / 음성 철균형 — 저장철 0~1+, ferritin <20, TIBC >360 / 철결핍 조혈 — 저장철 0, ferritin <15, TIBC >380, 혈청철 <50, TSAT <20% / 철결핍빈혈 — ferritin <15, TIBC >400, 혈청철 <30, TSAT <10%, 소구성 저색소",
+      "증상: 피로, 집중력 저하, 운동 시 숨참·두근거림. 특징적: 하지불안증후군, 흙이나 얼음을 먹는 이식증, 구각염, 숟가락손톱, 탈모, 위축성 설염. 피부는 하얗기보다 누렇게",
+      "CBC: MCV·MCH 감소, RDW 증가(크기가 들쭉날쭉), 말초혈액에서 작고 창백한 적혈구와 연필 모양 세포",
+      "철 검사는 혈청철, TIBC, ferritin을 묶어 처방. 철결핍에서는 혈청철↓, TIBC↑(철이 부족하면 몸이 운반체인 transferrin을 더 만듦). TIBC는 transferrin의 두 배. TSAT = 혈청철 ÷ TIBC × 100(교수님이 시험에 냈을 때 학생 셋 중 하나가 분모·분자를 바꿔 틀림)",
+      "저장철을 가장 잘 반영하는 검사는 ferritin. ferritin 15 이하면 저장철 0이므로 골수검사 필요 없음. ferritin은 염증 시 올라가는 급성기 반응물질 → 염증이 있으면 철결핍인데도 ferritin이 정상이나 증가일 수 있어 정상이어도 배제 불가 → soluble transferrin receptor(sTfR)가 염증과 상관없이 철결핍에서만 오름(국내에서는 허가 문제로 시행 안 함)",
+      "소구성 빈혈 감별: 철결핍 — MCV↓, RDW↑, 혈청철↓, TIBC↑, ferritin↓(<15), sTfR↑, 연필 모양 세포 / 염증빈혈 — MCV 정상 또는 약간↓, RDW 정상, 혈청철↓, TIBC↓ 또는 정상, ferritin↑ 또는 정상, sTfR 정상 / 지중해빈혈 — MCV 크게↓, RDW 정상, 철·TIBC·ferritin 정상, sTfR↑, 표적세포 / 철적모구 — MCV↓ 또는 정상, RDW↑, 혈청철↑, ferritin↑, 환상철적모구"
+     ],
+     "emphasis": [
+      "철결핍빈혈은 국가고시에서 소아과와 내과에서 한 문제씩 나온다. 알아두면 두 문제를 먹고 들어간다",
+      "MCV와 MCH가 줄어든 형태 변화는 말기 소견. 몸은 저금(저장철)부터 깬다",
+      "Ferritin이 15 이하면 저장철은 0. 철결핍빈혈 환자에게 골수검사를 하자는 의사는 \"나쁜 놈\"",
+      "TSAT 계산 문제에서 셋 중 하나가 틀렸다. TIBC는 transferrin의 두 배",
+      "Ferritin은 급성기 반응물질. sTfR은 국내에서 검사할 수 없으니 RDW로 감별"
+     ],
+     "jokbo": [
+      "철이 부족할 때 가장 먼저 고갈되는 것은 ferritin, 빈혈이 가장 오래되었음을 알려주는 것은 MCV 감소",
+      "TSAT는 혈청철을 TIBC로 나눈 값. 예: 10/400 = 2.5%",
+      "Ferritin이 증가해 있어도 철결핍을 배제할 수 없음. 이때 sTfR이 증가해 있으면 철결핍"
+     ],
+     "traps": [
+      "\"ferritin이 증가해 있으면 철결핍을 배제할 수 있다\"는 매년 나오는 함정이며 항상 틀린 문장",
+      "염증이 있으면 ferritin이 거짓으로 오르므로 sTfR이 더 정확"
+     ],
+     "tip": "철결핍 \"ferritin↓ TIBC↑ RDW↑\" — 순서는 \"저장철 → 혈청철 → 마지막에 MCV\"",
+     "id": "s4",
+     "keywords": [
+      "철결핍",
+      "저장철",
+      "ferritin",
+      "15",
+      "TIBC",
+      "TSAT",
+      "혈청철",
+      "RDW",
+      "sTfR",
+      "이식증",
+      "숟가락손톱",
+      "구각염",
+      "소구성"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_ida_17_04"
+      ],
+      [
+       "q_hem_ida_16s_s1"
+      ],
+      [
+       "q_hem_ida_16s_s2"
+      ]
+     ]
+    },
+    {
+     "title": "철결핍의 원인과 치료",
+     "body": [
+      "원인 세 가지: 요구량 증가(성장기, 임신과 수유, EPO 치료) / 손실(만성 출혈, 생리, 헌혈) / 흡수 장애(위절제, 셀리악병, 헬리코박터와 위축성 위염, PPI 복용, IRIDA)",
+      "성인 철결핍빈혈의 가장 흔한 원인은 만성 출혈. 젊은 여성은 먼저 생리량을 묻고, 성인 남성과 폐경 여성은 위장관 출혈을 반드시 확인(대변잠혈이 음성이어도 위·대장 내시경). 우리나라에서는 부항, 위절제 과거력, PPI 장기 복용도 꼭 물어봄",
+      "수혈: 만성 빈혈은 대부분 수혈 불필요. 걸어서 진료실에 왔다는 것 자체가 몸이 적응했다는 뜻. 혈색소가 6 이하여도 수혈이 반드시 필요한 것은 아님",
+      "경구 철분제: 공복에 먹는 것이 원칙(phytate·tannate가 흡수 방해). 속이 쓰려 먹기 힘들면 음식과 함께 먹어도 됨. 비타민 C와 함께 먹으면 좋음. 최신 Harrison은 매일보다 이틀에 한 번 먹는 것이 더 효율적(매일 먹으면 hepcidin이 올라가 다음 날 흡수가 떨어짐)",
+      "용량: 원소철 기준 하루 200~300 mg, 이 중 약 50 mg이 흡수되어 혈색소가 일주일에 약 1씩 오름(오답이 잦은 함정). ferrous sulfate 325 mg 한 알에 든 원소철은 65 mg뿐. ferrous 제형이 ferric보다 흡수가 잘 됨(국내 경구약은 대부분 ferric, 교수님은 페로바유(원소철 80 mg) 사용)",
+      "치료 기간: 혈색소가 정상이 된 뒤에도 저장철이 찰 때까지 2~3개월 더, 총 6개월쯤. 목표는 ferritin 50 이상. 혈색소가 정상화된 시점에 끊는 것은 틀린 치료이고 치료 실패의 흔한 원인. 치료 종료는 혈색소가 아니라 ferritin으로 판단",
+      "반응 순서: 가장 먼저 기운이 나는 느낌 → 5~10일에 망상적혈구가 최고 → 혈색소가 오름 → 저장철(ferritin)은 가장 늦게 회복. 4~6주를 먹어도 혈색소가 1 이상 오르지 않으면 치료 실패 → 복용법, 계속되는 출혈, 흡수 장애, 진단 자체를 다시 확인",
+      "주사 철분제: 먹는 약을 견디지 못할 때, 흡수 장애, 빨리 교정해야 하는 중증 빈혈, 임신 2~3기, 심부전, 수술 전. 예전 제형은 아나필락시스 위험, 최신 제형(페린젝트 등)은 훨씬 안전"
+     ],
+     "emphasis": [
+      "남자와 폐경 여성의 철결핍은 위장관 암을 생각. 부항, 위절제, PPI 복용을 꼭 물어본다",
+      "ferrous 제형을 쓴다. ferrous sulfate 325 mg에 든 철은 65 mg뿐",
+      "혈색소가 정상이 된 뒤에도 ferritin 50 이상이 될 때까지, 약 6개월 먹는다. 너무 빨리 끊는 것이 실패 원인",
+      "최신 Harrison: 이틀에 한 번 복용이 더 효율적이고, 속이 쓰리면 음식과 함께 먹어도 된다"
+     ],
+     "jokbo": [
+      "원소철 200~300 mg을 하루에 주고 ferrous 제형이 낫고, 혈색소 정상 후에도 약 6개월",
+      "경구 철분제를 한 달 먹어도 반응이 없으면 출혈, 복용법, 진단을 재확인하고 주사제를 고려. 그냥 한 달 더 주는 것은 틀림",
+      "성인 남성과 폐경 여성은 대변잠혈이 음성이어도 위장관 내시경"
+     ],
+     "traps": [
+      "\"혈색소가 정상이 될 때까지 투여한다\"도 항상 오답(2017·2016·2015·2013 반복)",
+      "22년도부터는 치료 실패 시 대처라는 임상 상황형 — 출혈, 복용법, 흡수, 오진의 네 가지를 묶어서 기억. \"추가 한 달을 더 투여해 본다\"가 틀린 답"
+     ],
+     "tip": "치료 \"원소철 200 · 이틀에 한 번 · ferritin 50까지 6개월\", 반응 \"기운 → Reti(5~10일) → Hb → ferritin\"",
+     "id": "s5",
+     "keywords": [
+      "원인",
+      "출혈",
+      "위장관",
+      "대변잠혈",
+      "내시경",
+      "폐경",
+      "경구 철분제",
+      "이틀 간격",
+      "원소철",
+      "200",
+      "ferrous sulfate",
+      "6개월",
+      "ferritin 50",
+      "주사 철분제",
+      "치료 실패",
+      "수혈"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_ida_20_05"
+      ],
+      [
+       "q_hem_ida_19_s1"
+      ],
+      [
+       "q_hem_ida_18_42"
+      ],
+      [
+       "q_hem_ida_17_02"
+      ],
+      [
+       "q_hem_ida_16_61"
+      ]
+     ]
+    },
+    {
+     "title": "염증에 의한 빈혈과 노인빈혈",
+     "body": [
+      "예전에는 만성질환빈혈(ACD)이라고 불렀지만 며칠 만에도 생길 수 있어 지금은 염증에 의한 빈혈(AI). 입원 환자 빈혈의 가장 흔한 원인. 감염, 자가면역질환, 암, 염증이 원인",
+      "세 가지 기전: TNF-α·IFN-γ — 골수의 적혈구 생성을 직접 억제 / TNF-α·IL-1β — 신장의 EPO 생성 억제 / IL-6 — 간의 hepcidin을 늘려 ferroportin 억제 → 대식세포에 저장된 철이 풀려나지 못하고 장 흡수도 막혀 혈청철이 떨어짐(균에게 철을 주지 않으려는 방어 반응)",
+      "빈혈은 가볍거나 중간 정도, 정구성 정색소성이며 망상적혈구는 낮음. 오래되면 소구성이 될 수 있음. 혈청철은 낮지만 TIBC는 정상이거나 낮고 ferritin은 오히려 높음(저장철은 충분한데 꺼내 쓰지 못하는 상태). sTfR은 정상. 크기 변이가 없어서 RDW가 정상이라는 점이 철결핍과의 핵심 감별점",
+      "치료는 원인 질환을 고치는 것이 먼저. EPO는 만성콩팥병과 항암치료 중 빈혈에 쓰고 철 상태를 확인해 보충. 혈색소 11.5 미만까지만 올림 — 과하게 올리면 혈전과 암 재발 위험. 심부전 환자의 절반 이상은 철결핍을 함께 가짐",
+      "노인빈혈: 65세 이상 약 10%, 85세 이상 25%. 영양 부족, 염증, 원인 불명이 섞여 있고 테스토스테론과 EPO 감소도 관여. 노인에서는 ferritin 45~70 미만이면 철결핍으로 봄"
+     ],
+     "emphasis": [
+      "염증빈혈은 입원 환자 빈혈의 가장 흔한 원인",
+      "생산 능력만 떨어진 것이라 크기 변이가 없고 그래서 RDW가 오르지 않는다",
+      "EPO로 과교정하면 안 된다. 유방암 재발과 혈전이 늘어난다. 국내 보험은 항암 중 혈색소 8~10 사이에서 인정"
+     ],
+     "jokbo": [
+      "간에서 나온 hepcidin이 장세포의 ferroportin을 억제해 혈청철이 떨어짐",
+      "염증빈혈: 혈청철 감소, 저장철 정상 또는 증가, EPO 감소, TNF·IFN 증가, 골수구계 생성 증가. 저장철 감소는 관련 없음",
+      "당뇨 환자가 MCV 78, RDW 12%(정상)이면 원인은 hepcidin 증가",
+      "철결핍빈혈과 염증빈혈을 감별하는 CBC 지표는 RDW / 말기신부전 환자의 소구성 빈혈에서 철결핍을 감별하는 검사는 sTfR"
+     ],
+     "traps": [
+      "혈청철은 둘 다 떨어지므로 감별점이 될 수 없음. 저장철, TIBC, RDW, sTfR이 감별점",
+      "당뇨나 만성콩팥병 환자가 RDW 정상인 소구성 빈혈을 보이면 원인으로 \"hepcidin 증가\"를 고름",
+      "\"간에서 나온 hepcidin이 ferroportin을 억제한다\"는 해마다 정답으로 등장. 염증 시 골수는 \"emergency myelopoiesis\"로 백혈구 쪽 생산을 늘림"
+     ],
+     "tip": "철결핍 vs 염증빈혈 = \"ferritin↓·TIBC↑·RDW↑·sTfR↑ vs ferritin↑·TIBC↓·RDW 정상·sTfR 정상\"",
+     "id": "s6",
+     "keywords": [
+      "염증빈혈",
+      "만성질환빈혈",
+      "ACD",
+      "AI",
+      "hepcidin",
+      "IL-6",
+      "TNF",
+      "IFN",
+      "EPO",
+      "RDW 정상",
+      "노인빈혈",
+      "만성콩팥병",
+      "11.5"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_02"
+      ],
+      [
+       "q_hem_ida_18_43"
+      ],
+      [
+       "q_hem_ida_17_03"
+      ],
+      [
+       "q_hem_ida_16s_53"
+      ],
+      [
+       "q_hem_old_16_62"
+      ]
+     ]
+    },
+    {
+     "title": "엽산과 코발라민(B12) — 한 몸처럼 움직인다",
+     "body": [
+      "엽산은 탄소 하나짜리 조각을 다른 분자에 넘겨주는 역할. 퓨린, 티미딘(dTMP), 메티오닌을 만드는 데 필요. 엽산이 부족하면 DNA 합성이 느려져 핵이 세포질만큼 빨리 자라지 못함. 세포는 커진 채로 골수 안에서 죽어 버림 = 무효조혈. 메토트렉세이트는 DHFR을, 5-FU는 thymidylate synthase를 억제해 같은 원리로 작용",
+      "연결: ① 혈액 속 엽산은 5-methyl-THF. methionine synthase가 이 메틸기를 homocysteine에 넘겨 THF와 메티오닌을 만듦. 보조인자 = methylcobalamin(B12) ② 메티오닌은 SAM이 되어 신경의 수초와 신경전달물질 메틸화에 쓰임 ③ THF는 다시 DNA 합성에 쓰임(thymidylate synthase가 dUMP를 dTMP로) ④ 별도로 미토콘드리아에서 adenosylcobalamin은 methylmalonyl-CoA를 succinyl-CoA로",
+      "Methylfolate trap: 코발라민이 없으면 1단계가 막혀 엽산이 5-methyl-THF 형태로 갇힘 → 혈중 엽산은 정상이어도 세포 안의 THF는 부족. 즉 코발라민 결핍이 엽산 부족을 함께 일으킴",
+      "대사산물: 코발라민 결핍 — homocysteine↑, methylmalonic acid(MMA)↑(코발라민에만 특이) / 엽산 결핍 — homocysteine↑, MMA 정상",
+      "신경 증상은 SAM이 부족해 메틸화가 안 되고 수초가 망가져서 생김. 정신과적 증상은 엽산과 코발라민 결핍 모두에서. 코발라민이 부족한 환자에게 고용량 엽산만 주면 빈혈은 좋아지지만 신경 증상은 나빠짐(막힌 길을 우회해 DNA 합성만 살리기 때문) → 엽산 주기 전에 반드시 코발라민 결핍 배제",
+      "비교: 엽산(B9) — 거의 모든 음식, 하루 약 100 μg, 체내 저장 약 10 mg, 결핍까지 약 3~4개월(굶으면 엽산이 먼저 고갈), 상부 소장 흡수 / 코발라민(B12) — 동물성 음식에만(극단적 채식주의에서 결핍), 하루 1~3 μg, 저장 2~3 mg, 결핍까지 약 3~4년(위전절제 3년 후 거의 100%), 회장 말단 흡수",
+      "코발라민 흡수: ① 위산과 펩신이 음식에서 B12를 떼어 냄. 떨어진 B12는 침샘과 위에서 나온 R 단백(haptocorrin)과 결합 ② 소장에서 췌장 효소가 R 단백을 분해, 풀려난 B12는 위벽세포가 분비한 내인자와 결합 ③ 회장 말단의 cubilin 수용체로 흡수, 혈액에서는 transcobalamin II에 실려 운반 ④ 내인자 없이 확산으로 흡수되는 양도 약 1% → 고용량 경구 B12로도 치료 가능"
+     ],
+     "emphasis": [
+      "Methylfolate trap 때문에 엽산만 주면 빈혈은 좋아지지만 신경은 망가진다. 애매하면 둘 다 주라고 하셨다",
+      "MMA는 코발라민 결핍에서만 오른다. 다만 외부 의뢰 검사라 실제로는 거의 쓰지 않는다",
+      "스님이나 극단적 채식주의자는 3년쯤 지나면 결핍된다. 유제품은 꼭 먹으라고 하셨다",
+      "위전절제 환자는 3년이 지나면 거의 100% 결핍되므로 수술 후에 미리 알려주어야 한다",
+      "경구 B12 500 μg의 1%만 흡수되어도 하루 필요량을 채우므로 충분히 치료된다"
+     ],
+     "jokbo": [
+      "금식하면 엽산이 먼저 고갈. 엽산은 약 3~4개월, 코발라민은 수년",
+      "엽산은 상부 소장, 코발라민은 회장 말단에서 흡수. 내인자는 위벽세포에서 나옴",
+      "코발라민이 결핍되면 세포 안 THF도 부족해짐. 반대 방향은 틀린 문장. 코발라민 결핍은 탈수초를 일으킴",
+      "엽산과 코발라민 결핍을 감별하는 검사는 MMA. Homocysteine은 둘 다 오름",
+      "고용량 엽산을 주면 빈혈은 좋아지지만 신경 증상은 좋아지지 않음"
+     ],
+     "traps": [
+      "\"~에서만\"이 붙은 보기는 거의 항상 틀림. 예외는 MMA와 신경학적 증상으로, 둘 다 코발라민 결핍에만 해당(과분엽 호중구·MCV 증가·homocysteine 증가·정신과 증상·세포 안 THF 감소는 둘 다)",
+      "엽산이 먼저 고갈된다, 엽산은 상부 소장·B12는 회장 말단, B12 결핍이 엽산 부족을 일으킨다 — 이 세 가지가 단골로 뒤집히는 포인트",
+      "상부 소장 절제는 엽산과 철의 흡수 부위 — B12가 문제 되는 것은 회장 절제와 크론병"
+     ],
+     "tip": "\"엽산은 3개월, B12는 3년\" / \"MMA = B12만\", \"homocysteine = 둘 다\"",
+     "id": "s7",
+     "keywords": [
+      "엽산",
+      "코발라민",
+      "B12",
+      "methylfolate trap",
+      "homocysteine",
+      "MMA",
+      "methylmalonic",
+      "THF",
+      "티미딘",
+      "DNA 합성",
+      "무효조혈",
+      "흡수",
+      "회장 말단",
+      "내인자",
+      "R 단백",
+      "transcobalamin",
+      "저장량"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_ida_17_05",
+       "q_hem_ida_16_63"
+      ],
+      [
+       "q_hem_22_03"
+      ],
+      [
+       "q_hem_22_04"
+      ],
+      [
+       "q_hem_ida_21_30"
+      ],
+      [
+       "q_hem_ida_20_07"
+      ],
+      [
+       "q_hem_ida_19_59"
+      ],
+      [
+       "q_hem_ida_16s_54"
+      ]
+     ]
+    },
+    {
+     "title": "거대적모구빈혈 — 원인·임상·진단·치료",
+     "body": [
+      "코발라민 결핍: 극단적 채식, 악성빈혈, 위전절제(부분절제는 10~15%), 회장 절제와 크론병, 장내 세균 과증식. 빈혈 없이 흡수만 떨어지는 경우도 있음 — 위축성 위염, PPI·제산제 장기 복용, 메트포르민. 이런 노인은 빈혈 없이 신경 증상만 나타나 파킨슨병이나 치매로 오인될 수 있음",
+      "엽산 결핍: 거의 모든 음식에 들어 있어 웬만해선 부족하지 않음. 술만 마시는 노숙인, 오래 금식하는 중환자, 임신, 만성 용혈, 일부 항경련제",
+      "악성빈혈: 위벽세포와 내인자에 대한 자가면역으로 위가 위축되어 내인자가 나오지 않는 병. 백인 노인에 흔하지만 우리나라에도 있음. 위산이 줄고 혈청 가스트린은 늘어남. 갑상선질환 같은 자가면역질환이 동반될 수 있고, 남성에서는 위암 위험↑. 항내인자항체는 특이도가 높아 진단에 유용, 항위벽세포항체는 90%에서 양성이지만 특이도가 낮음. 위절제 과거력이 없는 노인의 B12 결핍이면 항내인자항체를 검사",
+      "임상: 식욕부진, 설사, 가벼운 황달, 혀가 붉고 매끈해져 매운 음식을 못 먹음(교수님은 \"김치 잘 드세요?\"라고 물어본다고 하심). 신경 증상: 양측 말초신경병증, 척수 후삭 침범에 따른 진동감각과 위치감각 소실, 보행 불안, 치매와 우울. 신경·정신 증상은 빈혈의 정도와 관계가 없음(빈혈이 거의 없어도 신경 증상이 심할 수 있음). 임신 중 엽산 결핍은 신경관 결손 → 임신 전부터 엽산",
+      "진단: MCV 증가, RDW 증가, 진행하면 범혈구감소. 무효조혈이라 골수 안에서 세포가 깨지므로 LDH 증가, haptoglobin 감소, 간접 빌리루빈 증가가 있으면서 망상적혈구는 낮음(용혈빈혈은 망상적혈구가 높으므로 이 점으로 구별). 말초혈액에서 핵이 5엽 이상인 과분엽 호중구는 하나만 보여도 진단적, 엽산과 코발라민 결핍 모두에서 보임. 혈액검사로 충분하므로 골수검사는 하지 않음. 혈청 코발라민과 엽산을 측정하지만 혈중 농도와 빈혈 정도가 반드시 비례하지 않음. 엽산은 적혈구 엽산 농도가 더 정확. 애매하면 MMA와 homocysteine. 대구성 빈혈에 철 검사를 내는 것은 교수님이 말한 \"반면교사\"",
+      "치료: 엽산은 하루 5~15 mg(코발라민 결핍 배제 후). 코발라민은 처음에 1,000 μg을 근육주사로 자주 맞아 빨리 채움. 신경 손상이 더 진행되지 않게 하기 위해서이며 유지는 평생 해야 함. 이후에는 근육주사 대신 고용량 경구약(하루 1,000~2,000 μg)으로도 충분(확산 흡수 덕분에 위나 회장을 절제한 환자도 경구약 효과)",
+      "치료하면 며칠 안에 기운이 나고 일주일쯤 망상적혈구가 최고로 오르며 몇 주 안에 빈혈이 교정됨. 하지만 신경 증상은 늦게 치료하면 회복되지 않음. 수혈은 순환 과부하로 심부전을 일으킬 수 있어 꼭 필요하면 조금씩 천천히"
+     ],
+     "emphasis": [
+      "대구성이면서 망상적혈구가 낮으면 코발라민·엽산 결핍, 골수형성이상증후군, 갑상선, 간질환을 생각. 망상적혈구가 높으면 용혈빈혈",
+      "신경·정신 증상은 빈혈 정도와 무관하고 돌이킬 수 없다. \"이게 수업의 핵심일 수 있다\"고 하셨다",
+      "악성빈혈은 항내인자항체가 특이적이고, 항위벽세포항체는 특이도가 낮다",
+      "망상적혈구가 낮은데 haptoglobin도 낮다면 골수 안에서 깨지는 무효조혈",
+      "과분엽 호중구는 하나만 보여도 진단적",
+      "생각해 볼 문제: 엽산 강화 밀가루는 노인의 B12 결핍 발견을 늦출 수 있다"
+     ],
+     "jokbo": [
+      "악성빈혈: 위산 감소, 가스트린 증가, 항내인자항체 양성. 항위벽세포항체는 비특이적",
+      "위축성 위염과 PPI·제산제 장기 복용은 B12 흡수를 떨어뜨림",
+      "거대적모구빈혈에서는 LDH가 오르고 haptoglobin과 망상적혈구가 떨어지며 과분엽 호중구가 보임",
+      "위절제 과거력 없이 매운 것을 못 먹는 노인의 대구성 빈혈은 항내인자항체를 검사",
+      "위전절제 10년 뒤 설염과 대구성 빈혈이 있으면 코발라민 근육주사",
+      "범혈구감소의 감별에서 거리가 먼 질환은 PCH와 TTP(둘 다 백혈구는 정상)"
+     ],
+     "traps": [
+      "\"매운 것을 못 먹는다\", \"혀가 붉고 유두가 없다\", \"걸음이 불안정하고 감각이 떨어졌다\"가 키워드",
+      "haptoglobin이 떨어져 있어도 망상적혈구가 낮으면 용혈이 아니라 무효조혈 — 25년도 피드백에서 나온 함정",
+      "위절제 과거력 유무로 문항이 갈림: 없으면 항내인자항체(진단), 있으면 B12 근육주사(치료)",
+      "대구성 빈혈에 철 검사를 내는 것은 오답(\"반면교사\")",
+      "MCV가 커지는 이유는 DNA 합성 장애(망상적혈구 증가는 용혈의 특징)",
+      "RPI가 높다면 용혈이므로 다음 검사는 쿰스 검사이고 골수검사는 필요 없음"
+     ],
+     "tip": "대구성 빈혈 풀이 \"① Reti 높으면 용혈(쿰스) ② 낮은데 LDH↑ haptoglobin↓ = 무효조혈 → B12·엽산 ③ 위절제력 있으면 B12 주사, 없으면 항내인자항체 ④ 범혈구감소·이형성이면 골수검사(MDS)\"",
+     "id": "s8",
+     "keywords": [
+      "거대적모구빈혈",
+      "악성빈혈",
+      "항내인자항체",
+      "항위벽세포항체",
+      "위절제",
+      "위축성 위염",
+      "PPI",
+      "메트포르민",
+      "혀",
+      "매운 음식",
+      "신경 증상",
+      "과분엽 호중구",
+      "LDH",
+      "haptoglobin",
+      "근육주사",
+      "고용량 경구"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_ida_20_14"
+      ],
+      [
+       "q_hem_old_18_40"
+      ],
+      [
+       "q_hem_ida_17_06"
+      ],
+      [
+       "q_hem_ida_16s_55"
+      ],
+      [
+       "q_hem_ida_16_64"
+      ]
+     ]
+    },
+    {
+     "title": "LDH가 오르지 않는 질환",
+     "body": [
+      "LDH는 세포가 깨지거나 빨리 교체될 때 오름. 백혈병은 종양세포가 빨리 교체되고, 거대적모구빈혈은 골수 안에서 세포가 깨지며, 용혈빈혈은 적혈구가 깨짐",
+      "철결핍빈혈은 원료가 부족해 덜 만드는 병이라 깨지는 세포가 없음. 재생불량빈혈도 세포가 깨지는 것이 아니라 공장이 문을 닫은 상태라 LDH가 오르지 않음. PNH는 혈관내 용혈로 LDH가 크게 오름"
+     ],
+     "traps": [
+      "LDH가 오르는 병은 세포가 깨지는 병(용혈, 무효조혈, 빠르게 자라는 종양). 덜 만드는 병인 철결핍빈혈, 재생불량빈혈, 염증빈혈은 오르지 않음",
+      "정답 자리에는 철결핍빈혈이나 재생불량빈혈 중 하나가 옴(선지가 CML → PNH, 철결핍 → 재생불량으로 바뀜)"
+     ],
+     "tip": "\"깨지면 LDH↑, 덜 만들면 LDH 정상\"",
+     "id": "s9",
+     "keywords": [
+      "LDH",
+      "철결핍빈혈",
+      "재생불량빈혈",
+      "염증빈혈",
+      "용혈",
+      "무효조혈",
+      "급성백혈병",
+      "CML",
+      "PNH"
+     ],
+     "questionGroups": []
+    }
+   ],
+   "otherQuestionGroups": [
+    [
+     "q_hem_22_39"
+    ]
+   ]
+  },
+  "박무림pf · 후천용혈빈혈 (AIHA·PNH·TMA)": {
+   "flow": "용혈 총론(망상적혈구↑·간접빌리↑·LDH↑·haptoglobin↓) → 혈관내 vs 혈관외(소변 헤모시데린·혈색소뇨) → 첫 검사 쿰스 → 양성: AIHA(IgG 온난, IgM 한랭, PCH) → 음성: 분열적혈구 있으면 MAHA(TTP·HUS·DIC), 없으면 유세포로 PNH",
+   "sections": [
+    {
+     "title": "용혈빈혈 총론 — 혈관내 vs 혈관외",
+     "body": [
+      "용혈빈혈은 골수는 정상인데 적혈구가 너무 빨리 깨지는 병. 골수가 이를 메우려고 애쓰므로 망상적혈구가 증가하고, 커다란 망상적혈구 때문에 MCV도 약간 오름. 선천성 용혈(막, 효소, 혈색소)은 소아과에서 배움. 여기서는 후천성 — PNH를 빼면 모두 적혈구 바깥에 원인",
+      "검사: 증가 — 망상적혈구, MCV(약간), 간접 빌리루빈, LDH, AST, 소변 우로빌리노겐(혈관내 용혈이면 혈색소뇨, 헤모시데린뇨도) / 감소 — 혈색소, haptoglobin(깨진 혈색소를 붙잡는 데 소모됨)",
+      "혈관내 용혈: 장소 혈관 안, AIHA 항체 IgM(보체), 기전 보체·물리적 손상, haptoglobin 크게 감소, 혈색소뇨·헤모시데린뇨 있음 — PNH, PCH, MAHA, 행군혈색소뇨, ABO 부적합 수혈",
+      "혈관외 용혈: 장소 비장과 간의 대식세포, 항체 IgG, 기전 대식세포의 탐식, haptoglobin 감소 또는 정상, 혈색소뇨·헤모시데린뇨 없음 — 온난 AIHA, 유전구형적혈구증, 약물",
+      "혈관내와 혈관외 용혈을 감별하는 핵심 검사는 소변 헤모시데린과 소변 혈색소. haptoglobin은 양쪽 모두 감소할 수 있어 감별에 쓰기 어려움. 유전구형적혈구증처럼 평생 혈관외 용혈이 있으면 빌리루빈 부담이 커서 비장비대와 담석",
+      "후천성 용혈 원인: 오래 행군할 때 발바닥에서, 인공판막을 지날 때 적혈구가 물리적으로 깨짐. 감염(말라리아, 대장균 O157:H7(용혈요독증후군), 클로스트리듐), 화학물질과 약물(dapsone, cisplatin, penicillin, methyldopa), 뱀독. 이들은 질환이라기보다 피해를 입은 것이고 진짜 질환은 자가면역용혈빈혈과 PNH",
+      "교정 망상적혈구 = 망상적혈구 × (환자 적혈구용적률 ÷ 45), RPI는 여기에 이동계수(45%에서 1, 35% 1.5, 25% 2, 15% 2.5)로 다시 나눔. 계산은 다른 교수님 영역이지만 개념은 알아두라고 하심"
+     ],
+     "emphasis": [
+      "용혈에서는 망상적혈구가 오른다. 검사 소견이 오르는지 내리는지 방향을 외우세요. 내려가는 것은 혈색소와 haptoglobin뿐",
+      "Haptoglobin이 낮으면 혈관내 용혈을 생각. 다만 말기 간경화에서도 낮을 수 있다",
+      "혈색소뇨는 혈관내 용혈이 아주 심할 때(예를 들어 독사에 물렸을 때) 나타난다"
+     ],
+     "jokbo": [
+      "용혈에서 나타나지 않는 소견은 직접 빌리루빈 증가. 오르는 것은 간접 빌리루빈",
+      "용혈 장소가 다른 하나는 온난 AIHA(혈관외). PNH, 한랭응집소병, 행군혈색소뇨, MAHA, PCH는 혈관내",
+      "혈관내와 혈관외 용혈의 감별 검사는 소변 헤모시데린과 소변 혈색소",
+      "IgG형 AIHA와 PNH에서 차이가 큰 검사는 소변 헤모시데린 / 보체에 의해 용혈이 생기는 질환은 PNH와 PCH",
+      "혈색소 6.5인 용혈 환자의 MCV는 105 fL 정도로 오를 수 있음(망상적혈구 때문)"
+     ],
+     "tip": "용혈 방향 \"다 오르고, 내려가는 건 Hb와 haptoglobin 둘뿐\" / 온난(IgG) = 혈관외, 나머지(PNH·한랭·MAHA·PCH·행군) = 혈관내",
+     "id": "s1",
+     "keywords": [
+      "용혈",
+      "망상적혈구",
+      "간접 빌리루빈",
+      "LDH",
+      "haptoglobin",
+      "혈색소뇨",
+      "헤모시데린뇨",
+      "혈관내",
+      "혈관외",
+      "비장",
+      "행군혈색소뇨",
+      "인공판막",
+      "독사",
+      "교정 망상적혈구"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_06"
+      ],
+      [
+       "q_hem_ha_21_31"
+      ],
+      [
+       "q_hem_ha_21_s3"
+      ],
+      [
+       "q_hem_ha_20_s3"
+      ],
+      [
+       "q_hem_ha_19_57"
+      ],
+      [
+       "q_hem_ha_18_07"
+      ],
+      [
+       "q_hem_ha_18_08"
+      ],
+      [
+       "q_hem_ha_17_21"
+      ],
+      [
+       "q_hem_old_16_01"
+      ],
+      [
+       "q_hem_old_16_02"
+      ]
+     ]
+    },
+    {
+     "title": "자가면역용혈빈혈(AIHA)·PCH·한랭응집소병",
+     "body": [
+      "온난 AIHA: 적혈구에 대한 IgG 자가항체가 체온에서 붙고, 적혈구는 비장에서 대식세포에 먹힘. 대식세포가 막을 한 입씩 베어 먹으면 적혈구가 점점 둥글고 작아져 미세구상적혈구 — 유전구형적혈구증은 막단백 결함으로 처음부터 균일하게 둥근 것과 다름 → AIHA는 크기 차이가 커서 RDW가 오름",
+      "용혈이 의심되면 첫 검사는 쿰스 검사(항글로불린 검사). 직접 쿰스는 적혈구 표면에 붙은 항체와 보체를, 간접 쿰스는 혈청 속 항체를 봄. 직접 쿰스가 양성이면 AIHA. IgG가 양성이면 온난형, IgM이나 C3만 양성이면 한랭형. 용혈이 확실한데 쿰스가 음성이면 PNH나 MAHA를 찾음",
+      "AIHA는 갑자기 생기고 심할 수 있음. 절반은 원인이 없고 나머지는 루푸스, 림프종, 감염 등에 따른 이차성. AIHA와 면역혈소판감소증이 함께 오면 Evans 증후군",
+      "온난 AIHA 치료: 응급 — 적혈구 수혈(교차시험이 맞지 않아도 ABO만 맞으면 줌, 기증자 적혈구가 환자 적혈구보다 덜 깨지기 때문) / 1차 — 스테로이드(prednisone 1 mg/kg/일)와 엽산 / 2차 — 리툭시맙(비급여), 비장절제 / 기타 — azathioprine, cyclophosphamide, IVIG, fostamatinib 등",
+      "발작한랭혈색소뇨증(PCH): 주로 소아에서 바이러스 감염 뒤 생기고 대개 저절로 낫음. Donath-Landsteiner 항체(P 항원에 대한 IgG)가 차가울 때 붙었다가 체온으로 데워지면 보체를 활성화해 혈관내 용혈",
+      "한랭응집소병(CAD): 서서히 오래가는 병. I 항원에 대한 IgM이 낮은 온도에서 적혈구를 엉겨 붙게 함. 보체에 의한 혈관내 용혈과 대식세포에 의한 혈관외 용혈이 함께. 추위를 피하는 것이 기본이고 중증이면 리툭시맙을 1차로. 스테로이드와 비장절제는 효과가 없음",
+      "용혈 진단 순서: ① 망상적혈구, 간접 빌리루빈, LDH가 오르고 haptoglobin이 떨어지면 용혈 ② 다음은 직접 쿰스 ③ 양성이고 IgG가 붙어 있으면 온난 AIHA(미세구상적혈구, 스테로이드), IgM이나 C3만이면 한랭응집소병 ④ 음성이면 말초혈액 도말 — 분열적혈구가 있으면 MAHA(TTP, HUS, DIC), 형태가 정상이면 유세포분석으로 PNH. 구상적혈구와 가족력이 있으면 유전구형적혈구증"
+     ],
+     "emphasis": [
+      "용혈이 의심되면 첫 검사는 쿰스 검사. 철자는 Coombs' test, 우리말로 항글로불린 검사",
+      "AIHA는 미세구상적혈구, 유전구형적혈구증은 균일한 구상적혈구",
+      "대부분 스테로이드로 해결된다. 급하면 교차시험이 맞지 않아도 수혈한다",
+      "PCH와 한랭응집소병은 10년에 한 명 볼까 말까 하니 개념만 알면 된다"
+     ],
+     "jokbo": [
+      "쿰스 양성, 구상적혈구, 망상적혈구 증가가 있으면 AIHA이고 치료는 스테로이드",
+      "온난 AIHA는 IgG와 혈관외 용혈, 한랭형은 IgM과 혈관내 용혈",
+      "AIHA에서 기대되지 않는 소견은 소변 헤모시데린 양성",
+      "스테로이드에 반응하지 않으면 비장절제나 리툭시맙",
+      "쿰스 음성, 가족력, 비장비대, MCHC 증가가 있으면 유전구형적혈구증"
+     ],
+     "traps": [
+      "25년도 4·5·6·8번은 같은 수치(혈색소 7, MCV 118, RDW 18%)에서 망상적혈구, 쿰스, 말초혈액 소견 하나만 바꿔 질환을 바꿈 — 바뀐 한 칸을 찾는 연습",
+      "MCV가 크고 망상적혈구도 높으면 용혈. 대구성이라고 B12로 가면 안 됨",
+      "표에서 AIHA 고르기: 직접 빌리루빈 우세 = 간·담도 질환, MCV 61 = 철결핍, LDH 1234 + MCV 125 + 혈소판 감소 = 거대적모구, LDH 정상 + 혈소판 56 = 재생불량 → 혈색소 6.4, 간접 빌리루빈 우세, LDH 750, MCV 108이 AIHA"
+     ],
+     "tip": "쿰스 \"양성 = 면역(AIHA), 음성 = 분열적혈구 있으면 MAHA, 없으면 PNH\"",
+     "id": "s2",
+     "keywords": [
+      "AIHA",
+      "온난",
+      "한랭",
+      "쿰스",
+      "항글로불린",
+      "직접 쿰스",
+      "IgG",
+      "IgM",
+      "C3",
+      "미세구상적혈구",
+      "스테로이드",
+      "리툭시맙",
+      "비장절제",
+      "Evans",
+      "PCH",
+      "Donath-Landsteiner",
+      "한랭응집소병",
+      "유전구형적혈구증",
+      "MCHC"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_05"
+      ],
+      [
+       "q_hem_ha_21_37"
+      ],
+      [
+       "q_hem_ha_17_22"
+      ],
+      [
+       "q_hem_ha_17_25"
+      ]
+     ]
+    },
+    {
+     "title": "발작야간혈색소뇨증(PNH)",
+     "body": [
+      "PNH는 후천성 클론 질환. 조혈줄기세포의 X 염색체에 있는 PIG-A 유전자에 돌연변이가 생겨 GPI 닻을 만들지 못함 → GPI 닻에 붙어 있어야 할 보체 조절 단백 CD55와 CD59가 막에서 사라짐 → 계속 활성화되는 보체가 막공격복합체(MAC)를 만들어 적혈구를 터뜨림 = 혈관내 용혈",
+      "PNH는 보체에 대한 방어가 약해져 생기는 병이고 항체 질환이 아니므로 쿰스 검사는 음성. 클론 질환이면서 암이 아닌 유일한 예",
+      "교수님 비유: CD55와 CD59는 배이고 GPI는 배를 부두에 묶어 두는 밧줄. 밧줄이 없으니 배가 떠나 버리고, 부두인 적혈구가 보체의 공격을 그대로 받음",
+      "세 가지 특징: ① 지속적인 혈관내 용혈 — 아침 소변이 검붉음(자는 동안 호흡이 얕아 혈액이 산성화되고 보체가 더 활성화). LDH가 크게 오르고 haptoglobin은 측정되지 않을 만큼 떨어짐 ② 범혈구감소 — 골수부전의 신호, 재생불량빈혈과 서로 이행 ③ 정맥 혈전 — 주된 사망 원인. 보체가 혈소판도 공격해 혈전을 일으키는 물질이 노출됨. 간정맥(Budd-Chiari), 장간막정맥, 뇌정맥동처럼 흔하지 않은 부위에 생김",
+      "예전에는 산성화 혈청 검사(Ham test)를 썼지만 지금은 유세포분석이 표준 진단법. 적혈구와 백혈구에서 CD55와 CD59가 없음을 확인(이상 세포가 0.1~1%만 있어도 양성)",
+      "스테로이드를 오래 쓰는 것은 기전과 상관이 없어 권하지 않음. 지지요법으로 엽산 보충, 철 보충, 백혈구를 제거한 수혈, 혈전 예방. 원인 치료는 보체 억제제",
+      "약: Eculizumab·Ravulizumab — C5 표적, 각각 2주·4주마다 맞음. MAC 형성은 막지만 앞 단계의 C3b가 쌓여 혈관외 용혈이 남음 / Pegcetacoplan — C3, C3b가 붙는 것까지 막음 / Iptacopan, Danicopan — factor B, factor D, 보체 앞 단계를 막는 경구약 / 동종 조혈모세포이식 — 유일한 완치법",
+      "C5 억제제는 1년에 4~5천만 원이 들어 혈전이나 신부전 같은 합병증이 있어야 사전 승인을 받고 보험. PNH는 재생불량빈혈, 골수형성이상증후군과 함께 클론 질환으로 묶이며 일부는 백혈병으로 진행"
+     ],
+     "emphasis": [
+      "워낙 독특한 병이라 시험에 잘 나온다. \"한 문제는 내야 돼\"라고 하셨다",
+      "CD55와 CD59는 외워야 한다. X 염색체의 PIG-A 유전자 이상으로 GPI 닻이 없어진다",
+      "밤에 심한 이유는 자는 동안 혈액이 산성화되어 보체가 더 활성화되기 때문",
+      "주된 사망 원인은 용혈이 아니라 혈전. 이상한 부위에 혈전이 생기면 PNH를 꼭 생각",
+      "진단의 표준은 유세포분석. Ham test는 이제 쓰지 않는다",
+      "C5 억제제는 C3b를 쌓이게 해 혈관외 용혈을 남긴다. 그래서 앞 단계를 막는 약이 나왔다",
+      "재생불량빈혈과 PNH는 서로 이행하며, 골수형성이상증후군과 함께 클론 질환으로 묶인다"
+     ],
+     "jokbo": [
+      "가장 흔한 사망 원인은 혈전증",
+      "치료제는 eculizumab, ravulizumab(C5 억제)과 pegcetacoplan(C3 억제)",
+      "병인은 보체에 대한 방어가 약해진 것. PIG-A의 후천성 이상이며, 선천성, 비장 용혈, IgG 매개는 모두 틀림",
+      "진단은 유세포분석으로 백혈구와 적혈구의 CD55, CD59 결핍을 증명",
+      "쿰스 음성이고 범혈구감소가 동반되며 재생불량빈혈로 이행할 수 있음",
+      "\"적혈구 수혈은 증상을 악화시킨다\"는 틀린 문장",
+      "Eculizumab은 C5에 대한 항체이고, C3b는 막지 못해 혈관외 용혈이 남음",
+      "대구성, 망상적혈구 18%, 쿰스 음성, 분열적혈구 없음이면 병태생리는 GPI 닻 소실"
+     ],
+     "traps": [
+      "PNH는 교수님이 \"한 문제는 낸다\"고 하신 질환. 병태생리, 진단(유세포분석), 치료(C5, C3 억제제), 사망 원인(혈전)이 돌아가며 나옴",
+      "쿰스 음성이고 분열적혈구가 없는 용혈은 PNH. 분열적혈구가 있으면 MAHA",
+      "자주 나오는 함정: \"pig-A의 선천적 이상\", \"비장에서 용혈\", \"쿰스 양성\", \"수혈하면 악화\"는 모두 틀린 문장",
+      "유세포 사진(CD55·CD59 모두 없는 세포 집단) → 치료 = ravulizumab(4주마다 맞는 장시간형 C5 억제제). Imatinib(CML), eltrombopag(ITP·AA), ruxolitinib(MPN), rituximab(림프종·AIHA)은 오답"
+     ],
+     "tip": "PNH \"배(CD55·59)를 묶는 밧줄(GPI)이 끊겼다\" → 쿰스 음성 혈관내 용혈 + 범혈구감소 + 이상한 곳 혈전",
+     "id": "s3",
+     "keywords": [
+      "PNH",
+      "PIG-A",
+      "GPI",
+      "CD55",
+      "CD59",
+      "보체",
+      "MAC",
+      "혈관내 용혈",
+      "혈전",
+      "Budd-Chiari",
+      "유세포분석",
+      "Ham test",
+      "eculizumab",
+      "ravulizumab",
+      "pegcetacoplan",
+      "C3",
+      "C5",
+      "iptacopan",
+      "danicopan",
+      "아침 소변"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_ha_21_35"
+      ],
+      [
+       "q_hem_ha_20_11"
+      ],
+      [
+       "q_hem_ha_19_58"
+      ],
+      [
+       "q_hem_ha_17_24"
+      ],
+      [
+       "q_hem_old_16_04"
+      ]
+     ]
+    },
+    {
+     "title": "혈전미세혈관병증 — TTP와 HUS",
+     "body": [
+      "미세혈관병용혈빈혈(MAHA)은 병 이름이 아니라 현상. 미세혈관의 내피가 손상되어 혈소판 혈전이 생기면 적혈구가 좁은 틈을 비집고 지나가다 조각남 = 분열적혈구(schistocyte). 혈소판은 덜 만들어진 것이 아니라 혈전에 쓰여서 줄어듦. 망상적혈구, LDH, 간접 빌리루빈이 오르고 haptoglobin이 떨어지며 쿰스는 음성. 대표 질환은 TTP, HUS, DIC",
+      "쿰스 음성 용혈이면 PNH 아니면 MAHA이고, MAHA는 말초혈액 도말을 봐야만 알 수 있음",
+      "TTP: 다섯 가지 특징 = 혈소판감소, 분열적혈구를 동반한 용혈빈혈, 신부전, 의식 변화나 경련 같은 신경 증상, 발열. 원인은 vWF를 잘게 자르는 효소 ADAMTS13의 결핍(선천적으로 없거나 이 효소에 대한 자가항체). 잘리지 않은 큰 vWF 덩어리가 혈소판을 붙잡아 혈전을 만듦",
+      "DIC와 감별하는 것이 중요: TTP는 PT와 aPTT가 정상. 분열적혈구는 TTP, HUS, DIC에 공통이므로 PT와 aPTT를 반드시 확인. 치료를 시작하기 전에 ADAMTS13 활성과 항체를 위한 혈액을 채취해 둠",
+      "TTP 치료는 신선동결혈장을 이용한 혈장교환(혈소판이 정상화되고 용혈이 멈출 때까지) → 사망률이 90% 안팎에서 10~30%로. ADAMTS13이 10% 미만이면 caplacizumab(vWF와 혈소판의 결합을 막는 항체)과 리툭시맙을 함께. 혈소판 수혈은 금기 — 교수님 표현으로 \"불난 집에 부채질\"",
+      "HUS: 급성 신손상, 분열적혈구를 동반한 용혈, 혈소판감소. 주로 소아에서 혈변 설사 뒤에 생기며 원인은 대장균 O157:H7의 시가독소. 덜 익은 햄버거 패티나 덜 씻은 채소와 새싹이 감염 경로. 독소가 내피를 직접 손상. 치료는 수액과 투석 같은 보존 치료이고 환자의 약 40%는 투석이 필요. 비전형 HUS는 보체 조절 유전자 이상으로 생기며 PNH와 같은 보체 억제제를 씀",
+      "비교: TTP — ADAMTS13 결핍, 신경 증상 두드러짐, 신부전 가볍거나 중간, PT·aPTT 정상, fibrinogen 정상, 혈장교환·caplacizumab / HUS — 시가독소의 내피 손상, 신경 증상 적음, 신부전 두드러짐, PT·aPTT 정상, fibrinogen 정상, 보존 치료·투석 / DIC — 응고인자 소모, 신경·신부전 있을 수 있음, PT·aPTT 연장, fibrinogen 감소, 원인 치료"
+     ],
+     "emphasis": [
+      "쿰스 음성 용혈이면 말초혈액 도말에서 분열적혈구를 찾는다. MAHA의 원인은 TTP, HUS, DIC 세 가지",
+      "TTP의 다섯 가지 특징과 ADAMTS13은 외워야 한다",
+      "혈소판이 1~2만이어도 혈소판을 주면 안 된다. 실수로 준 전공의는 혼난다고 하셨다",
+      "HUS는 여름철 햄버거와 덜 씻은 샐러드가 원인. 40%는 평생 투석할 수도 있다"
+     ],
+     "jokbo": [
+      "혈전미세혈관병증의 소견은 쿰스 음성과 분열적혈구. 직접 빌리루빈 증가와 혈소판 증가는 틀림",
+      "25세 여자가 발열, 경련, 신부전, 혈소판 2.5만, 분열적혈구를 보이면 치료 전에 ADAMTS13을 확인",
+      "분열적혈구와 쿰스 음성이 있으면 DIC 감별을 위해 PT와 aPTT를 확인. 확인할 필요가 없는 것은 뇌출혈 여부",
+      "TTP 치료는 신선동결혈장을 이용한 혈장교환 / TTP와 관련된 효소는 ADAMTS13",
+      "설사, 발열, 신기능 악화, 분열적혈구, 정상 응고검사가 있으면 HUS"
+     ],
+     "traps": [
+      "분열적혈구는 MAHA 공통 소견. \"TTP에 특징적\"이라고 단정한 문장은 함정",
+      "교수님 피드백: 많은 학생이 \"TTP는 PT와 aPTT가 정상이니 확인할 필요가 없다\"며 PT·aPTT를 골랐지만 분열적혈구는 TTP, HUS, DIC에 공통이므로 PT와 aPTT는 반드시 확인(거리가 먼 것 = 뇌출혈 여부)",
+      "\"거리가 먼 것\" 대신 \"반드시 체크할 것\"을 묻는 변형 — 혈장교환을 시작하면 ADAMTS13을 정확히 잴 수 없으므로 그 전에 채혈. 정답은 ADAMTS13 activity",
+      "혈소판 수혈은 금기. 교수님이 강조했지만 아직 출제되지 않아 예상 문제",
+      "경련이나 의식 변화가 두드러지면 TTP, 혈변 설사와 신부전이 두드러지면 HUS",
+      "백혈구는 정상이라 범혈구감소가 아님, 과분엽 호중구는 거대적모구빈혈 소견"
+     ],
+     "tip": "TTP 5징후 \"FAT RN\" — Fever, Anemia(MAHA), Thrombocytopenia, Renal, Neuro / 혈소판 수혈은 \"불난 집에 부채질\"",
+     "id": "s4",
+     "keywords": [
+      "MAHA",
+      "미세혈관병증",
+      "TTP",
+      "HUS",
+      "분열적혈구",
+      "schistocyte",
+      "ADAMTS13",
+      "혈장교환",
+      "caplacizumab",
+      "혈소판 수혈 금기",
+      "시가독소",
+      "O157:H7",
+      "햄버거",
+      "DIC",
+      "PT",
+      "aPTT"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_ha_20_13",
+       "q_hem_old_16_03"
+      ],
+      [
+       "q_hem_22_07"
+      ],
+      [
+       "q_hem_22_08"
+      ],
+      [
+       "q_hem_ha_17_23"
+      ]
+     ]
+    }
+   ]
+  },
+  "최두영pf · 소아 빈혈 (태아조혈·생리적빈혈·철결핍·판코니·재생불량)": {
+   "flow": "태아 조혈 세 단계(난황 → 간 → 골수) → 태아 EPO·HbF(α2γ2)·Kleihauer-Betke → 나이별 Hb 정상치 → 망상적혈구로 빈혈 접근 → 생리적 빈혈(생후 2개월 최저, 관찰) → 철결핍(9~24개월, 우유 과다, 순서: ferritin → TIBC → FEP → MCV) → 치료 반응 순서 → DBA vs TEC → 파보바이러스 무형성 위기 → 판코니(염색체 파손) vs 후천 재생불량(SAA, 형제 이식/ATG+CsA)",
+   "sections": [
+    {
+     "title": "태아의 조혈 세 단계와 혈구 특징",
+     "body": [
+      "태아의 조혈은 장소가 세 번 바뀜: 임신 10~14일경 배아 밖 구조물인 난황(yolk sac)에서 시작하는 중배엽기(mesoblastic) → 10~12주에 끝남 → 임신 6~8주부터 간이 난황을 대신(간기), 간은 임신 20~24주까지 가장 중요한 적혈구 조혈 기관 → 18~20주부터 골수기(myeloid) 시작, 골수가 적혈구와 호중구를 함께 만듦. 골수에서는 대식세포가 호중구보다 먼저 나타나고 임신이 진행할수록 대식세포:호중구 비율이 줄어듦",
+      "\"태생 20주경 조혈의 중심 기관은 골수\"라는 선지는 틀리고 간이라고 해야 맞음. 정답 순서는 난황 → 간 → 골수이며 강의안상 비장은 조혈 기관으로 나오지 않음",
+      "모든 혈구는 다능 조혈모세포(pluripotent stem cell)에서 나옴 — 스스로 복제(self-renewal)하며 모든 계열로 분화. 표지자 CD34를 꼭 알고 있으라고 하심(골수 이식 때 CD34 양성 세포를 모아서 줌). 적혈구는 EPO, 호중구는 G-CSF, 과립구·단핵구는 GM-CSF, 혈소판은 TPO가 대표이며 G-CSF와 EPO는 약으로 나와 항암 치료 중 호중구 감소나 빈혈 치료에 씀",
+      "태아 적혈구는 성인보다 크고(22~23주에 MCV가 135 fL까지), MCH도 매우 높으며, MCHC는 임신 내내 34±1로 일정. 혈색소와 헤마토크리트는 임신이 진행하면서 서서히 올라가고 혈소판 수도 22~40주 사이에 서서히 증가",
+      "과립구: 호중구와 대식세포는 공통 전구세포에서 나오는데 태아에서는 대식세포가 먼저. 태아 혈액에는 임신 3기 전까지 호중구가 거의 없는데, 그 이유는 전구세포가 부족해서가 아니라(전구세포는 풍부) G-CSF 생성이 적기 때문. 24주 이전 태아 단핵구는 LPS나 IL-1로 자극해도 G-CSF를 조금밖에 못 만듦. 신생아 호중구 표면의 G-CSF 수용체 수와 친화도는 성인과 같음",
+      "혈소판: 거대핵세포 전구세포(BFU-MK, CFU-MK)가 핵만 복제하는 endoreduplication을 거쳐 큰 다배수체 세포가 되고 여기서 proplatelet이 떨어져 나옴. 생리적 조절자는 TPO(3번 염색체 장완). 혈소판 정상치가 출생 후 평생 거의 같아서 외울 것이 없다고 하심"
+     ],
+     "emphasis": [
+      "CD34 = 조혈모세포 표지자, 이번 시험에 나올 수 있다고 하심(말초혈액 조혈모세포 채집)",
+      "예전에 시험 많이 나온 것: 나이별 조혈 장소(난황, 간, 골수)",
+      "태아 호중구가 없는 이유를 가장 정확히 알아야 할 내용으로 짚으심: 전구세포가 아니라 G-CSF 생성 부족"
+     ],
+     "jokbo": [
+      "조혈 장소 순서: 난황(10~14일), 그다음 간(6~8주부터, 20~24주까지 주 조혈), 마지막 골수(18~20주부터). 비장은 강의안상 주 조혈 기관 아님",
+      "임신 중기 호중구 감소 = G-CSF 생성 부족(CFU-GM 부족 아님). 신생아 G-CSF 수용체 수 = 성인과 동일",
+      "태아 적혈구는 크다"
+     ],
+     "tip": "\"난(황)·간·골\" — 20주의 중심은 아직 간",
+     "id": "s1",
+     "keywords": [
+      "태아",
+      "조혈",
+      "난황",
+      "간",
+      "골수",
+      "중배엽",
+      "CD34",
+      "줄기세포",
+      "G-CSF",
+      "EPO",
+      "TPO",
+      "호중구",
+      "대식세포",
+      "태아 적혈구",
+      "MCV"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_co_18_24",
+       "q_hem_co_17_73",
+       "q_hem_co_16_40"
+      ],
+      [
+       "q_hem_22_57"
+      ],
+      [
+       "q_hem_pa_21_18"
+      ],
+      [
+       "q_hem_pa_19_43"
+      ],
+      [
+       "q_hem_pa_19_47"
+      ],
+      [
+       "q_hem_co_17_69"
+      ],
+      [
+       "q_hem_co_17_72"
+      ]
+     ]
+    },
+    {
+     "title": "태아 EPO와 헤모글로빈(HbF)",
+     "body": [
+      "EPO는 태반을 통과하지 못하므로 엄마의 EPO가 태아 조혈을 자극하지 않음. 태아에서는 임신 1·2기에 주로 간의 단핵구·대식세포가 EPO를 만들고, 출생 후 신장으로 옮겨 감 → 신장이 없는(무신증) 태아도 뱃속에서는 간이 EPO를 만들어 빈혈이 오지 않음(25년도 기출에서 교수님이 \"2번(무신증 태아 EPO 감소)은 틀린 선지라고 수업에서 확실히 말했다\"고 피드백). 출생 후에는 신장 세뇨관 주위 세포가 EPO를 만들기 때문에 신장이 없으면 그때부터 문제",
+      "헤모글로빈은 헴과 글로빈 사슬 2쌍으로 된 4량체. 성인 HbA는 α2β2, 태아 HbF는 α2γ2. α 유전자는 16번, β·γ·δ 유전자는 11번 염색체. 배아 헤모글로빈은 Gower-1(ζ2ε2), Gower-2(α2ε2), Portland(ζ2γ2). 성인에는 HbA와 HbA2(α2δ2)",
+      "HbF 비율: 24주 총 Hb의 90%(HbA 5~10%) / 출생(만삭) 70%(HbA 30%) / 생후 6~12개월 흔적(성인형으로 정상화)",
+      "HbF는 강산·강알칼리에 잘 변성되지 않음 → 이 성질을 이용한 것이 Kleihauer-Betke 검사: 엄마의 혈액을 산으로 처리하면 엄마 적혈구는 헤모글로빈이 빠져 유령세포(ghost cell)로 보이고 아기 적혈구만 붉게 남음. 태아에서 모체로의 출혈(fetomaternal hemorrhage) 진단. \"태아 혈액 속 모체 Hb를 확인하는 검사\"로 바꾼 선지는 틀림 — 교수님은 \"누구 피를 뽑아야 되겠어? 엄마 피\"라고 강조",
+      "태아기부터 유아기까지 γ사슬과 β사슬 합성은 서로 반비례 = 감마-베타 스위칭. HbF는 \"바보 같은 놈\"인데 산소 친화도가 높아(해리곡선 왼쪽 이동, 2,3-DPG와 결합이 약함) 조직에 산소를 잘 내놓지 못하므로 숫자를 늘려 보상 → 갓 태어난 아기는 혈색소가 높고(평균 16.8, 20 넘어도 정상) MCV도 큼(약 110)",
+      "HbF가 증가하는 경우: β-탈라세미아 보인자(출생 후 감소가 늦고 50%는 커서도 HbF >2%), 동형 탈라세미아·HbF 유전성 지속증, HbSS·HbSC, 재조합 EPO를 맞은 미숙아, 혈액학적 스트레스(용혈 빈혈, 백혈병, 재생불량 빈혈). \"선천적으로 정상 적혈구를 못 만드는 병에서는 태아 적혈구가 없어지지 못하고 남는다\"(DBA, Fanconi). 반면 거대적모구 빈혈은 HbF 증가 목록에 없고 대신 HbA2가 증가. HbA2 정상치는 2.0~3.4%이고 3.4% 초과는 β-탈라세미아 보인자·거대적모구 빈혈, 감소는 철결핍·α-탈라세미아",
+      "신생아 적혈구 수명은 60~90일(성인 120일), 미숙할수록 짧아 35~50일까지 줄어듦"
+     ],
+     "emphasis": [
+      "무신증: 뱃속에서는 간이 EPO를 만들어 괜찮다, 출생 후 문제",
+      "HbF = α2γ2, 산소 친화도가 높아 수로 보상. 강산에 녹지 않는 성질을 이용한 Kleihauer-Betke 검사(엄마 피로 검사)를 매우 중요하다고 반복 강조",
+      "출생 시 HbF:HbA = 7:3을 숫자로 외우라고 하심, 감마-베타 스위칭",
+      "태아 적혈구 수명 60~90일, 미숙할수록 짧음(간호사 국시 수준으로도 나옴)",
+      "출생 시 정상치가 성인과 다름: Hb 20도 정상(교환수혈 X), MCV 약 110, 호중구 80%까지 정상, 6~12개월엔 림프구 우세"
+     ],
+     "jokbo": [
+      "태아 EPO는 간(단핵구·대식세포)에서, 태반 통과 X. 무신증 태아는 빈혈이 오지 않음",
+      "HbF = α2γ2, 강산에 변성 안 됨, 출생 시 70%(HbA 30%), 24주 90%, 6~12개월에 흔적",
+      "Kleihauer-Betke = 엄마 혈액에서 태아 적혈구 확인, fetomaternal hemorrhage",
+      "태아 산소포화도는 성인보다 낮다(태아 50~60%)",
+      "HbF 증가: β-탈라세미아, EPO 맞은 미숙아, DBA, Fanconi. 거대적모구 빈혈은 해당 없음",
+      "신생아 적혈구 수명 60~90일"
+     ],
+     "tip": "HbF \"α2γ2 · 출생 7:3 · 산에 안 녹음 → Kleihauer-Betke는 엄마 피\"",
+     "id": "s2",
+     "keywords": [
+      "EPO",
+      "태반",
+      "HbF",
+      "α2γ2",
+      "HbA",
+      "HbA2",
+      "산소 친화도",
+      "2",
+      "3-DPG",
+      "Kleihauer-Betke",
+      "감마-베타 스위칭",
+      "태아모체출혈",
+      "무신증"
+     ],
+     "questionGroups": []
+    },
+    {
+     "title": "빈혈의 정의·접근과 영아의 생리적 빈혈",
+     "body": [
+      "빈혈은 건강한 같은 나이에 비해 Hb 농도나 적혈구 용적이 낮은 상태. 몸은 심박출량 증가, 산소 추출 증가, 중요 장기로의 혈류 재분배, 적혈구 내 2,3-DPG 증가로 산소 해리곡선을 오른쪽으로 이동, EPO 증가로 보상. 천천히 생긴 빈혈은 적응하기 때문에 Hb 7~8 g/dL 아래로 떨어질 때까지 증상이 잘 안 보임(창백: 혀, 손톱 바닥, 손바닥 주름)",
+      "나이별 Hb 평균/하한: 0.5~1.9세 12.5/11.0 · 2~4세 12.5/11.0 · 5~7세 13.0/11.5 · 8~11세 13.5/12.0 · 12~14세 남/여 14.0/13.5(MCV 하한 70 → 85로 증가)",
+      "초기 검사는 Hb, Hct, 적혈구 지수, 백혈구·감별, 혈소판, 망상적혈구, 말초혈액 도말(교수님: \"빈혈이면 성인의 가슴 사진처럼 일단 말초혈액 도말\"). MCV로 소구성·정구성·대구성, 원인은 생산 감소(영양 결핍, 골수 부전)와 파괴·소실 증가(용혈, 격리, 출혈)",
+      "정상 망상적혈구는 약 1%(절대수 25,000~75,000/mm³). 망상적혈구가 낮거나 정상이면 상대적 골수 부전·비효과적 조혈, 높으면 용혈·격리·출혈. 교수님은 망상적혈구가 \"혈액에서만 의미가 있는 아주 간단한 검사로 쉽게 감별된다\"고 강조",
+      "말초혈액 사진 문항(18년도)에서는 강의안 그림 A~E가 그대로: A 정상, B 대적혈구(엽산·B12 결핍), C 저색소 소적혈구(철결핍), D 표적세포(HbCC), E 분열적혈구(HUS)",
+      "영아의 생리적 빈혈: 만삭아는 출생 시 Hb·Hct가 높고 적혈구가 큼. 생후 첫 주부터 Hb가 점차 떨어지기 시작해 6~8주 동안 지속되고, 8~12주(약 2개월)에 약 11 g/dL로 가장 낮아진 뒤 EPO가 다시 올라가 조혈 재개. 원인: ① 출생 후 호흡을 시작하면 Hb 산소포화도가 50%에서 95% 이상으로 올라가고 ② 산소 친화도 높은 HbF가 HbA로 바뀌며 ③ 그 결과 혈중 산소 공급이 늘어 EPO 생산이 감소(하향 조절). \"EPO 생산은 증가하나 반응이 감소\"는 틀린 문장. 이전에 파괴된 적혈구에서 나온 저장철로 약 20주까지는 철이 충분. 자궁 밖 생활에 대한 생리적 적응이므로 만삭아는 치료가 필요 없고 경과 관찰(철분·엽산 X). 정상 소아에서 혈색소가 가장 낮을 때 = 생후 2개월",
+      "미숙아 생리적 빈혈은 더 심하고 빠름: 생후 3~6주에 Hb 7~9 g/dL. 반복 채혈, 짧은 적혈구 수명(40~60일), 빠른 성장 + 혈장 EPO가 빈혈 정도에 비해 낮음(태아의 산소 감지기가 신장보다 저산소에 둔하고 간에서 신장으로 EPO 생산 전환이 일찍 태어난 아기에서 빨라지지 않기 때문). 치료는 확립된 목표 Hct 없이 전신 상태에 따라: 체중 증가 불량, 호흡곤란, 심박 이상이 있으면 수혈(10~15 mL/kg), 대안으로 재조합 EPO를 쓰면 수혈 횟수는 줄지만 미숙아 망막증 증가 보고가 있어 연구가 더 필요(금기라고 단정하는 선지는 틀림)"
+     ],
+     "emphasis": [
+      "망상적혈구·말초혈액 도말·MCV 세 가지만으로 빈혈 감별이 대부분 가능하다고 강조",
+      "생리적 빈혈: 2개월쯤 약 11 g까지(9 g까지도), 병 아님, 치료 X 관찰. 미숙아는 더 빨리(3주) 더 많이 떨어짐, 상황에 따라 수혈·EPO"
+     ],
+     "jokbo": [
+      "정상 소아 Hb 최저 = 생후 2개월. 만삭아 생후 6주 Hb 9 = 경과 관찰",
+      "생리적 빈혈 원인 = 산소포화도 증가로 EPO 생산 감소"
+     ],
+     "tip": "생리적 빈혈 \"2개월 · 11 · 산소↑ → EPO↓ → 관찰\"",
+     "id": "s3",
+     "keywords": [
+      "빈혈 정의",
+      "나이별",
+      "정상치",
+      "망상적혈구",
+      "말초혈액 도말",
+      "생리적 빈혈",
+      "생후 2개월",
+      "미숙아",
+      "EPO",
+      "산소포화도",
+      "수혈"
+     ],
+     "questionGroups": []
+    },
+    {
+     "title": "철결핍빈혈(IDA) — 역학·원인·임상",
+     "body": [
+      "철결핍은 가장 흔한 영양 결핍으로 전 세계 인구의 30%, 대부분 개발도상국. 미국 12~36개월의 9%가 철결핍, 그중 30%가 IDA",
+      "만삭 신생아 몸에는 약 0.5 g, 성인은 5 g의 철 → 첫 15년 동안 매일 평균 0.8 mg을 흡수해야 함. 식이 철의 10% 미만만 흡수되므로 하루 8~10 mg을 먹어야. 우유와 모유의 철 함량은 비슷(약 1 mg/L)하지만 모유의 철은 우유보다 2~3배 더 흡수",
+      "철은 세 경로로 흡수: 고기에 든 헴철은 헴 운반 단백으로, 식물성 비헴철은 3가 철이 2가 철로 환원된 뒤 DMT1(divalent metal transporter)으로, 모유의 철은 lactoferrin 수용체로. 장세포에서 혈액으로는 ferroportin을 통해 나가 3가가 되어 transferrin에 실려 운반. Hepcidin은 ferroportin을 막아 장 흡수와 대식세포의 철 방출을 함께 차단. 몸속 철의 약 70%는 헤모글로빈, 약 25%는 저장철(ferritin과 hemosiderin), 나머지는 마이오글로빈과 효소. 교수님은 ferritin은 필요하면 꺼내 쓰는 \"좋은 놈\", hemosiderin은 한번 잡으면 안 놓는 \"멍청이\"라고 비유",
+      "원인: 신생아 철의 대부분은 순환 Hb에 있고 첫 2~3개월 동안 깨진 적혈구에서 회수한 철로 생후 6~9개월까지는 충분 → 식이 철이 부족하면 9~24개월에 빈혈(\"분유·모유만 먹어도 12개월까지 안 생긴다\"는 틀린 선지). 선진국에서는 우유 과소비가 주된 원인 — 우유는 철이 적고, 열에 약한 우유 단백이 장염을 일으켜 대변으로 피가 새기 때문(섭취 부족보다 더 심하고 더 이른 빈혈). 나이 든 아이에서는 위장관 출혈(소화성 궤양, Meckel 게실, 용종, 혈관종, IBD)과 기생충(구충, 편충), H. pylori. 교수님: \"큰 남자아이에게 빈혈이 오면 반드시 위장관을 확인하라(대변 잠혈, 내시경)\". 성인에서 IDA는 진단명이 아니라 증상. 청소년 여아의 2%가 IDA(성장 급증과 월경)",
+      "임상: 대부분 무증상, 가장 중요한 징후는 창백인데 Hb 7~8 g/dL가 되어야 보임. Hb 6~10에서는 2,3-DPG 증가로 보상되어 약한 보챔 정도, 5 미만에서는 보챔·식욕부진·기면·수축기 잡음, 더 떨어지면 빈맥·고박출 심부전. 중요한 것은 빈혈 전부터 지능·운동 기능 저하가 올 수 있고 치료 후에도 완전히 회복되지 않을 수 있다는 점(교수님: \"공부 잘하게 하려면 빨리 치료\"). 이식증(pica), 얼음 먹기(pagophagia), 납 중독도 동반"
+     ],
+     "emphasis": [
+      "가장 흔한 영양 결핍, 우유와 관련 — 국시에 많이 나오고 이번 시험에도 나온다고 예고(슬라이드 빨간 글씨 3개)",
+      "모유: 철 양은 같지만 흡수가 2~3배 잘 됨",
+      "철 흡수 세 경로(헴철, 비헴철 DMT1, 락토페린), ferroportin·hepcidin, transferrin이 철 운반 단백(구리는 ceruloplasmin)",
+      "ferritin = 꺼내 쓰는 저장철(가장 먼저 떨어짐, 진단에 중시), hemosiderin = 못 꺼내 씀",
+      "6개월까지는 철 신경 쓸 필요 없음, 9~24개월 호발. 6개월 이후 반드시 철 공급",
+      "우유: 1세 이후, 하루 500 cc 이하 — 시험에 나온다고 숫자를 직접 짚으심",
+      "큰 남자아이 빈혈은 위장관 출혈 확인(대변 잠혈, 내시경)",
+      "철 결핍은 빈혈 전에도 지능·운동 저하, 늦으면 비가역"
+     ],
+     "jokbo": [
+      "IDA 호발 9~24개월, 저장철로 6개월까지 충분"
+     ],
+     "tip": "소아 IDA \"9~24개월 · 우유 과다(장 출혈) · 큰 남아면 위장관\"",
+     "id": "s4",
+     "keywords": [
+      "철결핍",
+      "IDA",
+      "9~24개월",
+      "우유",
+      "생우유",
+      "모유",
+      "흡수",
+      "lactoferrin",
+      "hepcidin",
+      "ferritin",
+      "hemosiderin",
+      "위장관 출혈",
+      "Meckel",
+      "청소년",
+      "이식증",
+      "지능 저하"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_pa_21_21",
+       "q_hem_co_16_43"
+      ],
+      [
+       "q_hem_pa_19_42"
+      ],
+      [
+       "q_hem_co_18_26"
+      ],
+      [
+       "q_hem_co_16_42"
+      ]
+     ]
+    },
+    {
+     "title": "철결핍빈혈 — 검사 순서·감별·예방·치료",
+     "body": [
+      "검사 순서: ① 저장철 감소 ferritin↓ → ② 혈청철↓, TIBC↑, TSAT↓ → ③ FEP↑ → ④ 빈혈: MCV·MCH↓, RDW↑, RBC 수↓. 가장 먼저 떨어지는 것은 혈청 ferritin(염증이 없을 때 저장철을 반영). transferrin 포화도 = 혈청철/TIBC × 100(예: 28/550 ≈ 5%), 교수님은 이 계산을 알아 두라고 하심. 망상적혈구는 정상 또는 약간 증가할 수 있고 transferrin 수용체는 증가, 망상적혈구 Hb 농도는 감소. 백혈구는 정상, 혈소판 증가가 흔함",
+      "대부분 CBC만으로 추정 진단이 충분(RDW가 높은 소구성 빈혈, RBC 수 감소, 백혈구 정상, 혈소판 정상 또는 증가). ferritin·혈청철·TIBC 같은 추가 검사는 ① 중증이라 빨리 진단해야 할 때 ② 다른 복잡한 요인이 있을 때 ③ 철 치료에 반응하지 않을 때. 진단에 가장 결정적인(확실한) 소견은 철분제 투여 후 혈색소 상승",
+      "감별: IDA — MCV↓, RDW↑, RBC 수↓, ferritin↓, TIBC↑, TSAT↓, FEP/TfR ↑/↑ / 탈라세미아 — MCV↓, RDW 정상, RBC 정상~↑, ferritin·TIBC·TSAT 정상, FEP/TfR 정상 / 만성질환 — MCV 정상~↓, RDW 정상~↑, ferritin↑, TIBC↓, TSAT↓",
+      "다른 소구성 빈혈은 탈라세미아 보인자(RBC 수 증가, RDW 정상), 만성질환 빈혈(대개 정구성), 납 중독. 경구 철에 반응하지 않는 소구성 빈혈의 원인: 복약 불량(가장 흔함), 용량·약 오류, 흡수 장애, 지속되는 실혈(위장관·월경·폐), 동반 감염·염증, B12·엽산 동반 결핍, 그리고 철결핍이 아닌 진단(탈라세미아, HbC·E, 만성질환 빈혈, 납 중독). 교수님은 \"동남아(베트남) 엄마와 결혼한 가정이 늘면서 탈라세미아가 국시에 나왔다 — 철분제를 줘도 안 좋아지면 탈라세미아를 의심하고 유전자 검사\"를 강조",
+      "예방: 모유수유 권장, 4~6개월부터 철 강화 시리얼. 모유를 먹지 않는 아이는 첫 1년간 철 강화 분유(12 mg/L), 1세 이후에 생우유를 시작하며 하루 20~24 oz(약 500 mL) 미만으로 제한(철이 풍부한 다른 음식을 먹게 하고 우유 단백 장병증으로 인한 출혈을 막기 위해). 선별검사는 12개월에 Hb·Hct, 고위험이면 4개월",
+      "치료 반응: 12~24시간 세포 내 철 효소 보충 — 주관적 호전, 보챔 감소, 식욕 증가(가장 먼저 회복) / 36~48시간 골수 초기 반응(적혈구계 과형성) / 48~72시간 망상적혈구 증가 시작, 정점은 5~7일 / 4~30일 혈색소 상승 / 1~3개월 저장철 보충(가장 늦게 회복). 반응 순서 = 증상 호전, 망상적혈구 증가, 혈색소 정상화, ferritin(저장철) 정상화. \"망상적혈구가 24시간 내 증가\"는 틀림",
+      "치료 용량: 원소철 3~6 mg/kg을 하루 1회 또는 3회 나누어. ferrous sulfate(2가 철, 원소철 20%)를 쓰며 ferrous salt가 ferric salt보다 흡수가 잘 됨. 이상적으로는 식사 사이에 주스(비타민 C)와 함께, 위장 장애가 심하면 식후에. 우유와 함께 먹이지 않음. 주사제(iron sucrose, ferric gluconate는 iron dextran보다 안전)는 흡수 장애나 복약 불량 때만. 우유 섭취 제한 식이 상담, 월경 과다 청소년은 철+호르몬 치료",
+      "경한 빈혈은 4주 뒤 CBC를 재검해 Hb가 최소 1~2 g/dL 올랐는지 보고, 심한 빈혈은 48~96시간 내 망상적혈구 증가를 확인하며 이후 Hb는 하루 0.1~0.4 g/dL씩 오름. 혈액 수치가 정상화된 뒤에도 8주(2~3개월) 더 복용해 저장철을 채움. 수혈은 거의 필요 없고 임박한 심부전이나 계속 출혈이 있는 중증 빈혈 때만"
+     ],
+     "emphasis": [
+      "검사 순서(ferritin 먼저, TIBC↑, TSAT = 철/TIBC 계산, MCV↓, RDW↑) — 출제 예고",
+      "철 치료 반응: 하루 만에 식욕·보챔 호전(가장 먼저), 망상적혈구 5~7일 정점(1주 뒤 확인), Hb는 한 달",
+      "식간 + 오렌지 주스(비타민 C), 원소철 3~6 mg/kg",
+      "정상화된 후에도 2~3개월 더(저장철까지) — 슬라이드 빨간 글씨로 강조",
+      "철 치료 무반응: 안 먹음(가장 흔함), 용량 부족, 흡수 장애, 출혈 지속, 진단 오류(탈라세미아·동남아)"
+     ],
+     "jokbo": [
+      "가장 먼저 감소 = 혈청 ferritin. ferritin↓, TIBC↑, TSAT↓(예: 28/550 ≈ 5%), TfR↑, FEP↑, RDW↑, MCV↓, 혈소판↑",
+      "철분제 투여 후 Hb 상승 = 진단에 가장 결정적. 경미한 IDA 진단에도 도움",
+      "반응 순서: 식욕(12~24시간, 가장 먼저), 망상적혈구(48~72시간 시작, 5~7일 정점), Hb, 저장철(가장 늦게)",
+      "Ferrous salt > ferric salt, 원소철 3~6 mg/kg/일 3회 분복, 식간·주스, 위장장애 시 식후",
+      "Hb 정상화 후 2~3개월(8주) 더 복용",
+      "생우유는 1세 이후, 하루 500 mL 미만. 생우유 2 L 먹은 아이는 TIBC가 높게 측정",
+      "철분제 3개월 무반응 소구성 빈혈 = 탈라세미아 감별(유전자 검사)",
+      "미숙아·모유수유 12개월 IDA 치료 = 경구 철분제"
+     ],
+     "tip": "검사 \"ferritin → TIBC·TSAT → FEP → MCV·RDW\", 반응 \"식욕(하루) → Reti(5~7일) → Hb(한 달) → ferritin(3개월)\", 우유 \"1세 이후 500 mL 이하\"",
+     "id": "s5",
+     "keywords": [
+      "ferritin",
+      "TIBC",
+      "transferrin 포화도",
+      "FEP",
+      "RDW",
+      "MCV",
+      "혈소판 증가",
+      "탈라세미아",
+      "만성질환",
+      "철분제",
+      "원소철",
+      "3~6 mg/kg",
+      "ferrous",
+      "망상적혈구",
+      "5~7일",
+      "우유 제한",
+      "500 mL",
+      "동남아"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_pa_20_34"
+      ],
+      [
+       "q_hem_co_18_25"
+      ],
+      [
+       "q_hem_co_17_65"
+      ],
+      [
+       "q_hem_co_17_68"
+      ]
+     ]
+    },
+    {
+     "title": "순수 적혈구 무형성(DBA·TEC)·파보바이러스·만성질환 빈혈·MDS",
+     "body": [
+      "Diamond-Blackfan 빈혈(DBA): 적혈구 계열만 선택적으로 만들어지지 않는 선천 질환(congenital pure red cell aplasia). 적혈구 전구세포가 세포자멸사에 매우 민감해진 것이 원인이며 리보솜 단백 유전자(RPS19 등) 이상. 진단 시 평균 나이 3개월, 90% 이상이 생후 1년 안에 진단, 약 15%는 가족력(대개 상염색체 우성)",
+      "DBA 검사: 대구성 빈혈, 망상적혈구 감소, 골수에서 적혈구 전구세포만 거의 없음(다른 계열은 정상). 몸이 빈혈을 보상하려 하므로 혈중 EPO 증가. 태아형 적혈구 특징이 남아 HbF 증가, i 항원 증가, 적혈구 ADA(adenosine deaminase) 활성 증가. 혈소판은 정상이거나 증가",
+      "DBA 동반 기형: 50% 이상에서 기형 — 두개안면 기형(구순구개열 등), 저신장, 그리고 엄지손가락 기형(triphalangeal thumb, 세 마디 엄지)이 특징적",
+      "DBA 치료: 스테로이드(prednisone)에 약 80%가 반응하지만 성장 장애 때문에 1세 이전에는 쓰지 않고 수혈로 버팀. 스테로이드에 반응하지 않으면 만성 수혈과 철 킬레이트(철 과부하 예방), 근본 치료는 조혈모세포 이식. 약 5%에서 백혈병·MDS 등 악성 질환",
+      "소아 일과성 적모구 감소증(TEC): 건강하던 아이에게 일시적으로 적혈구 생성만 멈추는 후천 질환, 바이러스 감염 뒤 면역 반응으로 생각. DBA와 감별이 핵심: 발병 나이 DBA 출생~1세(평균 3개월) vs TEC 6개월~3세(대개 1세 이후) / 원인 선천(리보솜 단백) vs 후천·바이러스 후 / MCV ↑(대구성) vs 정상(회복기 ↑ 가능) / HbF·i 항원 ↑ vs 정상 / 적혈구 ADA ↑ vs 정상 / 기형 50% 이상 vs 없음 / 경과·치료 스테로이드·수혈·이식 vs 1~2개월 내 자연 회복, 필요 시 수혈",
+      "파보바이러스 B19는 적혈구 전구세포 표면의 P 항원을 수용체로 삼아 감염하고 적혈구 생성을 일시적으로 멈춤. 정상인은 적혈구 수명이 길어서 문제가 없지만 유전구상적혈구증 같은 만성 용혈 환자(적혈구 수명이 짧음)는 갑자기 심한 빈혈과 망상적혈구 감소가 오는 \"무형성 위기(aplastic crisis)\". 면역저하자에서는 만성 감염으로 지속되는 적혈구 무형성이 생길 수 있고 IVIG로 치료. 교수님은 \"용혈성 빈혈 환자가 감기 뒤 갑자기 망상적혈구가 바닥이면 파보바이러스\"라고 정리",
+      "만성질환 빈혈(ACD): 만성 감염·염증·악성 질환에서 염증성 사이토카인(IL-6)이 간의 hepcidin을 늘리고, hepcidin이 ferroportin을 막아 대식세포에 철이 갇혀 버림 → 혈청철은 낮지만 TIBC는 증가하지 않고(오히려 감소), ferritin은 정상 또는 증가. 빈혈은 대개 경하고 정구성(일부 소구성)이며 망상적혈구는 낮음. EPO 반응도 둔해져 있음. 치료는 원인 질환 치료이며 철분제는 효과가 적음",
+      "신장 빈혈은 주로 EPO 생산 감소 때문이며(용혈·출혈·철 부족·요독도 기여) 정구성 정색소성. 재조합 EPO와 철 보충으로 치료",
+      "소아 MDS: 무효 조혈로 혈구 감소가 생기면서 골수에서 이형성이 보이는 클론성 질환으로 백혈병으로 진행할 수 있음. 소아에서는 드물고 상당수가 선천 골수부전(Fanconi, Kostmann 등)이나 항암 치료 뒤에 생김. 가장 흔한 세포유전 이상은 monosomy 7, 그다음 trisomy 8. 진단은 지속되는 혈구 감소와 함께 골수에서 이형성과 모세포(blast) 20% 이하(20% 초과는 AML). 소아 분류는 refractory cytopenia(모세포 <5%), RAEB(5~19%), RAEB-t(20~29%) 등이며 완치 가능한 치료는 조혈모세포 이식"
+     ],
+     "emphasis": [
+      "DBA: 적혈구만 안 만들어짐, 1세 이전, 대구성, 망상적혈구↓, EPO는 높음(자극은 많은데 만들 세포가 없음)",
+      "DBA 감별 핵심 = ADA 증가. TEC는 ADA 정상, 늦게(1세 이후) 오고 저절로 좋아짐",
+      "DBA 치료: 스테로이드 반응 좋음(1세 이후), 안 되면 수혈+철 킬레이트, 이식",
+      "파보바이러스는 적혈구 전구세포 공격 — 용혈 환자의 무형성 위기",
+      "재생불량 빈혈과 백혈병 감별: 재생불량 빈혈은 간비종대·림프절 비대가 없음"
+     ],
+     "jokbo": [
+      "DBA: 생후 3개월 평균, 대구성, 망상적혈구↓, 골수 적혈구 전구세포 없음, EPO↑, HbF↑, i 항원↑, ADA↑, 세 마디 엄지",
+      "DBA 치료 1차 = 스테로이드(80% 반응), 1세 미만은 수혈. 약 5% 백혈병·MDS",
+      "TEC: 6개월~3세, ADA 정상, 자연 회복",
+      "Parvovirus B19는 P 항원으로 감염, HS 환자의 무형성 위기(망상적혈구 급감) 원인",
+      "ACD: hepcidin↑, 혈청철↓, TIBC 정상~↓, ferritin↑",
+      "MDS: monosomy 7, 모세포 ≤20%, 완치 = 조혈모세포 이식"
+     ],
+     "tip": "DBA vs TEC = \"3개월·대구성·ADA↑·세 마디 엄지 vs 1세 이후·정상 MCV·ADA 정상·자연회복\"",
+     "id": "s6",
+     "keywords": [
+      "Diamond-Blackfan",
+      "DBA",
+      "순수 적혈구",
+      "TEC",
+      "일과성 적모구 감소증",
+      "ADA",
+      "엄지손가락",
+      "세 마디",
+      "스테로이드",
+      "파보바이러스",
+      "B19",
+      "P 항원",
+      "무형성 위기",
+      "만성질환 빈혈",
+      "신장 빈혈",
+      "MDS",
+      "monosomy 7"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_co_16_44"
+      ]
+     ]
+    },
+    {
+     "title": "범혈구감소증 — Fanconi 빈혈과 후천 재생불량 빈혈",
+     "body": [
+      "범혈구감소증은 적혈구·백혈구·혈소판이 모두 줄어든 상태. 원인 ① 골수 생산 실패(선천: Fanconi, 선천 각화이상증, Shwachman-Diamond 등 / 후천: 재생불량 빈혈, 약물·바이러스) ② 골수 침윤(백혈병, 신경모세포종 전이, 골수섬유화) ③ 말초 파괴·격리(비장비대, 자가면역). 골수 검사에서 세포가 텅 비었는지(hypocellular), 이상 세포로 차 있는지를 보는 것이 첫 감별",
+      "Fanconi 빈혈: 가장 흔한 유전성 골수부전 질환이며 상염색체 열성(FANCB만 X-연관). FANC 유전자(14개 이상)는 DNA 교차결합 손상을 고치는 경로 → DEB(diepoxybutane)나 MMC(mitomycin C)를 넣고 배양하면 염색체 파손이 비정상적으로 증가하는 것이 진단 검사",
+      "Fanconi 임상: 75%가 3~14세에 진단, 신체 이상으로 피부 색소 침착·카페오레 반점(55%), 저신장(51%), 상지 기형(43%, 엄지·요골 형성 이상), 생식선 이상, 소두증, 눈·신장 기형. 그러나 약 25~40%는 기형이 없으므로 기형이 없다고 배제하면 안 됨(교수님 강조). 혈액 이상은 혈소판 감소가 먼저, 이어 호중구 감소, 대구성 빈혈 순으로 진행하고 HbF가 증가. 악성 질환: 약 15%에서 AML·MDS가 생기고 성인이 되면 두경부·식도·외음부의 편평상피암, 안드로겐 치료 뒤 간종양. Alpha-fetoprotein 증가가 선별 단서",
+      "Fanconi 치료: 유일한 완치법은 조혈모세포 이식이며 10세 미만에 형제 공여자로 하면 생존율 80% 이상. DNA 수선이 안 되므로 전처치 항암·방사선을 줄여야 함. 이식 전에는 안드로겐(oxymetholone)으로 약 50%가 반응하고 G-CSF 등을 보조로",
+      "후천 재생불량 빈혈: 대부분 원인을 모르는 특발성이며 면역(T세포)이 조혈모세포를 공격하는 것으로 생각(약물, 간염, 바이러스). 진단은 범혈구감소증과 함께 골수가 지방으로 대치된 저세포성임을 확인(백혈병·MDS 배제). 간비종대·림프절 비대가 없다는 점이 백혈병과의 감별에 중요",
+      "중증 재생불량 빈혈(SAA): 골수가 중등도 이상 저세포성이면서 ANC <500/μL, 혈소판 <20,000/μL, 교정 망상적혈구 <1% 중 2가지 이상. ANC <200이면 초중증(very severe). Hb는 기준에 없음 — \"Hb <7\" 같은 선지는 함정",
+      "치료: 경과가 나빠서 진단 즉시 치료. HLA 일치 형제 공여자가 있으면 골수이식(생존 약 90%)이 1차이지만 형제 공여자가 있는 환자는 5명 중 1명뿐. 없으면 면역억제 치료: ATG(항흉선세포 글로불린) + cyclosporine, 반응률 60~80%이고 일부는 재발하거나 MDS·PNH로 진행. 비혈연 공여자 이식은 면역억제 치료 실패 시. 보조로 수혈(가족 혈액 피하기, 백혈구 제거·방사선 조사), 감염 예방. 중등도 재생불량 빈혈도 약 65%가 중증으로 진행"
+     ],
+     "emphasis": [
+      "Fanconi는 후천 재생불량 빈혈과 꼭 감별 — 염색체 파손 검사(DEB/MMC)",
+      "Fanconi: 기형이 없을 수도 있음. 혈소판부터 떨어짐. 백혈병·편평상피암 위험",
+      "Fanconi 치료는 이식만이 유일한 완치",
+      "중증 재생불량 빈혈 기준 500 / 20,000 / 1% — 수십 년간 바뀌지 않은 국시 단골이라고 강조",
+      "형제 일치 공여자 있으면 이식, 없으면 ATG + cyclosporine"
+     ],
+     "jokbo": [
+      "Fanconi: 상염색체 열성, 3~14세, 색소 침착·저신장·엄지/요골 기형, 혈소판 먼저 감소, 대구성, HbF↑",
+      "Fanconi 진단 = DEB/MMC 염색체 파손 검사. 치료 = 조혈모세포 이식(완치), 안드로겐 50% 반응",
+      "Fanconi 합병증: AML/MDS(약 15%), 편평상피암, 안드로겐 후 간종양",
+      "SAA: ANC <500, 혈소판 <20,000, 망상적혈구 <1% 중 2개 + 저세포성 골수",
+      "SAA 치료: 형제 일치 공여자가 있으면 골수이식, 없으면 ATG + cyclosporine",
+      "재생불량 빈혈 골수 = 지방 대치(사진 문항), 간비종대 없음"
+     ],
+     "tip": "Fanconi \"엄지·카페오레·저신장 + DEB/MMC 파손 + 혈소판부터\" / SAA \"500·2만·1% 중 2개, Hb는 기준 아님\"",
+     "id": "s7",
+     "keywords": [
+      "범혈구감소",
+      "Fanconi",
+      "판코니",
+      "DEB",
+      "MMC",
+      "염색체 파손",
+      "카페오레",
+      "저신장",
+      "엄지",
+      "안드로겐",
+      "간종양",
+      "재생불량",
+      "SAA",
+      "500",
+      "20",
+      "000",
+      "1%",
+      "형제 이식",
+      "ATG",
+      "cyclosporine",
+      "간비종대"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_co_18_27",
+       "q_hem_co_17_74"
+      ],
+      [
+       "q_hem_22_58"
+      ],
+      [
+       "q_hem_22_63"
+      ],
+      [
+       "q_hem_22_67"
+      ],
+      [
+       "q_hem_pa_21_17"
+      ],
+      [
+       "q_hem_pa_21_19"
+      ],
+      [
+       "q_hem_pa_21_22"
+      ],
+      [
+       "q_hem_pa_20_31"
+      ],
+      [
+       "q_hem_pa_20_35"
+      ],
+      [
+       "q_hem_pa_19_53"
+      ],
+      [
+       "q_hem_co_17_78"
+      ],
+      [
+       "q_hem_co_16_46"
+      ]
+     ]
+    }
+   ]
+  },
+  "최두영pf · 소아 용혈빈혈·비장 (HS·AIHA·비장절제)": {
+   "flow": "용혈 일반 소견(망상적혈구↑·간접빌리↑·LDH↑·haptoglobin↓) → 유전구상적혈구증(상염색체 우성, MCHC↑, 삼투압 취약성, 6세 이후 비장절제) → 그 밖 용혈(겸상, 탈라세미아, G6PD) → AIHA(DAT, 급성형 예후 좋음, Evans) → 비장 절제 후 감염과 예방 → 소아 수혈 지침(Hb 8, 혈소판 2만)",
+   "sections": [
+    {
+     "title": "용혈의 일반 소견",
+     "body": [
+      "용혈은 적혈구 수명이 짧아지는 것. 골수가 보상하므로 망상적혈구 증가가 기본이고, 적혈구 파괴로 간접 빌리루빈 증가, LDH 증가, haptoglobin 감소. 혈관 내 용혈이면 혈색소뇨·hemosiderin뇨, hemopexin 감소, methemalbumin 증가. 망상적혈구 지수(reticulocyte index)로 골수 반응을 평가",
+      "만성 용혈의 합병증은 빌리루빈(칼슘 빌리루빈산) 담석, 비장비대, 파보바이러스로 인한 무형성 위기, 엽산 부족으로 인한 거대적모구 위기"
+     ],
+     "emphasis": [
+      "용혈의 핵심은 망상적혈구 증가, haptoglobin 감소"
+     ],
+     "id": "s1",
+     "keywords": [
+      "용혈",
+      "망상적혈구",
+      "간접 빌리루빈",
+      "LDH",
+      "haptoglobin",
+      "혈색소뇨",
+      "hemosiderin",
+      "담석",
+      "무형성 위기"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_65"
+      ],
+      [
+       "q_hem_ph_19_54"
+      ],
+      [
+       "q_hem_ph_17_84"
+      ],
+      [
+       "q_hem_co_16_45"
+      ]
+     ]
+    },
+    {
+     "title": "유전구상적혈구증(HS)",
+     "body": [
+      "상염색체 우성(약 75%; 25%는 새 돌연변이·열성). 적혈구 막 골격 단백 spectrin, ankyrin, band 3, protein 4.2 이상으로 막이 조금씩 떨어져 나가 공 모양(구상)이 되고, 변형성이 떨어져 비장에서 걸려 파괴됨. 교수님은 \"가족 중에 담석이나 비장 절제한 사람이 있으면 HS\"라고 하심",
+      "임상: 신생아 황달(교환수혈이 필요한 정도까지), 빈혈, 황달, 비장비대. 검사에서 Hb 6~10 g/dL, 망상적혈구 6~20%, MCHC 증가(구상적혈구는 탈수되어 진함), 도말에서 중앙 창백부가 없는 작고 진한 구상적혈구가 15~20% 이상. 담석은 4~5세부터 생길 수 있음",
+      "진단: 가족력 + 도말 + 삼투압 취약성 검사(osmotic fragility) 증가가 고전적이지만 10~20%는 정상으로 나옴(그래서 \"진단에 가장 결정적\"은 아님). 막 단백 분석(EMA 결합 flow cytometry), DNA 검사를 보조로. Coombs 검사는 음성이어야 함(AIHA와 감별: AIHA도 구상적혈구가 보임)",
+      "치료: 엽산 보충, 필요 시 수혈. 비장 절제술은 빈혈·용혈을 대부분 해결하지만 경증(Hb >10 g/dL, 망상적혈구 <10%)이면 하지 않음. 하더라도 5~6세 이후(교수님: 6세 이후)에 하며, 수술 2주 전 폐렴구균·Hib·수막구균 백신을 접종하고 수술 후 페니실린 예방을 함. 담석이 있으면 담낭 절제를 함께 고려. 비장 절제 후 생기는 일시적 혈소판 증가는 치료가 필요 없음. 부분 비장 절제도 선택지"
+     ],
+     "emphasis": [
+      "HS: 상염색체 우성 — 가족 중 담석·비장 절제 = HS. 구상적혈구, MCHC↑",
+      "HS 비장 절제: 6세 이후, 경증(Hb 10 이상 유지되면) 안 함, 수술 전 백신, 수술 후 열 나면 바로 응급실"
+     ],
+     "jokbo": [
+      "HS: 상염색체 우성, spectrin·ankyrin·band 3, 구상적혈구(도말 사진), MCHC↑, 망상적혈구↑, 간접 빌리루빈↑, 비장비대, 담석",
+      "HS 진단: 삼투압 취약성 증가(10~20%는 정상), Coombs 음성",
+      "HS 비장 절제: 5~6세 이후, 경증(Hb >10, 망상 <10%)이면 안 함, 수술 전 백신, 수술 후 페니실린, 절제 후 혈소판 증가는 치료 X",
+      "HS + 감기 후 망상적혈구 급감 = 파보바이러스 무형성 위기"
+     ],
+     "tip": "HS \"가족력(담석·비장절제) + 구상 + MCHC↑ + Coombs 음성 → 6세 이후 비장절제\"",
+     "id": "s2",
+     "keywords": [
+      "유전구상적혈구증",
+      "HS",
+      "spectrin",
+      "ankyrin",
+      "band 3",
+      "MCHC",
+      "삼투압 취약성",
+      "osmotic fragility",
+      "비장 절제",
+      "담석",
+      "가족력",
+      "6세",
+      "폐렴구균 백신",
+      "페니실린",
+      "Coombs 음성",
+      "EMA"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_ph_17_28",
+       "q_hem_co_16_48"
+      ],
+      [
+       "q_hem_ph_21_20"
+      ],
+      [
+       "q_hem_ph_20_28"
+      ],
+      [
+       "q_hem_ph_19_46"
+      ],
+      [
+       "q_hem_ph_19_51"
+      ]
+     ]
+    },
+    {
+     "title": "그 밖의 용혈 질환 — 겸상·탈라세미아·G6PD·PK",
+     "body": [
+      "겸상적혈구병(HbS, β6 Glu가 Val로 치환): 혈관 폐쇄 위기, 자가 비장 경색",
+      "탈라세미아(글로빈 사슬 합성 감소 — β-탈라세미아는 mRNA 합성·처리 이상): 표적세포, 소구성, HbA2·HbF 증가, 중증형은 수혈과 철 킬레이트",
+      "효소 결핍: G6PD 결핍(X-연관, 산화 스트레스 — 잠두·sulfa·primaquine 후 급성 혈관 내 용혈, Heinz body, bite cell), PK 결핍(상염색체 열성, 만성 용혈)",
+      "교수님은 국제결혼 증가로 탈라세미아를 다시 강조하심"
+     ],
+     "emphasis": [
+      "탈라세미아: 동남아 엄마와 국제결혼 증가 — 철분제 무반응 소구성 빈혈"
+     ],
+     "jokbo": [
+      "G6PD 결핍: 산화 약물 후 혈관 내 용혈. β-탈라세미아: mRNA 이상"
+     ],
+     "tip": "G6PD \"X-연관 · 잠두·설파·프리마퀸 → Heinz body·bite cell\"",
+     "id": "s3",
+     "keywords": [
+      "겸상적혈구",
+      "HbS",
+      "탈라세미아",
+      "β-탈라세미아",
+      "HbA2",
+      "표적세포",
+      "G6PD",
+      "산화 스트레스",
+      "잠두",
+      "sulfa",
+      "primaquine",
+      "Heinz body",
+      "bite cell",
+      "PK 결핍",
+      "국제결혼"
+     ],
+     "questionGroups": []
+    },
+    {
+     "title": "자가면역 용혈 빈혈(AIHA)과 미세혈관 용혈",
+     "body": [
+      "적혈구에 대한 자가항체로 생기며 직접 Coombs 검사(DAT) 양성이 진단의 핵심. 온난형(IgG, 비장에서 파괴, 구상적혈구)과 한랭형(IgM, 보체, 마이코플라스마·EBV)으로 나눔",
+      "급성형: 빈도 70~80%, 2~12세, 선행 요인 감염 후, 스테로이드 반응 좋음, 예후 좋음(수주~수개월 회복) / 만성형: 영아, 12세 이상 청소년, 기저 질환(SLE, 면역결핍), 스테로이드 반응 나쁨, 장기 지속·사망 가능",
+      "치료는 스테로이드가 1차이고 IVIG, rituximab, 비장 절제, 면역억제제를 씀. 약 30%는 만성이 됨. Evans 증후군 = AIHA + 면역 혈소판감소증(ITP)으로 만성 경과가 많고 SLE·ALPS 같은 기저 질환을 찾아야 함",
+      "미세혈관 용혈 빈혈: HUS, TTP, DIC, 거대 혈관종(Kasabach-Merritt) 등에서 적혈구가 물리적으로 깨져 분열적혈구(schistocyte)"
+     ],
+     "emphasis": [
+      "AIHA: Coombs 검사, 급성형은 예후 좋고 스테로이드. Evans 증후군 = AIHA + ITP"
+     ],
+     "jokbo": [
+      "AIHA: DAT 양성, 급성형 70~80% 2~12세 예후 좋음, 스테로이드 1차. Evans 증후군"
+     ],
+     "tip": "소아 AIHA \"감기 뒤 2~12세 급성형 = 스테로이드로 좋아짐\"",
+     "id": "s4",
+     "keywords": [
+      "AIHA",
+      "직접 Coombs",
+      "DAT",
+      "온난",
+      "한랭",
+      "IgG",
+      "IgM",
+      "마이코플라스마",
+      "EBV",
+      "급성형",
+      "만성형",
+      "스테로이드",
+      "Evans",
+      "ITP",
+      "SLE",
+      "ALPS",
+      "미세혈관",
+      "분열적혈구",
+      "HUS",
+      "Kasabach-Merritt"
+     ],
+     "questionGroups": []
+    },
+    {
+     "title": "비장과 비장 절제·소아 수혈 지침",
+     "body": [
+      "비장은 노화·이상 적혈구 제거, 항체 생성, 피막 세균(폐렴구균, Hib, 수막구균) 제거를 담당 → 비장 절제 후에는 피막 세균에 의한 전격성 패혈증 위험(특히 5세 미만에서 큼)",
+      "예방: 수술 2주 전 백신, 페니실린 V 125 mg(5세 미만)/250 mg(5세 이상) 하루 2회, 최소 2년 또는 5세까지, 그리고 열이 나면 바로 응급실에서 혈액배양과 항생제(교수님 강조)",
+      "비장 절제 적응증으로 교수님은 HS, 만성 ITP, 만성 AIHA, 특발성 비장기능항진을 꼽으셨음. 비장 기능 저하의 도말 소견은 Howell-Jolly 소체",
+      "소아 수혈 지침(강의안): 적혈구 — ① 급성 실혈 >25% 순환혈액량 ② 수술 전후 Hb <8 g/dL ③ 중증 심폐질환에서 Hb <13 g/dL ④ 증상 있는 만성 빈혈 Hb <8 g/dL ⑤ 골수부전 Hb <8 g/dL / 혈소판 — 골수부전·항암 중 <10,000(예방), 출혈 시 <50,000, 시술·수술 전 <50,000, 기능 이상 + 출혈 / 과립구 — 호중구 <500 + 항생제에 반응 없는 세균·진균 감염 / 신선동결혈장 — 응고인자 결핍 + 출혈·시술(특이 인자 농축제 없을 때), DIC",
+      "교수님은 실무 기준으로 \"Hb 8 g, 혈소판 2만\"을 말씀하셨음. 면역저하 환자에게는 이식편대숙주병 예방을 위해 방사선 조사 혈액, CMV 전파와 발열 반응 예방을 위해 백혈구 제거 혈액을 씀"
+     ],
+     "emphasis": [
+      "비장 절제 적응증: HS, 만성 ITP, 만성 AIHA, 특발성 비장기능항진증",
+      "수혈 기준 Hb 8 g, 혈소판 2만"
+     ],
+     "jokbo": [
+      "비장 절제 후: 피막 세균 패혈증, 5세 미만 위험, 페니실린 예방, 열 = 응급",
+      "수혈 기준: 중증 심폐질환 Hb <13, 수술 전후·증상성 Hb <8, 실혈 >25%"
+     ],
+     "tip": "비장 절제 후 \"피막 3균(폐렴·Hib·수막) — 전 백신, 후 페니실린, 열 나면 응급실\"",
+     "id": "s5",
+     "keywords": [
+      "비장",
+      "비장 절제",
+      "피막 세균",
+      "폐렴구균",
+      "Hib",
+      "수막구균",
+      "패혈증",
+      "페니실린",
+      "5세",
+      "열",
+      "응급",
+      "적응증",
+      "Howell-Jolly",
+      "수혈",
+      "Hb 8",
+      "혈소판 2만",
+      "방사선 조사",
+      "백혈구 제거"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_22_68",
+       "q_hem_ph_21_23"
+      ],
+      [
+       "q_hem_ph_20_27"
+      ],
+      [
+       "q_hem_ph_19_44"
+      ]
+     ]
+    }
+   ]
+  },
+  "최두영pf · 소아 출혈질환 (ITP·혈우병·vWD)": {
+   "flow": "지혈 구성(1차 혈소판 마개 → 2차 응고) → 진찰로 1차·2차 구별(점막 vs 관절·근육) → 첫 검사 3종(혈소판·PT·aPTT) + 혼합검사 → 질환별 검사 패턴 표 → ITP(1~4세, 감기 뒤, 혈소판만↓, 대부분 자연 회복, 혈소판 수혈 금기) → 만성 ITP·NATP → 혈우병(관절 출혈, 인자 정량, 예방 요법, 억제자) → vWD → 혈소판 기능 이상(Bernard-Soulier vs Glanzmann)",
+   "sections": [
+    {
+     "title": "지혈의 구성과 출혈 양상으로 1차·2차 구별",
+     "body": [
+      "지혈은 혈관벽, 혈소판, 응고 단백, 항응고 단백, 섬유소 용해계가 함께 이룸. 혈관이 다치면 먼저 혈관이 수축하고, 드러난 내피하 기질에 von Willebrand 인자(VWF)가 모양을 바꿔 결합하면서 혈소판의 VWF 수용체(GPIb)를 붙잡는 \"접착제\" 역할(1차 지혈: 접착). 붙은 혈소판은 ADP·세로토닌을 내보내고 혈소판의 피브리노겐 수용체(αIIb-β3 = GPIIb/IIIa)가 켜져 피브리노겐을 다리로 다른 혈소판을 끌어모아 혈소판 마개(응집)",
+      "동시에 내피에서 드러난 조직인자(tissue factor)가 VII 인자와 결합해 응고 연쇄를 시작. 활성화된 혈소판 표면의 인지질 위에서 두 군데 속도 결정 단계 — VIII 인자가 보조인자인 tenase(X 활성화) 복합체와 V 인자가 보조인자인 prothrombinase 복합체. 이렇게 생긴 트롬빈은 피브리노겐을 피브린으로 바꾸고 V·VIII·XI을 활성화해 트롬빈 생성을 증폭하며 혈소판을 응집시키고 XIII 인자를 활성화해 피브린을 교차결합(단단한 혈전)",
+      "자연 항응고 물질은 antithrombin III(Xa·트롬빈 억제), protein C(protein S를 보조인자로 Va·VIIIa 불활성화), TFPI. 섬유소 용해계는 플라스미노겐 활성자(tPA, urokinase)로 플라스민을 만들어 피브린을 녹이고 FDP를 남김. PAI, α2-antiplasmin, TAFI가 조절",
+      "1차 지혈 장애(혈소판·혈관): 대표 질환 VWD, 혈소판 기능 이상, ITP / 점막·피부 — 코피, 월경과다, 점상출혈, 작은 반상출혈 / 외상 후 즉시 출혈, 압박으로 잘 멈춤 / 가족력 ITP는 대개 없음",
+      "응고인자 장애(2차 지혈): 대표 혈우병 A·B / 깊은 곳 — 근육 혈종, 관절 출혈, 큰 반상출혈 / 지연 출혈, 다시 출혈, 압박으로 잘 안 멈춤 / 가족력 흔함(X-연관)"
+     ],
+     "id": "s1",
+     "keywords": [
+      "지혈",
+      "vWF",
+      "GPIb",
+      "GPIIb/IIIa",
+      "혈소판 마개",
+      "응고",
+      "tissue factor",
+      "tenase",
+      "prothrombinase",
+      "트롬빈",
+      "XIII",
+      "antithrombin",
+      "protein C",
+      "플라스민",
+      "점막",
+      "관절",
+      "근육",
+      "가족력"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_pb_20_30"
+      ],
+      [
+       "q_hem_co_18_30"
+      ],
+      [
+       "q_hem_pb_16_16"
+      ],
+      [
+       "q_hem_pb_16_22"
+      ],
+      [
+       "q_hem_pb_16_s22"
+      ]
+     ]
+    },
+    {
+     "title": "출혈 검사와 질환별 패턴",
+     "body": [
+      "출혈 병력이 있거나 출혈 중이면 혈소판 수, PT, aPTT를 먼저 하고 필요하면 트롬빈 시간(피브리노겐 기능)과 VWF 검사. 혈소판 5만/mm³ 이상이면 임상적으로 의미 있는 출혈은 드묾",
+      "PT: 외인 경로(조직인자), 정상 10~13초, INR로 표시. VII 인자 결핍에서만 단독 연장 / aPTT: 내인 경로(XII·XI·IX·VIII), 혈우병에서 연장, 정상 범위는 병원마다 다름 / 트롬빈 시간: 피브리노겐이 피브린으로 바뀌는 시간(11~15초), 저/무피브리노겐혈증·이상피브리노겐혈증·헤파린·FDP에서 연장. Reptilase 시간은 뱀독을 써서 헤파린에 영향받지 않음 / 혼합 검사(mixing study): 정상 혈장과 1:1로 섞어 교정되면 인자 결핍, 교정 안 되면 억제자(inhibitor) / PFA-100: 고전단력에서 혈소판 기능·VWF 상호작용, 중증 VWD·혈소판 기능 이상에 민감 / D-dimer: 교차결합 피브린이 플라스민으로 분해된 산물, FDP보다 섬유소 용해에 특이적, DIC·DVT에서 증가 / 응고인자 정량: 정상 혈장 1 mL 속 양 = 1 IU, 정상 범위 50~150%. 억제자는 Bethesda 검사로 정량 / 혈소판 응집 검사: ADP, epinephrine, collagen, 트롬빈, ristocetin 등 작용제로 질적 이상 확인",
+      "패턴(PC 혈소판 수, BT 출혈 시간): Henoch-Schönlein·Ehlers-Danlos — 모두 정상(임상 소견) / ITP — PC 감소만(골수, 혈소판 항체) / Glanzmann — BT 연장(응집 검사: 1차 응집 이상) / Aspirin 효과 — BT 연장(2차 응집 이상) / 혈우병 A·B — aPTT 연장만(VIII·IX 인자 정량) / VWD — BT·aPTT 연장(VIII:C, VWF:Ag, 리스토세틴 보조인자) / VII 결핍 — PT 연장만 / X 결핍 — PT·aPTT 연장 / 비타민 K 결핍 — PT·aPTT 연장(II·VII·IX·X) / DIC — PC 감소 + BT·PT·aPTT 연장(I·II·V·VIII, FDP·D-dimer)",
+      "정리: 혈소판 수·PT 정상이면서 aPTT만 연장 = 혈우병(또는 VWD), PT·aPTT 모두 연장 + 혈소판 감소 = DIC, PT·aPTT 연장 + 혈소판 정상 = 비타민 K 결핍·간질환",
+      "발달 지혈: 정상 신생아는 대부분의 응고인자와 항응고 단백이 낮고(비타민 K 의존 인자 특히), 미숙아는 더 심함 → 신생아 PT·aPTT의 정상 범위는 성인과 다름"
+     ],
+     "emphasis": [
+      "점막·피부 출혈 = 혈소판·VWF 문제, 깊은 근육·관절 출혈 = 응고인자(혈우병)",
+      "첫 검사 3종: 혈소판 수, PT, aPTT. 혼합 검사로 결핍과 억제자 구별",
+      "\"주요 출혈 질환 검사 소견\" 표(PC·BT·PT·aPTT 패턴) — 강의안에 표로 정리된 내용"
+     ],
+     "jokbo": [
+      "혈소판·혈관 장애: 점상출혈, 외상 후 즉시 다량 출혈, 압박으로 지혈. 응고 장애: 관절·근육 출혈, 지연 출혈, 가족력",
+      "BT 정상, PT 정상, aPTT 연장, 트롬빈 시간 정상, ADP 응집 정상 = 혈우병 A",
+      "혈소판·aPTT 정상, PT만 연장 = VII 인자 결핍. PT·aPTT 모두 연장 + 혈소판 정상 = 비타민 K 결핍",
+      "혈소판↓ + PT·aPTT 연장 = DIC(APL에 흔함)",
+      "혼합 검사에서 aPTT 교정 안 됨 = 억제자",
+      "Glanzmann: 혈소판 수 정상, BT 연장, 리스토세틴 외 모든 작용제에 응집 없음(GPIIb/IIIa)"
+     ],
+     "tip": "패턴 한 줄 \"aPTT만 = 혈우병, PT만 = VII, 둘 다 + 혈소판 정상 = 비타민 K, 둘 다 + 혈소판↓ = DIC\"",
+     "id": "s2",
+     "keywords": [
+      "혈소판 수",
+      "PT",
+      "aPTT",
+      "출혈 시간",
+      "트롬빈 시간",
+      "혼합 검사",
+      "mixing",
+      "억제자",
+      "Bethesda",
+      "PFA-100",
+      "D-dimer",
+      "리스토세틴",
+      "응집 검사",
+      "신생아 PT"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_co_16_58"
+      ]
+     ]
+    },
+    {
+     "title": "특발성(면역) 혈소판 감소 자반병(ITP)",
+     "body": [
+      "건강한 아이에게 갑자기 혈소판 감소가 생기는 가장 흔한 원인. 약 2만 명 중 1명이며 흔한 바이러스 감염 1~4주 뒤(최근 바이러스 질환 병력 50~65%) 혈소판 표면에 대한 자가항체가 생겨 갑자기 혈소판이 줄어듦. 호발 나이 1~4세, 소아에서는 남녀 비슷하며 바이러스성 호흡기 질환 유행 뒤인 늦겨울·봄에 많음",
+      "급성 ITP의 원인 항원은 모르고, 만성 ITP는 혈소판 당단백 αIIb-β3, GPIb에 대한 항체. 항체가 붙은 혈소판은 비장 대식세포의 Fc 수용체에 잡혀 파괴. 관련 감염은 EBV(대개 짧게, 전염성 단핵구증 경과를 따라감), HIV(대개 만성), H. pylori, MMR 백신",
+      "임상: 이전에 건강하던 1~4세 아이에게 갑자기 전신 점상출혈과 자반이 생기는 것. 혈소판이 1만 미만이면 잇몸·점막 출혈도 흔함. 그 밖의 진찰은 정상이며, 비장비대·림프절 비대·뼈/관절 통증·창백이 있으면 백혈병 등 다른 진단을 생각. 청소년에서 서서히 시작하면 만성 ITP와 SLE 같은 전신 질환을 의심",
+      "예후: 심한 출혈은 3% 미만, 두개내출혈은 1% 미만. 70~80%가 6개월 안에 저절로 회복되며 치료가 자연 경과를 바꾸지는 않음. 약 20%가 만성 ITP(12개월 이상 지속)가 되는데 예후는 나이와 관련되어 어린아이는 잘 회복되고 청소년은 약 50%가 만성",
+      "검사: 혈소판은 대개 2만 미만으로 심하게 감소하지만 혈소판 크기는 정상이거나 증가(젊은 큰 혈소판). 혈색소·백혈구·감별 계수는 정상이어야 하고(코피·월경과다가 심하면 Hb만 감소 가능), PT·aPTT 정상. 골수에서는 거대핵세포가 정상이거나 증가",
+      "골수 검사 적응증: ① 백혈구 수·감별 이상이나 설명되지 않는 빈혈 ② 병력·진찰에서 골수부전·악성 질환 의심(간비종대, 림프절 비대, 뼈 통증). 그리고 스테로이드를 쓰기 전에는 ALL을 놓치지 않도록 골수 검사를 함. 청소년 신규 ITP는 SLE 검사(ANA)와 고위험인 경우 HIV 검사. 혈소판 항체 검사는 별로 쓸모가 없고, Coombs 검사는 설명되지 않는 빈혈(Evans 증후군)이나 anti-D 치료 전에 함",
+      "치료: 단기·장기 결과를 바꾼다는 근거는 없고 많은 환자가 피부 점상출혈만 있는 가벼운 증상. 치료의 목적은 혈소판을 이론적으로 안전한 2만 이상으로 빨리 올리는 것",
+      "- 혈소판 수혈: 금기(수혈한 혈소판에도 항체가 붙음). 생명 위협 출혈 때만",
+      "- IVIG: 0.8~1.0 g/kg/일 1~2일. 48시간 내 95%에서 2만 이상. Fc 매개 탐식 억제. 비싸고 오래 걸림, 두통·구토(무균성 뇌수막염)",
+      "- anti-D: 50~75 μg/kg. 48~72시간 내 80~90% 반응. 경한 용혈. Rh 음성 환자에게는 효과 없음",
+      "- Prednisone: 1~4 mg/kg/일, 2~3주 또는 2만 이상까지 후 빠르게 감량. 투여 전 골수 검사로 ALL 배제",
+      "- 두개내출혈: 혈소판 수혈 + IVIG + 고용량 스테로이드 + 신경외과·외과 협진",
+      "비장 절제 대상: ① 4세 이상, 1년 이상 지속되고 증상 조절이 어려운 만성 ITP ② 혈소판·IVIG·스테로이드로 빨리 회복되지 않는 생명 위협 출혈(ICH). 평생 전격성 감염 위험과 성인기 폐고혈압 가능성",
+      "만성 ITP: 약 20%가 12개월 넘게 지속. 이때 연관 질환을 다시 평가 — 자가면역질환(SLE), 만성 감염(HIV), 비면역 원인(2B형·혈소판형 VWD, X-연관 혈소판감소, ALPS, CVID, Wiskott-Aldrich). H. pylori가 있으면 치료. 비장 절제는 항체 생산과 혈소판 파괴의 주 장소를 없애 64~88%에서 완전 관해, rituximab 30~50% 반응, TPO 작용제(romiplostim, eltrombopag)는 성인에서 승인되었고 소아 자료는 없음",
+      "신생아 동종면역 혈소판감소 자반병(NATP): 엄마에게 없는 아빠 유래 혈소판 항원에 대한 엄마 항체가 태반을 넘어가 태아 혈소판을 파괴. 건강해 보이는 신생아가 생후 며칠 안에 전신 점상출혈·자반을 보이고 엄마 혈소판은 정상. 중증의 30%까지 두개내출혈, 첫 임신에서도 심하게 생김(Rh 질환과 다름). 가장 흔한 원인은 HPA-1a 불일치. 치료: 산전 엄마에게 IVIG, 제왕절개 분만, 출생 후 엄마 항원을 공유하는 혈소판(세척한 엄마 혈소판) 수혈, IVIG ± 스테로이드. 반면 엄마가 ITP인 경우(자가면역)는 엄마도 혈소판이 낮음"
+     ],
+     "emphasis": [
+      "25년도 피드백: anti-D는 흔한 Rh 양성을 가정한 선지 — Rh 음성이면 효과 없음",
+      "스테로이드 전 골수 검사로 ALL 배제(22년도 해설에서도 같은 논리)",
+      "혈소판 수혈은 금기, IVIG가 가장 빠르고 확실(95%/48시간)"
+     ],
+     "jokbo": [
+      "바이러스 감염 1~4주 뒤, 1~4세, 남녀 비슷, 갑작스런 점상출혈, 다른 진찰 정상",
+      "혈소판만 감소(Hb·WBC 정상), PT·aPTT 정상, 혈소판 크기 정상~증가, 골수 거대핵세포 정상~증가",
+      "간비종대·림프절 비대·이상 백혈구가 있으면 골수 검사(백혈병 배제)",
+      "두개내출혈 <1%, 70~80% 6개월 내 자연 회복, 만성 20%(청소년 50%), 예후는 나이와 관련",
+      "치료: IVIG(가장 빠름), anti-D(Rh 양성), prednisone(골수 검사 후). 혈소판 수혈은 금기. 경하면 관찰",
+      "항혈소판 항체 검사는 진단에 필수 아님. Coombs도 필수 아님",
+      "만성 ITP: SLE·HIV 평가, 비장 절제(4세 이상, 64~88% 관해), rituximab",
+      "EBV 관련 ITP는 짧게, HIV 관련은 만성",
+      "NATP: 아빠 항원(HPA-1a), 엄마 혈소판 정상, 첫 임신부터 발생, 세척 엄마 혈소판·IVIG"
+     ],
+     "tip": "소아 ITP \"감기 1~4주 뒤 1~4세, 혈소판만↓, 진찰 정상, 대부분 6개월 내 자연 회복\" — 치료 \"IVIG 가장 빠름, 스테로이드 전 골수, 혈소판 수혈 금기\"",
+     "id": "s3",
+     "keywords": [
+      "ITP",
+      "면역 혈소판감소",
+      "1~4세",
+      "바이러스",
+      "EBV",
+      "HIV",
+      "점상출혈",
+      "두개내출혈",
+      "자연 회복",
+      "만성",
+      "거대혈소판",
+      "골수 검사",
+      "ALL",
+      "IVIG",
+      "anti-D",
+      "Rh",
+      "prednisone",
+      "혈소판 수혈 금기",
+      "비장 절제",
+      "rituximab",
+      "TPO",
+      "SLE"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_pb_20_21",
+       "q_hem_pb_19_41"
+      ],
+      [
+       "q_hem_pb_18_32",
+       "q_hem_co_16_56"
+      ],
+      [
+       "q_hem_pb_17_67",
+       "q_hem_pb_16_21"
+      ],
+      [
+       "q_hem_pb_17_80",
+       "q_hem_pb_16_17"
+      ],
+      [
+       "q_hem_22_64"
+      ],
+      [
+       "q_hem_22_66"
+      ],
+      [
+       "q_hem_pb_21_16"
+      ],
+      [
+       "q_hem_pb_18_31"
+      ],
+      [
+       "q_hem_co_18_38"
+      ],
+      [
+       "q_hem_co_18_39"
+      ],
+      [
+       "q_hem_pb_16_s4"
+      ],
+      [
+       "q_hem_co_16_55"
+      ]
+     ]
+    },
+    {
+     "title": "혈우병",
+     "body": [
+      "혈우병 A는 VIII 인자, B는 IX 인자, C는 XI 인자 결핍. A가 약 85%, B가 10~15%, 남아 5,000명 중 1명이며 A·B는 X-연관 열성. VIII·IX는 인지질·칼슘과 함께 tenase 복합체를 만들어 X를 활성화하므로 결핍되면 트롬빈 생성이 부족해 부드럽고 잘 부서지는 혈전이 늦게 생김. 관절 같은 닫힌 공간에서는 압전(tamponade)으로 멈추지만 열린 상처에서는 많이 나고 혈전이 약해 다시 출혈",
+      "VIII·IX 인자는 태반을 통과하지 않아 출생 때부터 증상이 있을 수 있지만 신생아 두개내출혈은 2%, 포경수술 출혈 30%. 멍, 근육 혈종, 관절 출혈은 아이가 붙잡고 걷기 시작할 때 시작되고 중증의 90%가 1세까지 출혈 증가를 보임",
+      "관절 출혈(hemarthrosis)이 특징(hallmark). 자연 발생하거나 사소한 외상으로 생기며 처음에는 발목, 큰 아이·청소년은 무릎·팔꿈치에 많음. 첫 신호는 따뜻하고 저린 느낌이고 같은 관절에 반복되면 표적 관절(target joint). 장요근(iliopsoas) 출혈은 많은 피를 잃어 저혈량 쇼크가 올 수 있고 증상은 사타구니의 막연한 연관통뿐이며 고관절을 굴곡·내회전 상태로 유지하고 펴지 못함(초음파·CT로 확인). 생명 위협 출혈(중추신경, 상기도, 위장관·장요근 대량 출혈)은 \"먼저 치료하고 영상은 나중에(Treat first, image second)\" — 즉시 응고인자를 100%까지 올림",
+      "검사: 선별 검사는 aPTT 연장(중증은 정상 상한의 2~3배)이고 혈소판 수·출혈 시간·PT·트롬빈 시간은 정상. 혼합 검사에서 aPTT가 교정되며 교정되지 않으면 억제자. 확진은 VIII·IX 인자 정량 검사(인자 특이 항체 검사는 억제자 검사이지 확진 검사 아님)",
+      "중증도: 중증 인자 활성 <1% — 자연 출혈이 잦음 / 중등증 1~5% — 가벼운 외상으로 출혈 / 경증 >5% — 큰 외상·수술·치과 시술 후 지속 출혈, 자연 출혈 드묾. 정상 하한은 50%이고 지혈 수준은 VIII 30~40% 이상, IX 25~30% 이상",
+      "치료: 조기 적절한 치료가 핵심. 경~중등도 출혈은 인자를 35~50%로, 생명 위협·큰 출혈은 100%로 올림. 관절 출혈은 VIII 50 IU/kg(1일째) 후 20 IU/kg(2·3·5일), 장요근 출혈은 VIII 50 IU/kg 후 25 IU/kg 12시간마다. VIII 1 IU/kg은 혈중 농도를 약 2% 올리고(B는 IX 1 IU/kg당 약 1%) 그래서 B는 두 배 용량",
+      "예방 요법(prophylaxis)이 중증 혈우병의 표준 치료 — 첫 관절 출혈 때 시작해 2~3일마다 투여해 다음 투여 직전 농도(trough)를 1~2% 이상으로 유지하면 자연 관절 출혈과 관절 변형을 막음. Desmopressin(DDAVP)은 내피에서 VWF·VIII을 방출시키므로 경증 혈우병 A에만 효과가 있고 혈우병 B에는 효과 없음. 아스피린·NSAID는 피하고 B형 간염 백신을 접종",
+      "만성 합병증: ① 만성 관절병증(혈액의 철과 백혈구 효소로 활막염, 활막이 두꺼워져 다시 출혈하는 악순환, 연골 파괴, 관절 유합) ② 억제자 ③ 수혈 전파 감염(과거 B·C형 간염, HIV, vCJD 우려)",
+      "억제자(inhibitor): VIII·IX에 대한 항체로 25~35%(B는 조금 적음)에서 생김. 첫 신호는 적절한 보충에도 출혈이 멈추지 않는 것이고 혼합 검사에서 교정되지 않으며 Bethesda 검사로 정량. 일부는 계속 투여하면 저절로 없어지고, 고역가는 고용량 반복 투여로 면역 관용 유도(IX는 신증후군 위험), 실패하면 rituximab. 출혈 시에는 억제자를 우회하는 재조합 VIIa 또는 활성 프로트롬빈 복합체(aPCC)(혈전 위험)"
+     ],
+     "emphasis": [
+      "관절 출혈 = hallmark, 장요근 출혈(고관절 굴곡·내회전, 쇼크), 영상보다 치료가 먼저(Treat first, image second)",
+      "중증도 <1% / 1~5% / >5%, 예방 요법이 중증의 표준",
+      "Desmopressin: 경증 A·VWD 1형·혈소판 기능 이상에 효과, 혈우병 B·VWD 3형 무효",
+      "억제자: 보충해도 출혈 지속, 혼합 검사 교정 안 됨, Bethesda, 우회 제제(rVIIa)"
+     ],
+     "jokbo": [
+      "혈우병 A 85%, X-연관 열성, aPTT 연장 + 혈소판·BT·PT·TT 정상, 확진 = 인자 정량",
+      "신생아 제대·포경 출혈 가능, 관절 출혈이 특징, 중증 <1%",
+      "혈우병 A 환아 고관절 통증 = 장요근 출혈, VIII 인자 즉시 투여(DDAVP·물리치료·수술 X)",
+      "예방 요법은 출혈 시에만이 아니라 정기 투여, 중등도 출혈은 35~50%",
+      "억제자: 고용량 인자도 실패하면 재조합 VIIa(우회 제제)",
+      "가족(형) 출혈 사망 + 관절 부종 + aPTT 연장 = 혈우병, 확진 = VIII·IX 정량"
+     ],
+     "tip": "혈우병 \"X-연관 남아 · 관절 · aPTT만 연장 · 인자 정량\" / \"<1·1~5·>5%\" / \"A는 1 IU/kg당 2%, B는 1%\"",
+     "id": "s4",
+     "keywords": [
+      "혈우병",
+      "VIII",
+      "IX",
+      "X-연관",
+      "관절 출혈",
+      "hemarthrosis",
+      "표적 관절",
+      "장요근",
+      "iliopsoas",
+      "두개내출혈",
+      "aPTT",
+      "인자 정량",
+      "중증도",
+      "1%",
+      "예방 요법",
+      "prophylaxis",
+      "DDAVP",
+      "desmopressin",
+      "억제자",
+      "inhibitor",
+      "Bethesda",
+      "재조합 VIIa",
+      "aPCC",
+      "혈우병성 관절병증"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_pb_21_15"
+      ],
+      [
+       "q_hem_pb_20_24"
+      ],
+      [
+       "q_hem_pb_18_33"
+      ],
+      [
+       "q_hem_pb_17_66"
+      ],
+      [
+       "q_hem_pb_17_82"
+      ]
+     ]
+    },
+    {
+     "title": "von Willebrand병과 혈소판 기능 이상",
+     "body": [
+      "VWD: 가장 흔한 유전 출혈 질환(인구의 1~2%), 상염색체 유전이라 남녀 모두 생기며 진단은 오히려 여성에서 많고(월경과다가 주 증상), 1형(양적 감소, 가장 흔함), 2형(질적 이상), 3형(완전 결핍). VWF는 혈소판 α과립과 내피 Weibel-Palade 소체에 저장되며 큰 다량체가 내피하 기질·GPIb와 결합. VWF는 VIII 인자의 운반 단백이라 심하면 VIII도 이차적으로 감소(aPTT 연장)",
+      "증상은 점막·피부 출혈(멍, 코피, 월경과다, 편도·사랑니 수술 후 출혈). VWF는 급성기 단백이라 맹장 수술·출산 같은 큰 스트레스에서는 오히려 출혈하지 않을 수 있음. 1형에서는 출혈 시간과 aPTT가 정상인 경우가 많아 정상이라고 배제할 수 없음. 진단은 VWF 항원, VWF 활성(리스토세틴 보조인자), VIII 활성, 다량체 분석, 혈소판 수(2B형·혈소판형은 평생 혈소판 감소)",
+      "치료: Desmopressin은 환자 자신의 내피에서 VWF를 방출시켜 1형에서 효과. 대부분의 2형(나오는 VWF가 비정상)과 3형(낼 VWF가 없음)은 효과 없음 → VIII이 포함된 혈장 유래 VWF 농축제로 보충",
+      "혈소판 기능 이상 검사: 출혈 시간은 혈소판 수와 기능 모두에 영향받아 정상이어도 경한 기능 이상을 배제하지 못함. PFA-100이 BT보다 중등~중증 VWD·혈소판 기능 이상에 민감하고 경증에 둔함. 혈소판 응집 검사로 확인",
+      "Bernard-Soulier: 결손 GPIb(VWF 수용체), 혈소판 감소·거대 혈소판, BT/PFA-100 연장(>20분), 리스토세틴에만 응집 없음(다른 작용제 정상) / Glanzmann 혈소판무력증: 결손 αIIb-β3(GPIIb/IIIa, 피브리노겐 수용체), 혈소판 수·크기 정상, BT 연장, 리스토세틴 외 모든 작용제에 응집 없음. 둘 다 상염색체 열성, 유세포 분석으로 혈소판 당단백 확인",
+      "후천 원인이 더 흔함: 간질환·신장질환(요독), FDP 증가 질환, 그리고 가장 흔한 약물인 아스피린(cyclo-oxygenase를 비가역적으로 아세틸화해 thromboxane A2 생성 억제), 기타 NSAID, valproic acid, 고용량 페니실린. 원인 질환 치료가 가장 중요하고 desmopressin이 도움",
+      "혈소판 기능 이상 치료: 경~중등도 출혈에는 desmopressin 0.3 μg/kg IV(VWF·VIII 증가, 출혈 시간 교정), 심하면 혈소판 수혈(1 U/5~10 kg; 결손 단백에 대한 항체로 불응 가능), 재조합 VIIa, 완치는 조혈모세포 이식"
+     ],
+     "jokbo": [
+      "VWD: 상염색체(남녀), VWF–VIII 결합, BT·aPTT 정상이어도 배제 불가, 1형에 DDAVP",
+      "Glanzmann: 혈소판 수 정상, BT 연장, 리스토세틴 외 모든 작용제에 응집 없음(GPIIb/IIIa)"
+     ],
+     "tip": "\"Bernard-Soulier = 거대 혈소판 + 리스토세틴만 ✗(GPIb), Glanzmann = 정상 혈소판 + 리스토세틴만 ○(GPIIb/IIIa)\"",
+     "id": "s5",
+     "keywords": [
+      "von Willebrand",
+      "VWD",
+      "VWF",
+      "VIII 운반",
+      "리스토세틴",
+      "1형",
+      "2형",
+      "3형",
+      "desmopressin",
+      "Bernard-Soulier",
+      "Glanzmann",
+      "GPIb",
+      "GPIIb/IIIa",
+      "거대 혈소판",
+      "혈소판 응집",
+      "aspirin",
+      "요독"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_pb_20_23"
+      ],
+      [
+       "q_hem_pb_19_45"
+      ],
+      [
+       "q_hem_pb_17_71"
+      ]
+     ]
+    }
+   ]
+  },
+  "최두영pf · 소아 급성백혈병·악성림프종": {
+   "flow": "ALL(소아 최다, 2~3세, 85% 전구 B) → 임상(뼈 통증, 골수부전, 침윤, T-ALL 종격동) → 진단(골수 25% 이상 림프모구, 중추신경 평가) → 예후 인자(1~10세, WBC <5만, 고배수성, t(12;21) 좋음) → 치료 단계(관해 유도 → 중추신경 → 공고 → 유지 2~3년) → 재발(골수 최다) → AML(아형별 유전·특징) → Down 증후군·JMML·영아 백혈병 → 호지킨(RS 세포, 청소년) → 비호지킨(고등급, Burkitt t(8;14), LL 종격동, ALCL t(2;5))",
+   "sections": [
+    {
+     "title": "급성 림프모구 백혈병(ALL) — 역학·분류·임상·진단",
+     "body": [
+      "ALL은 소아암 중 가장 흔하며 호발 나이 2~3세, 남아에 더 많음. Down 증후군, Bloom 증후군, 모세혈관확장 운동실조, Fanconi 빈혈에서 더 흔하고 일란성 쌍둥이 한쪽이 걸리면 다른 쪽 위험이 커짐. 신생아 혈액 반점에서 백혈병 특이 융합 유전자가 발견되므로 시작은 자궁 안이며 이후 추가 변이가 필요",
+      "분류는 형태, 면역표현형, 세포유전, 분자유전. 면역표현형으로 85%는 B세포 전구, 15%는 T세포, 1%는 성숙 B세포. FAB 분류는 L1, L2, L3이며 L3는 Burkitt 백혈병(성숙 B세포, 표면 Ig 양성, c-MYC t(8;14))로 가장 빨리 자라는 암이고 Burkitt 림프종 치료법으로. 가장 흔한 면역표현형은 CD10(CALLA) 양성 전구 B세포 ALL(강의안 예시: 3세 남아, CD10, CD19, CD22, CD34, HLA-DR 양성)",
+      "임상: 처음에는 식욕부진, 피로, 보챔, 간헐적 미열처럼 비특이적이고 짧음. 뼈·관절 통증(특히 다리, 밤에 깰 정도)이 25%에서 있고 1~2개월 전 상기도 감염 병력이 흔함. 진행하면 골수부전(창백, 피로, 멍, 코피, 발열)과 장기 침윤(림프절 비대, 간비종대, 고환 비대, 중추신경 침범: 두통·경련·뇌신경 마비). 호흡곤란은 대개 빈혈 때문이지만 T세포 ALL 사춘기 남아는 큰 전종격동 종괴로 기도 압박(쌕쌕거림)·상대정맥 증후군이 올 수 있고 백혈구 수가 높음. 두개내압 상승 소견(유두부종, 망막출혈)은 드묾",
+      "전구 B세포 ALL은 1~10세에 발병하고 진단 시 백혈구 중앙값 33,000(75%는 2만 미만), 혈소판 감소 75%, 간비종대 30~40%. 진단 시 중추신경 침범은 5%, 고환은 진단 시 드물지만 25%에서 잠재 침범",
+      "진단: 말초혈액에 모세포가 없을 수도 있으므로(aleukemic) 골수 천자·생검이 필수이고 유세포, 세포유전·분자 검사를 함께. ALL은 골수 세포의 25% 초과가 림프모구일 때 진단. 뇌척수액에서 림프모구와 백혈구 증가가 있으면 중추신경 백혈병이며 진단 요추 천자 때 첫 척수강 내 항암제를 넣음(외상성 천자는 중추신경 재발 위험 증가). LDH 증가가 단서. 교수님은 PAS 염색 양성(림프모구)과 MPO·Sudan black 양성(골수모구)으로 구별한다고 하심"
+     ],
+     "emphasis": [
+      "ALL 1~9(10)세 좋음, 백혈구 5만 기준, T세포형 = 남아·사춘기·백혈구 높음·종격동, 예후 나쁨",
+      "CD10 = common ALL, FAB L1~L3(L3 = Burkitt), PAS"
+     ],
+     "jokbo": [
+      "T세포 ALL: 남아, 사춘기, 종격동·상대정맥 증후군, 진단 시 백혈구 높음, 예후 나쁨",
+      "ALL 사진: 림프모구(PAS), 간비종대·림프절 비대 + 백혈구 매우 높음 = T-ALL 의심"
+     ],
+     "tip": "\"ALL = 2~3세 남아 · CD10+ 전구 B · 골수 25% · PAS+\"",
+     "id": "s1",
+     "keywords": [
+      "ALL",
+      "림프모구",
+      "2~3세",
+      "Down",
+      "Bloom",
+      "모세혈관확장",
+      "Fanconi",
+      "일란성",
+      "CD10",
+      "CALLA",
+      "전구 B",
+      "T세포",
+      "Burkitt",
+      "L3",
+      "뼈 통증",
+      "골수부전",
+      "종격동",
+      "상대정맥",
+      "중추신경",
+      "요추 천자",
+      "PAS",
+      "MPO",
+      "Sudan black"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_pl_20_22"
+      ]
+     ]
+    },
+    {
+     "title": "ALL 예후 인자·치료·재발",
+     "body": [
+      "예후 인자: 나이 1~10세 좋음 vs 1세 미만·10세 초과 나쁨 / 진단 시 백혈구 <50,000 vs >50,000 / 면역표현형 전구 B세포(CD10+) vs T세포 / 염색체 수 고배수성(hyperdiploidy, >50개), trisomy vs 저배수성(hypodiploidy, 45개 이하) / 전위·유전자 TEL/AML1 = t(12;21) vs Ph t(9;22), MLL t(4;11), IKZF1 결실 / 치료 반응 빠른 반응 vs 느린 반응·미세잔존질환",
+      "가장 중요한 예후 인자는 ① 위험도에 맞는 치료 ② 초기 백혈구 수 ③ 나이 ④ 초기 치료 반응 속도. 5년 생존은 80% 이상. 성별, 간비종대 정도는 시험에서 \"좋은 예후 인자\" 선지로 나오면 틀린 것으로 보면 됨",
+      "치료 흐름: 관해 유도(4주) → 중추신경 예방 척수강 내 항암 → 공고·강화(14~28주) → 유지(2~3년)",
+      "관해 유도(4주): vincristine(매주) + 스테로이드(dexamethasone·prednisone) + L-asparaginase, 척수강 내 cytarabine ± methotrexate, 고위험군은 daunomycin 추가 → 98%가 관해. 관해 정의: 골수 모세포 <5%와 호중구·혈소판 회복",
+      "중추신경 치료: 뇌는 혈뇌장벽 때문에 \"성역\"이라 척수강 내 항암제(methotrexate)를 반복 투여해 중추신경 재발을 5% 미만으로 줄임. 진단 시 뇌척수액 림프모구 + 백혈구 증가나 뇌신경 마비가 있으면 뇌 방사선 추가",
+      "공고·강화 14~28주(지연 강화는 시작 5~7개월 뒤), 유지 요법 2~3년: 매일 mercaptopurine(6-MP), 매주 methotrexate, 간헐적 vincristine·스테로이드",
+      "1차 관해에서 골수 이식: t(9;22)(Ph+), 극저배수성(extreme hypodiploidy); 녹음에서 교수님은 t(4;11)도 이식군으로 말씀. 나머지 ALL은 항암만으로 치료하고 재발 시 이식. 청소년·젊은 성인은 소아 프로토콜로 강하게 치료",
+      "재발: 골수 15~20%(가장 흔함) — 치료 중·직후 재발이 가장 나쁨, 강한 항암 후 동종 조혈모세포 이식 / 중추신경 <10% — 두개내압 상승, 뇌신경 마비, 척수강 내 항암 + 뇌(척수) 방사선 + 전신 항암(골수 재발 위험), 치료 시작 18개월 이후면 예후 좋음 / 고환 2% — 통증 없는 고환 부종, 생검으로 진단, 고환만 재발해도 전신 항암 ± 국소 방사선"
+     ],
+     "emphasis": [
+      "염색체: hyperdiploid 좋음, hypodiploid 나쁨, t(9;22)·t(4;11) 나쁨, t(12;21) 좋음 — 외우라고 직접 지시",
+      "중추신경: 척수강 내 항암(MTX) 예방. 고환 재발도 전신 항암. 재발은 골수가 가장 흔함",
+      "관해 = 모세포 5% 미만, 관해 유도 3제(vincristine, 스테로이드, L-asparaginase), 유지 2~3년",
+      "ALL은 재발 후 이식, Ph+·극저배수성·t(4;11)은 1차 관해에서 이식"
+     ],
+     "jokbo": [
+      "ALL 좋은 예후: 1~10세, WBC <5만, hyperdiploidy(≥50), TEL/AML1(t(12;21)). 나쁜 예후: Ph t(9;22), t(4;11), hypodiploidy, T세포, 1세 이하·10세 이상",
+      "척수강 내 항암제 = methotrexate. 가장 흔한 재발 = 골수. 고환 단독 재발도 전신 항암",
+      "1차 관해 후 이식: t(4;11)·Ph+ ALL. t(12;21) ALL, t(15;17) AML은 이식 안 함"
+     ],
+     "tip": "좋은 예후 \"1~10세 · 5만 미만 · 50개 넘는 염색체 · 12;21\" / 나쁜 \"9;22 · 4;11 · 45개 이하 · T세포\"",
+     "id": "s2",
+     "keywords": [
+      "예후",
+      "1~10세",
+      "50",
+      "000",
+      "고배수성",
+      "hyperdiploidy",
+      "trisomy",
+      "TEL/AML1",
+      "t(12;21)",
+      "t(9;22)",
+      "t(4;11)",
+      "MLL",
+      "저배수성",
+      "IKZF1",
+      "MRD",
+      "관해 유도",
+      "vincristine",
+      "L-asparaginase",
+      "척수강 내",
+      "methotrexate",
+      "유지",
+      "6-MP",
+      "이식",
+      "재발",
+      "고환",
+      "중추신경"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_pl_19_52",
+       "q_hem_pl_18_34",
+       "q_hem_co_17_83"
+      ],
+      [
+       "q_hem_pl_18_37",
+       "q_hem_co_16_53"
+      ],
+      [
+       "q_hem_22_59"
+      ],
+      [
+       "q_hem_22_62"
+      ],
+      [
+       "q_hem_pl_21_26"
+      ],
+      [
+       "q_hem_pl_20_25"
+      ],
+      [
+       "q_hem_pl_20_29"
+      ],
+      [
+       "q_hem_pl_20_33"
+      ],
+      [
+       "q_hem_pl_19_48"
+      ],
+      [
+       "q_hem_pl_19_49"
+      ],
+      [
+       "q_hem_co_17_75"
+      ],
+      [
+       "q_hem_co_16_52"
+      ]
+     ]
+    },
+    {
+     "title": "급성 골수성 백혈병(AML)·Down 증후군·JMML·영아 백혈병",
+     "body": [
+      "AML은 미국 소아 백혈병의 11%, 청소년(15~19세)에서는 36%. 위험 요인은 이온화 방사선, 항암제(알킬화제, epipodophyllotoxin), 유기 용매, PNH, 그리고 Down, Fanconi, Bloom, Kostmann, Shwachman-Diamond, DBA, Li-Fraumeni, NF1. 진단은 골수 모세포 20% 초과, MPO·Sudan black B 양성, Auer rod, M3의 다발 Auer rod 세포(faggot cell)가 특징",
+      "아형: M2 — t(8;21), 녹색종(chloroma, 과립구 육종) — 안와(안구 돌출)·경막외, 골수 침범 없이도 생김, 예후 좋음 / M3(APL) — t(15;17), DIC(출혈, PT·aPTT 연장), faggot cell, ATRA(tretinoin) + anthracycline + cytarabine / M4 — inv(16) / M4·M5 — 잇몸 침윤, 피하 결절(영아의 blueberry muffin) / M5 — 11q23(MLL), 잇몸·피부 침윤, 영아에 흔함 / M7 — 거대핵모구성, Down 증후군 AML",
+      "치료: 관해 유도 핵심 약 = anthracycline(daunorubicin·adriamycin) + cytarabine(Ara-C), 강한 다제 항암으로 85~90% 관해. 관해 후 형제 일치 공여자 이식(무병 생존 60~70%), 공여자가 없으면 항암 지속(45~50% 완치). t(8;21), t(15;17), inv(16)은 예후가 좋아 1차 관해에서는 이식하지 않고 재발 시 이식, monosomy 7·5, 5q−, 11q23처럼 예후가 나쁘면 1차 관해에서 이식",
+      "Down 증후군은 급성 백혈병이 15~20배 흔하고 ALL:AML 비율은 일반과 같지만 3세 이전에는 AML이 많음. Down의 ALL은 결과가 약간 나쁘고 AML은 오히려 예후가 매우 좋음(장기 생존 >80%). 일과성 골수증식 질환(TMD)은 Down 신생아의 10%에서 백혈구 증가, 말초 모세포, 빈혈·혈소판 감소, 간비종대로 나타나 대개 3개월 안에 저절로 없어짐(GATA1 변이). 치료는 대개 필요 없지만 20~30%는 3세까지 진짜 백혈병(주로 AML)이 되므로 추적",
+      "JMML(소아 골수단구성 백혈병): 2세 미만, Philadelphia 염색체 없음, 피부 발진·림프절 비대·비장비대·출혈, 단구 증가, 혈소판 감소, 적모구가 있는 빈혈, 골수 모세포 <30%. 완치 기회는 조혈모세포 이식뿐",
+      "영아 백혈병(1세 미만, 소아 백혈병의 2%): ALL:AML = 2:1, 80% 이상에서 MLL 재배열 t(4;11), 과백혈구증, 광범위 침윤(간비종대, 중추신경 침범, 피하 결절, 피부 백혈병), 재발이 매우 많음"
+     ],
+     "emphasis": [
+      "AML: M2 t(8;21) 녹색종, M3 t(15;17) DIC·ATRA, M4 inv(16), M4/M5 잇몸·피부. 좋은 세 가지 전위는 항암만, 나머지는 1차 관해 이식",
+      "AML 골든 약 = anthracycline + cytarabine. Down 증후군 TMD, JMML은 Ph 음성"
+     ],
+     "jokbo": [
+      "AML: M3 = t(15;17), DIC, ATRA. M2 = t(8;21), 안구 돌출(녹색종), MPO·Sudan black 양성. M4·M5 = 잇몸 비대",
+      "AML 관해 유도 = cytarabine + anthracycline(adriamycin)",
+      "Cyclophosphamide = 출혈성 방광염(혈뇨). 종양용해 예방은 수액을 늘림",
+      "Down 증후군 TMD 자연 소실, AML 예후 좋음. JMML Ph 음성"
+     ],
+     "tip": "소아 AML 아형 \"M2 8;21 녹색종(눈) · M3 15;17 DIC(ATRA) · M4 inv16 · M5 11q23 잇몸 · M7 Down\"",
+     "id": "s3",
+     "keywords": [
+      "AML",
+      "녹색종",
+      "chloroma",
+      "t(8;21)",
+      "M2",
+      "APL",
+      "M3",
+      "t(15;17)",
+      "DIC",
+      "ATRA",
+      "inv(16)",
+      "M4",
+      "M5",
+      "잇몸",
+      "11q23",
+      "MLL",
+      "M7",
+      "Down",
+      "anthracycline",
+      "cytarabine",
+      "이식",
+      "TMD",
+      "GATA1",
+      "JMML",
+      "Philadelphia 음성",
+      "영아 백혈병",
+      "t(4;11)",
+      "MPO",
+      "Sudan black",
+      "Auer rod"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_pl_18_35",
+       "q_hem_co_16_51"
+      ],
+      [
+       "q_hem_22_60"
+      ],
+      [
+       "q_hem_22_61"
+      ],
+      [
+       "q_hem_pl_21_25"
+      ],
+      [
+       "q_hem_pl_21_28"
+      ],
+      [
+       "q_hem_pl_20_26"
+      ],
+      [
+       "q_hem_co_16_50"
+      ]
+     ]
+    },
+    {
+     "title": "소아 림프종 — 호지킨과 비호지킨",
+     "body": [
+      "림프종은 14세 이하에서 세 번째로 흔한 암이고 청소년(15~19세)에서는 가장 흔한 암(신규 암의 25% 초과). 호지킨 림프종(HL)과 비호지킨 림프종(NHL)은 임상과 치료가 다름",
+      "호지킨: 소아암의 6%, 미국 15~19세에서 가장 흔한 악성 종양이며 10세 미만에서는 드묾. 나이 분포는 15~35세와 50세 이후의 쌍봉형. EBV 혈청 양성이면 위험이 4배이고 조직에서 EBV 항원이 보이지만 EBV 여부는 예후와 관계없음. Reed-Sternberg(RS) 세포가 특징적(pathognomonic) — 15~45 μm의 큰 세포로 핵이 여러 개거나 여러 엽으로 나뉘어(\"올빼미 눈\"), 배중심 B세포에서 기원한 클론이고 주변을 림프구·형질세포·호산구 염증 침윤이 둘러쌈. 조직형은 결절 경화형, 혼합 세포형, 결절 림프구 우세형(NLPHL) 등. 병은 인접 림프절로 순서대로 퍼지고 혈행 전파(간, 비장, 뼈, 골수, 뇌)는 대개 전신 증상과 동반",
+      "호지킨 임상: 통증 없고 누르지 않아도 아프지 않은 단단한 고무 같은 경부·쇄골상 림프절 비대, 대개 어느 정도의 종격동 침범이 있고 간비종대는 드묾. 횡격막 아래 병변은 드묾. 종격동 종괴가 크면 기도 폐쇄, 흉막·심낭 삼출. B 증상 = 설명되지 않는 39℃ 초과 발열(강의안 기준), 3개월간 체중 10% 초과 감소, 흠뻑 젖는 야간 발한 — 병기에 중요하고 불량 예후 인자. 병기는 Ann Arbor 분류(A 무증상, B 증상, E 직접 확장한 림프절 외 병변), 영상은 FDG-PET이 갈륨보다 낫음",
+      "호지킨 치료: 항암과 방사선 모두 효과적이며 현재는 위험도에 맞춘 항암 ± 저선량 침범 부위 방사선. 방사선 단독은 저병기에서 효과적이지만 장기 후유증. 다제 항암은 진행 병기에서 완전 관해 70~80%. 예후: 불량 인자는 종양 크기, 병기, B 증상. 좋은 조건의 초기 병기는 5년 전체 생존 95% 초과, 진행 병기도 약 90%",
+      "비호지킨: 소아·청소년 림프종의 60%이며 70% 이상이 진단 시 진행 병기(III·IV)지만 예후는 좋음(국소 90~100%, 진행 60~95%). 소아 NHL은 대부분 고등급이고 매우 공격적(성인 NHL은 덜 공격적이거나 indolent한 경우가 많음)",
+      "아형: Burkitt(BL) — B세포, t(8;14) 90%, 복부(산발형), 두경부·턱(풍토형), 골수·중추신경 / 림프모구성(LL) — T세포 80%·B 20%, T-ALL과 같음, 흉곽 내·종격동 종괴, 골수·중추신경 전파 / 미만성 거대 B세포(DLBCL) — B세포, t(8;14) 30%, 복부 또는 종격동(PMB), 골수·중추신경 드묾 / 역형성 대세포(ALCL) — T 70%, null 20%, B 10%, t(2;5) 90%, 피부(10%), 전신 증상, 간·비장·폐·피부",
+      "NHL 임상: 통증 없이 빠르게 커지는 림프절, 흉곽 침범 시 기침·상부 종격동 증후군·호흡곤란, 복부 침범 시 빠르게 커지는 종괴·장폐색·장중첩 유사 증상·복수, Waldeyer 고리 침범 시 코막힘·귀 통증·편도 비대. 특별한 대처가 필요한 세 가지 응급: ① 큰 종격동 종괴에 의한 상부 종격동 증후군 ② 척수·중추신경 압박에 의한 급성 하반신 마비 ③ 종양용해 증후군(고요산·고칼륨·고인산·저칼슘, 수액을 늘리고 요산 조절)",
+      "NHL 검사·치료: CBC, 전해질, 요산, 칼슘, 인, BUN·크레아티닌, 간기능, 골수 천자·생검, 요추 천자, 흉부 사진, 경부–골반 CT(필요 시 두부 CT), PET. 조직으로 유세포 분석과 세포유전, FISH·RT-PCR. 주 치료는 다제 전신 항암 + 척수강 내 항암. 수술은 진단·병기 결정용, 방사선은 LL의 중추신경 침범·급성 상부 종격동 증후군·급성 하반신 마비에만. 국소 BL·DLBCL은 6주~6개월, LL은 백혈병과 비슷하게 24개월. 예후 인자는 조직형, 진단 시 종양량(LDH), 중추신경 침범, 전이 부위, 세포유전",
+      "호지킨 vs 비호지킨(소아): 나이 청소년(10세 미만 드묾) vs 5~9세 포함 전 연령 / 진행 인접 림프절로 순서대로 vs 빠르고 비연속, 진단 시 70% 진행 / 특징 세포 RS 세포 vs 아형별(별이 빛나는 하늘 = BL) / 주 부위 경부·쇄골상 + 종격동 vs 복부(BL), 종격동(LL) / 골수·중추신경 드묾 vs BL·LL에서 흔함, 척수강 내 항암 필요"
+     ],
+     "emphasis": [
+      "RS 세포 = 호지킨(매년 사진 문항)",
+      "호지킨: 통증 없는 경부 림프절, 종격동, B 증상 = 불량 예후, 10세 미만 드묾",
+      "NHL: 고등급·공격적, 70% 진행 병기, BL t(8;14), ALCL t(2;5), LL은 T세포·종격동"
+     ],
+     "jokbo": [
+      "RS 세포(올빼미 눈) = 호지킨 림프종",
+      "호지킨: 통증 없는 경부 림프절, 횡격막 위, 10세 미만 드묾, B 증상(발열·야간 발한·체중 감소)은 불량 예후, 초기에는 방사선 단독도 가능",
+      "Faggot cell은 AML M3, RS 세포가 호지킨",
+      "NHL: high grade·aggressive, LL은 대부분 T세포, Burkitt t(8;14) B세포, ALCL t(2;5), 진단 시 70% 진행 병기",
+      "Burkitt는 복부, LL은 종격동"
+     ],
+     "tip": "소아 NHL \"Burkitt 8;14 배(복부) · LL T세포 가슴(종격동) · ALCL 2;5 피부\" / 호지킨 \"청소년 · 목 · 올빼미 눈\"",
+     "id": "s4",
+     "keywords": [
+      "림프종",
+      "호지킨",
+      "Reed-Sternberg",
+      "RS 세포",
+      "올빼미 눈",
+      "EBV",
+      "경부",
+      "쇄골상",
+      "종격동",
+      "B 증상",
+      "Ann Arbor",
+      "비호지킨",
+      "Burkitt",
+      "t(8;14)",
+      "림프모구성",
+      "LL",
+      "ALCL",
+      "t(2;5)",
+      "상대정맥 증후군",
+      "종양용해",
+      "장중첩",
+      "고등급"
+     ],
+     "questionGroups": [
+      [
+       "q_hem_pl_21_24"
+      ],
+      [
+       "q_hem_pl_20_32"
+      ],
+      [
+       "q_hem_co_19_23"
+      ],
+      [
+       "q_hem_co_18_36"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
