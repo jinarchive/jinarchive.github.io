@@ -324,6 +324,10 @@
                         <i class="ph-bold ph-arrow-counter-clockwise"></i> 이 세트 기록 초기화
                     </button>
                 </div>
+                <button id="studyModeLauncher2" type="button" onclick="app.openStudyMode()" class="hidden w-full p-3.5 rounded-xl bg-gradient-to-r from-indigo-500 to-teal-500 hover:from-indigo-400 hover:to-teal-400 text-left transition-colors">
+                    <div class="flex items-center gap-1.5 text-sm font-extrabold"><i class="ph-bold ph-book-open-user text-lg"></i>📖 학습 모드 — 개념·교수님 강조·족보 + 기출 정답 한 화면에</div>
+                    <p class="text-[11px] font-semibold text-white/80 mt-1">처음 공부할 때 추천: 개념을 읽고 바로 아래 기출로 확인</p>
+                </button>
                 <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
                     <button onclick="app.startFilteredQuiz('ALL')" class="p-3.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-left transition-colors">
                         <div class="flex items-center gap-1.5 text-sm font-extrabold"><i class="ph-bold ph-play-circle text-lg"></i>전체 풀이</div>
@@ -1374,7 +1378,7 @@
                 this.ensureDefaultHierarchySelection();
                 this.bindKeyboardEvents();
                 this.renderAll();
-                Promise.all([this.loadTopicNotes(), this.loadStudyData()]).then(() => this.renderTopicNotesPanel());
+                Promise.all([this.loadTopicNotes(), this.loadStudyData()]).then(() => { if (this.viewMode === 'TOPIC' && this.selectedSubject) this.renderStep3Topics(); this.renderTopicNotesPanel(); });
                 if (this.currentUser && this.currentUser.isAdmin) {
                     this.switchMainTab('ADMIN');
                 }
@@ -2198,6 +2202,8 @@
                 if (!panel) return;
                 const launcher = document.getElementById('studyModeLauncher');
                 if (launcher) launcher.classList.toggle('hidden', !this.getStudyTopic());
+                const launcher2 = document.getElementById('studyModeLauncher2');
+                if (launcher2) launcher2.classList.toggle('hidden', !this.getStudyTopic());
                 const notes = (this.topicNotes[this.selectedSubject] || {})[this.selectedTopic];
                 if (this.viewMode !== 'TOPIC' || !notes) {
                     panel.classList.add('hidden');
@@ -2798,6 +2804,7 @@
                 const card = (value, label, qs) => {
                     const solved = qs.filter(q => this.getQuestionProgress(q.id).solved).length;
                     const isSelected = this.selectedTopic === value;
+                    const hasStudy = !!(this.studyData[this.selectedSubject] && this.studyData[this.selectedSubject].topics[value]);
                     return `
                         <button onclick="app.selectTopic('${this.escapeHtml(value)}')" class="p-3.5 rounded-xl border text-left transition-all flex flex-col justify-between ${
                             isSelected ? 'border-2 border-brand-600 bg-brand-50/70 shadow-xs' : 'border-slate-200 bg-white hover:border-brand-300'
@@ -2806,7 +2813,7 @@
                                 <span class="font-extrabold text-xs sm:text-sm ${isSelected ? 'text-brand-700' : 'text-slate-800'}">${label}</span>
                                 ${isSelected ? '<i class="ph-fill ph-check-circle text-brand-600"></i>' : ''}
                             </div>
-                            <p class="text-[11px] font-semibold text-slate-500">${qs.length}문항 (${solved}/${qs.length} 완료)</p>
+                            <p class="text-[11px] font-semibold text-slate-500">${qs.length}문항 (${solved}/${qs.length} 완료)${hasStudy ? ' <span class="inline-block whitespace-nowrap ml-1 px-1.5 py-0.5 rounded bg-indigo-100 text-indigo-700 font-extrabold">📖 학습</span>' : ''}</p>
                             ${this.renderStackedBar(qs)}
                         </button>
                     `;
