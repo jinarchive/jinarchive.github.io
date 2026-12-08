@@ -2310,7 +2310,7 @@
                     const ok = answers.includes(n);
                     return `<li class="study-opt ${ok ? 'study-opt-correct' : ''}"><span class="study-opt-mark shrink-0 font-bold text-slate-500">${n}.</span><span class="flex-1">${esc(o)}</span></li>`;
                 }).join('');
-                const ansText = answers.length ? formatAnswerNums(answers) : '주관식';
+                const ansText = answers.length ? formatAnswerNums(answers) : '주관식 — 해설에서 확인';
                 const expl = (q.explanation || '').trim();
                 return `
                     <div class="study-card rounded-xl border border-slate-200 bg-slate-50/60 p-3 sm:p-4 space-y-2.5">
@@ -2326,7 +2326,7 @@
                         <button type="button" onclick="app.revealStudyCard(this)" class="study-reveal-btn items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold bg-white border border-slate-300 hover:bg-slate-100 text-slate-700"><i class="ph-bold ph-eye"></i>정답·해설 보기</button>
                         <div class="study-expl space-y-1.5">
                             <p class="text-xs font-extrabold text-emerald-700">정답: ${esc(ansText)}</p>
-                            ${expl ? `<details class="rounded-lg bg-white border border-slate-200"><summary class="cursor-pointer select-none px-3 py-1.5 text-[11px] font-bold text-slate-600">해설 펼치기</summary><div class="px-3 pb-3 text-xs text-slate-700 leading-relaxed" style="white-space:pre-line">${esc(expl)}</div></details>` : ''}
+                            ${expl ? `<details ${answers.length ? '' : 'open'} class="rounded-lg bg-white border border-slate-200"><summary class="cursor-pointer select-none px-3 py-1.5 text-[11px] font-bold text-slate-600">해설 펼치기</summary><div class="px-3 pb-3 text-xs text-slate-700 leading-relaxed" style="white-space:pre-line">${esc(expl)}</div></details>` : ''}
                         </div>
                     </div>`;
             },
