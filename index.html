@@ -22,13 +22,17 @@
                     },
                     colors: {
                         brand: {
-                            50: '#eef2ff',
-                            100: '#e0e7ff',
-                            200: '#c7d2fe',
-                            500: '#6366f1',
-                            600: '#4f46e5',
-                            700: '#4338ca',
-                            900: '#312e81',
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                            950: '#172554',
                         }
                     }
                 }
@@ -56,11 +60,11 @@
             }
         }
         /* 필기 모드일 때 문제 영역 표시 */
-        #qInkArea.ink-on { outline: 2px dashed #fbbf24; outline-offset: 8px; border-radius: 6px; }
+        #qInkArea.ink-on { outline: 2px dashed #60a5fa; outline-offset: 8px; border-radius: 6px; }
         .note-tool-btn.active { background:#0f172a; color:#fff; border-color:#0f172a; }
         .note-color-btn.active { outline: 2px solid #0f172a; outline-offset: 2px; }
         body {
-            background-color: #f8fafc;
+            background-color: #f6f8fb;
             color: #0f172a;
             overflow-x: hidden;
         }
@@ -106,12 +110,12 @@
         .xp-c-options .xp-card-h { color:#334155; }
         .xp-c-concept { border-color:#bfdbfe; background:#f8fbff; }
         .xp-c-concept .xp-card-h { color:#1d4ed8; }
-        .xp-c-memo { border-color:#fcd34d; background:#fffbeb; }
-        .xp-c-memo .xp-card-h { color:#b45309; }
-        .xp-c-model { border-color:#6ee7b7; background:#f0fdf4; }
-        .xp-c-model .xp-card-h { color:#047857; }
-        .xp-c-review { border-color:#c4b5fd; background:#faf5ff; }
-        .xp-c-review .xp-card-h { color:#6d28d9; }
+        .xp-c-memo { border-color:#e2e8f0; background:#f8fafc; }
+        .xp-c-memo .xp-card-h { color:#334155; }
+        .xp-c-model { border-color:#e2e8f0; background:#fff; }
+        .xp-c-model .xp-card-h { color:#334155; }
+        .xp-c-review { border-color:#e2e8f0; background:#fff; }
+        .xp-c-review .xp-card-h { color:#334155; }
         .xp-c-plain .xp-card-h { color:#475569; }
         .xp p { margin: 0; }
         .xp p + p { margin-top:.35rem; }
@@ -121,7 +125,7 @@
         .xp ul.xp-ul ul.xp-ul > li::before { background:#cbd5e1; width:.28rem; height:.28rem; }
         .xp-num { display:flex; gap:.5rem; align-items:flex-start; margin-top:.45rem; }
         .xp-num:first-child { margin-top:.1rem; }
-        .xp-num-badge { flex-shrink:0; min-width:1.35rem; height:1.35rem; border-radius:.4rem; background:#e0e7ff; color:#3730a3; font-size:.7rem; font-weight:800; display:flex; align-items:center; justify-content:center; margin-top:.12rem; }
+        .xp-num-badge { flex-shrink:0; min-width:1.35rem; height:1.35rem; border-radius:.4rem; background:#dbeafe; color:#1e40af; font-size:.7rem; font-weight:800; display:flex; align-items:center; justify-content:center; margin-top:.12rem; }
         .xp-num-body { flex:1; min-width:0; }
         .xp-opt { display:flex; gap:.5rem; align-items:flex-start; padding:.35rem .1rem; border-top:1px dashed #e2e8f0; }
         .xp-opt:first-child { border-top:0; }
@@ -133,13 +137,13 @@
         .xp-opt.is-o { background:linear-gradient(90deg,#ecfdf5,transparent); border-radius:.4rem; }
         .xp-up { color:#dc2626; font-weight:800; }
         .xp-dn { color:#2563eb; font-weight:800; }
-        .xp-arr { color:#6366f1; font-weight:800; padding:0 .1rem; }
+        .xp-arr { color:#64748b; font-weight:800; padding:0 .1rem; }
         .xp b { color:#0f172a; font-weight:800; }
         .xp-lead { color:#0f172a; font-weight:800; }
-        .xp-topic { border-radius:.8rem; border:1px solid #c7d2fe; background:#f5f7ff; }
-        .xp-topic > summary { cursor:pointer; list-style:none; padding:.6rem .85rem; font-size:.76rem; font-weight:800; color:#3730a3; display:flex; gap:.4rem; align-items:center; }
+        .xp-topic { border-radius:.8rem; border:1px solid #e2e8f0; background:#f8fafc; }
+        .xp-topic > summary { cursor:pointer; list-style:none; padding:.6rem .85rem; font-size:.76rem; font-weight:800; color:#334155; display:flex; gap:.4rem; align-items:center; }
         .xp-topic > summary::-webkit-details-marker { display:none; }
-        .xp-topic > summary::after { content:'펼치기 ▾'; margin-left:auto; font-size:.68rem; color:#6366f1; font-weight:700; }
+        .xp-topic > summary::after { content:'펼치기 ▾'; margin-left:auto; font-size:.68rem; color:#94a3b8; font-weight:700; }
         .xp-topic[open] > summary::after { content:'접기 ▴'; }
         .xp-topic-body { padding:0 .85rem .75rem; font-size:.82rem; }
         .xp-meta { display:flex; flex-wrap:wrap; gap:.35rem; padding-top:.55rem; border-top:1px dashed #e2e8f0; }
@@ -165,16 +169,16 @@
         .hf-more > summary::-webkit-details-marker { display:none; }
         .hf-more[open] > summary { border-bottom:1px solid #eef0f3; }
         .hf-more > .hf-fig { border:0; }
-        .st-easy { border-radius:.9rem; border:1px solid #bae6fd; background:#f0f9ff; padding:.75rem .85rem; }
-        .st-easy-h { font-size:.74rem; font-weight:800; color:#0369a1; margin-bottom:.3rem; }
-        .st-n23 { border-radius:.9rem; border:1px solid #c7d2fe; background:#eef2ff; padding:.75rem .85rem; }
-        .st-n23-h { font-size:.74rem; font-weight:800; color:#4338ca; margin-bottom:.3rem; }
+        .st-easy { border-radius:.9rem; border:1px solid #bfdbfe; background:#eff6ff; padding:.75rem .85rem; }
+        .st-easy-h { font-size:.74rem; font-weight:800; color:#1d4ed8; margin-bottom:.3rem; }
+        .st-n23 { border-radius:.9rem; border:1px solid #e2e8f0; background:#fff; padding:.75rem .85rem; }
+        .st-n23-h { font-size:.74rem; font-weight:800; color:#334155; margin-bottom:.3rem; }
         .st-yama { border-radius:.9rem; border:1px solid #e2e8f0; background:#f8fafc; padding:.75rem .85rem; }
         .st-yama-h { font-size:.74rem; font-weight:800; color:#475569; margin-bottom:.3rem; }
-        .xp-related { border-radius:.9rem; border:1px solid #bae6fd; background:#f7fcff; }
-        .xp-related > summary { cursor:pointer; list-style:none; padding:.65rem .85rem; font-size:.78rem; font-weight:800; color:#0369a1; display:flex; align-items:center; gap:.4rem; }
+        .xp-related { border-radius:.9rem; border:1px solid #bfdbfe; background:#f8fbff; }
+        .xp-related > summary { cursor:pointer; list-style:none; padding:.65rem .85rem; font-size:.78rem; font-weight:800; color:#1d4ed8; display:flex; align-items:center; gap:.4rem; }
         .xp-related > summary::-webkit-details-marker { display:none; }
-        .xp-related > summary::after { content:'펼치기 ▾'; margin-left:auto; font-size:.68rem; font-weight:700; color:#0284c7; }
+        .xp-related > summary::after { content:'펼치기 ▾'; margin-left:auto; font-size:.68rem; font-weight:700; color:#60a5fa; }
         .xp-related[open] > summary::after { content:'접기 ▴'; }
         .xp-related-body { padding:0 .85rem .85rem; }
         .xp-related-body > * + * { margin-top:.6rem; }
@@ -183,10 +187,10 @@
 <body class="min-h-screen flex flex-col selection:bg-brand-500 selection:text-white">
 
     <!-- ================= [전체 화면 로그인 게이트 (로그인 전에는 이 화면만 노출)] ================= -->
-    <div id="authGateView" class="min-h-screen flex-1 flex flex-col justify-center items-center px-4 py-10 bg-gradient-to-br from-slate-900 via-brand-900 to-slate-900 text-slate-900 relative overflow-hidden">
+    <div id="authGateView" class="min-h-screen flex-1 flex flex-col justify-center items-center px-4 py-10 bg-gradient-to-br from-slate-950 via-brand-950 to-slate-950 text-slate-900 relative overflow-hidden">
         <!-- 배경 장식 요소 -->
         <div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-brand-500/20 blur-3xl pointer-events-none"></div>
-        <div class="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-indigo-500/20 blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-brand-400/15 blur-3xl pointer-events-none"></div>
 
         <div class="w-full max-w-md bg-white rounded-3xl shadow-2xl border border-white/20 p-6 sm:p-8 space-y-6 relative z-10 fade-in">
             <!-- 상단 브랜드 헤더 -->
@@ -219,7 +223,7 @@
             <div id="recentUsersSection" class="hidden space-y-2 pt-1">
                 <div class="flex items-center justify-between">
                     <span class="text-[11px] font-extrabold text-slate-500">이 기기에서 최근 로그인한 계정</span>
-                    <button type="button" onclick="app.clearRecentUsers()" class="text-[11px] font-semibold text-slate-400 hover:text-rose-600">목록 지우기</button>
+                    <button type="button" onclick="app.clearRecentUsers()" class="text-[11px] font-semibold text-slate-400 hover:text-slate-700">목록 지우기</button>
                 </div>
                 <div id="recentUsersList" class="flex flex-wrap gap-1.5">
                     <!-- JS로 최근 계정 칩 렌더링 -->
@@ -269,7 +273,7 @@
             <!-- Google 계정 로그인 -->
             <div class="space-y-2.5">
                 <button type="button" onclick="app.loginWithGoogle()" class="w-full py-2.5 px-4 rounded-xl border border-slate-300 hover:bg-slate-50 text-slate-700 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition-colors">
-                    <i class="ph-bold ph-google-logo text-rose-500 text-base"></i>
+                    <i class="ph-bold ph-google-logo text-slate-700 text-base"></i>
                     <span>Google 계정으로 로그인</span>
                 </button>
             </div>
@@ -285,8 +289,8 @@
                 <div>
                     <div class="flex items-center gap-2">
                         <h1 class="font-extrabold text-base sm:text-lg text-slate-900 tracking-tight leading-none">Jin 기출 archive</h1>
-                        <span id="cloudStatusBadge" class="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
-                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> 동기화 활성
+                        <span id="cloudStatusBadge" class="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-brand-50 text-brand-700 border border-brand-100">
+                            <span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span> 동기화 활성
                         </span>
                     </div>
                     <p class="text-[11px] text-slate-500 mt-1 hidden sm:block">학년 · 과목 · 기출학번 맞춤형 학습 & 클라우드 오답노트</p>
@@ -296,7 +300,7 @@
             <!-- 중앙 모드 전환 탭 (오직 admin 계정으로 로그인했을 때만 노출, 일반 사용자에게는 완전히 숨김) -->
             <div id="adminModeSwitchBar" class="hidden items-center bg-slate-100 p-1 rounded-xl border border-slate-200/80">
                 <button id="tabBtnAdmin" onclick="app.switchMainTab('ADMIN')" class="inline-flex items-center gap-1.5 px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition-all bg-white text-brand-700 shadow-xs">
-                    <i class="ph-bold ph-shield-star text-base text-amber-500"></i>
+                    <i class="ph-bold ph-shield-star text-base"></i>
                     <span>관리자 센터</span>
                     <span id="headerPendingCountBadge" class="hidden px-1.5 py-0.2 rounded-full text-[10px] font-extrabold bg-rose-600 text-white">0</span>
                 </button>
@@ -325,7 +329,7 @@
                     </div>
                 </div>
 
-                <button onclick="app.logout()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-rose-200 bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-extrabold transition-colors" title="로그아웃 후 화면 잠금">
+                <button onclick="app.logout()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-600 text-xs font-extrabold transition-colors" title="로그아웃 후 화면 잠금">
                     <i class="ph-bold ph-sign-out text-sm"></i>
                     <span class="hidden sm:inline">로그아웃</span>
                 </button>
@@ -343,11 +347,11 @@
 
             <!-- 공지사항 (관리자가 작성한 한 줄 공지, 비어 있으면 숨김) -->
             <div id="noticeBar" class="hidden">
-                <div class="flex items-center gap-3 px-4 py-3 rounded-2xl bg-amber-50 border border-amber-200 shadow-xs">
-                    <span class="w-9 h-9 rounded-xl bg-amber-400 text-white flex items-center justify-center shrink-0">
+                <div class="flex items-center gap-3 px-4 py-3 rounded-2xl bg-brand-50 border border-brand-100 shadow-xs">
+                    <span class="w-9 h-9 rounded-xl bg-brand-600 text-white flex items-center justify-center shrink-0">
                         <i class="ph-fill ph-megaphone-simple text-xl"></i>
                     </span>
-                    <p id="noticeText" class="text-sm font-bold text-amber-900 leading-snug break-words min-w-0"></p>
+                    <p id="noticeText" class="text-sm font-bold text-brand-950 leading-snug break-words min-w-0"></p>
                 </div>
             </div>
 
@@ -372,7 +376,7 @@
             <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs space-y-3">
                 <div class="flex items-center justify-between gap-2 flex-wrap">
                     <div class="flex items-center gap-2">
-                        <span class="w-6 h-6 rounded-full bg-indigo-600 text-white text-xs font-extrabold flex items-center justify-center">2</span>
+                        <span class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-extrabold flex items-center justify-center">2</span>
                         <h3 class="font-extrabold text-sm sm:text-base text-slate-900">과목 선택</h3>
                     </div>
                     <span id="step2HelperText" class="text-[11px] font-semibold text-slate-500"></span>
@@ -384,7 +388,7 @@
             <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs space-y-3">
                 <div class="flex items-center justify-between gap-2 flex-wrap">
                     <div class="flex items-center gap-2">
-                        <span class="w-6 h-6 rounded-full bg-amber-500 text-white text-xs font-extrabold flex items-center justify-center">3</span>
+                        <span class="w-6 h-6 rounded-full bg-brand-600 text-white text-xs font-extrabold flex items-center justify-center">3</span>
                         <h3 id="step3Title" class="font-extrabold text-sm sm:text-base text-slate-900">기출 학번 선택</h3>
                     </div>
                     <div class="inline-flex p-0.5 rounded-lg bg-slate-100 border border-slate-200">
@@ -392,19 +396,19 @@
                         <button id="viewModeBtnTopic" onclick="app.setViewMode('TOPIC')" class="px-3 py-1.5 rounded-md text-xs font-extrabold transition-all">🏷️ 주제별</button>
                     </div>
                 </div>
-                <p id="studyModeHint" class="hidden text-[11px] font-bold text-indigo-700 bg-indigo-50 border border-indigo-200 rounded-lg px-3 py-2">📖 학습 모드 ON — 주제·학번을 누르면 개념 + 기출 정답·해설 화면이 열립니다. 문제 풀이로 돌아가려면 상단에서 OFF.</p>
+                <p id="studyModeHint" class="hidden text-[11px] font-bold text-brand-700 bg-brand-50 border border-brand-100 rounded-lg px-3 py-2">📖 학습 모드 ON — 주제·학번을 누르면 개념 + 기출 정답·해설 화면이 열립니다. 문제 풀이로 돌아가려면 상단에서 OFF.</p>
                 <div id="step3CohortContainer" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5"></div>
-                <details id="topicNotesPanel" class="hidden rounded-xl border border-teal-200 bg-teal-50/60 open:shadow-xs">
-                    <summary class="cursor-pointer select-none px-4 py-3 text-xs sm:text-sm font-extrabold text-teal-800 flex items-center gap-1.5">
+                <details id="topicNotesPanel" class="hidden rounded-xl border border-slate-200 bg-white open:shadow-xs">
+                    <summary class="cursor-pointer select-none px-4 py-3 text-xs sm:text-sm font-extrabold text-slate-800 flex items-center gap-1.5">
                         <i class="ph-bold ph-book-open-text text-base"></i><span id="topicNotesTitle">📘 개념 정리</span>
-                        <span class="ml-auto text-[11px] font-semibold text-teal-600">눌러서 펼치기</span>
+                        <span class="ml-auto text-[11px] font-semibold text-slate-400">눌러서 펼치기</span>
                     </summary>
                     <div id="topicNotesBody" class="px-4 pb-4 text-xs sm:text-sm text-slate-800 leading-relaxed whitespace-pre-line" style="white-space: pre-line;"></div>
                 </details>
             </div>
 
             <!-- 5. 선택된 세트 & 풀이 모드 -->
-            <div class="bg-slate-900 text-white rounded-2xl p-5 sm:p-6 shadow-md space-y-4">
+            <div class="bg-brand-950 text-white rounded-2xl p-5 sm:p-6 shadow-md space-y-4">
                 <div class="flex flex-wrap items-start justify-between gap-3">
                     <div class="space-y-1.5 min-w-0">
                         <div id="selectionBreadcrumb" class="inline-flex items-center gap-1.5 text-xs font-bold text-slate-300 flex-wrap"></div>
@@ -424,11 +428,11 @@
                         <p id="modeCountUnsolved" class="text-[11px] font-semibold text-white/60 mt-1">0문제</p>
                     </button>
                     <button onclick="app.startFilteredQuiz('WRONG_OR_BOOKMARK')" class="p-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-left transition-colors">
-                        <div class="flex items-center gap-1.5 text-sm font-extrabold"><i class="ph-bold ph-bookmark-simple text-lg text-amber-300"></i>오답 & 오답노트</div>
+                        <div class="flex items-center gap-1.5 text-sm font-extrabold"><i class="ph-bold ph-bookmark-simple text-lg"></i>오답 & 오답노트</div>
                         <p id="modeCountWrong" class="text-[11px] font-semibold text-white/60 mt-1">0문제</p>
                     </button>
                     <button onclick="app.startFilteredQuiz('NOT_UNDERSTOOD')" class="p-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-left transition-colors">
-                        <div class="flex items-center gap-1.5 text-sm font-extrabold"><i class="ph-bold ph-lightbulb text-lg text-emerald-300"></i>해설 미숙지</div>
+                        <div class="flex items-center gap-1.5 text-sm font-extrabold"><i class="ph-bold ph-lightbulb text-lg"></i>해설 미숙지</div>
                         <p id="modeCountNotUnderstood" class="text-[11px] font-semibold text-white/60 mt-1">0문제</p>
                     </button>
                 </div>
@@ -456,7 +460,7 @@
                 <div class="flex items-center gap-2 flex-wrap">
                     <span id="quizPathBadge" class="text-[11px] font-bold px-2.5 py-1 rounded-md bg-slate-100 text-slate-600"></span>
                     <span id="quizModeLabel" class="text-[11px] font-extrabold px-2.5 py-1 rounded-md bg-brand-50 text-brand-700"></span>
-                    <span id="quizCounterBadge" class="text-xs font-extrabold px-3 py-1 rounded-full bg-slate-900 text-white">1 / 1</span>
+                    <span id="quizCounterBadge" class="text-xs font-extrabold px-3 py-1 rounded-full bg-brand-950 text-white">1 / 1</span>
                 </div>
             </div>
 
@@ -490,8 +494,8 @@
                                     굵기 <input id="noteWidthRange" type="range" min="1" max="12" value="3" oninput="app.setDrawWidth(this.value)" class="w-16 sm:w-20 accent-slate-800">
                                 </label>
                                 <button onclick="app.undoNoteStroke()" class="px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs font-bold text-slate-700 hover:bg-slate-50" title="되돌리기"><i class="ph-bold ph-arrow-counter-clockwise"></i></button>
-                                <button onclick="app.clearNoteCanvas()" class="px-2.5 py-1.5 rounded-lg border border-rose-200 bg-rose-50 text-xs font-bold text-rose-700 hover:bg-rose-100" title="이 문제의 필기 전체 지우기"><i class="ph-bold ph-trash"></i></button>
-                                <button onclick="app.saveInkDraft()" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-emerald-600 bg-emerald-500 text-xs font-extrabold text-white hover:bg-emerald-600" title="필기 저장"><i class="ph-bold ph-floppy-disk"></i> 저장</button>
+                                <button onclick="app.clearNoteCanvas()" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-xs font-bold text-slate-500 hover:text-rose-600 hover:bg-slate-50" title="이 문제의 필기 전체 지우기"><i class="ph-bold ph-trash"></i></button>
+                                <button onclick="app.saveInkDraft()" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-brand-600 bg-brand-600 text-xs font-extrabold text-white hover:bg-brand-700" title="필기 저장"><i class="ph-bold ph-floppy-disk"></i> 저장</button>
                             </div>
                         </div>
                         <span id="inkHint" class="ml-auto text-[11px] font-semibold text-slate-400">필기를 켜면 문제·보기·해설 위에 바로 쓰고 밑줄 칠 수 있어요</span>
@@ -502,8 +506,8 @@
                     <div class="flex flex-wrap items-center justify-between gap-2">
                         <div class="flex items-center gap-1.5 flex-wrap">
                             <span id="qMetaGrade" class="text-[11px] font-bold px-2 py-0.5 rounded bg-slate-100 text-slate-700"></span>
-                            <span id="qMetaSubject" class="text-[11px] font-bold px-2 py-0.5 rounded bg-indigo-50 text-indigo-700"></span>
-                            <span id="qMetaCohort" class="text-[11px] font-bold px-2 py-0.5 rounded bg-amber-50 text-amber-800"></span>
+                            <span id="qMetaSubject" class="text-[11px] font-bold px-2 py-0.5 rounded bg-brand-50 text-brand-700"></span>
+                            <span id="qMetaCohort" class="text-[11px] font-bold px-2 py-0.5 rounded bg-slate-100 text-slate-600"></span>
                             <span id="qPrevStatusBadge" class="text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-500">미풀이 문항</span>
                         </div>
                         <button id="btnQuizBookmark" onclick="app.toggleQuizBookmark()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-extrabold bg-slate-100 hover:bg-slate-200 text-slate-700 transition-colors">
@@ -555,7 +559,7 @@
                                     <div id="qExplanationText" class="text-sm text-slate-800 leading-relaxed"></div>
                                 </div>
                                 <label class="flex items-center gap-2 pt-2 border-t border-slate-200 cursor-pointer select-none">
-                                    <input type="checkbox" id="chkQuizUnderstood" onchange="app.onQuizUnderstoodChange(this)" class="w-4 h-4 accent-emerald-600">
+                                    <input type="checkbox" id="chkQuizUnderstood" onchange="app.onQuizUnderstoodChange(this)" class="w-4 h-4 accent-brand-600">
                                     <span class="text-xs sm:text-sm font-bold text-slate-700">해설을 완벽히 이해했어요</span>
                                 </label>
                             </div>
@@ -573,13 +577,13 @@
 
             <!-- 내 메모 (사용자별 · 문제별 저장) -->
             <div id="qNotePanel" class="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
-                <div class="px-4 sm:px-5 py-3 border-b border-slate-200 flex items-center gap-2 bg-amber-50/50">
-                    <i class="ph-bold ph-note-pencil text-lg text-amber-600"></i>
+                <div class="px-4 sm:px-5 py-3 border-b border-slate-200 flex items-center gap-2 bg-slate-50">
+                    <i class="ph-bold ph-note-pencil text-lg text-brand-600"></i>
                     <h4 class="font-extrabold text-sm text-slate-900">내 메모</h4>
                     <span id="noteSaveStatus" class="text-[11px] font-semibold text-slate-400"></span>
                 </div>
                 <div class="p-4">
-                    <textarea id="noteTextArea" oninput="app.onNoteTextInput()" rows="4" placeholder="이 문제에 대한 정리, 암기 포인트, 헷갈린 부분 등을 자유롭게 적어 두세요. (입력하면 자동 저장)" class="w-full px-3.5 py-2.5 text-sm leading-relaxed bg-amber-50/30 border border-slate-200 rounded-xl outline-none focus:bg-white focus:border-amber-400 resize-y"></textarea>
+                    <textarea id="noteTextArea" oninput="app.onNoteTextInput()" rows="4" placeholder="이 문제에 대한 정리, 암기 포인트, 헷갈린 부분 등을 자유롭게 적어 두세요. (입력하면 자동 저장)" class="w-full px-3.5 py-2.5 text-sm leading-relaxed bg-white border border-slate-200 rounded-xl outline-none focus:bg-white focus:border-brand-400 resize-y"></textarea>
                 </div>
             </div>
 
@@ -617,9 +621,9 @@
         <section id="adminPageView" class="hidden space-y-6 fade-in">
             
             <!-- 관리자 상단 안내 배너 -->
-            <div class="bg-slate-900 text-white rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-md">
+            <div class="bg-brand-950 text-white rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-md">
                 <div class="space-y-1">
-                    <div class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-300 bg-amber-500/10 border border-amber-400/20 px-2.5 py-0.5 rounded-md">
+                    <div class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-200 bg-white/5 border border-white/10 px-2.5 py-0.5 rounded-md">
                         <i class="ph-fill ph-shield-check"></i> ADMIN 전용 회원 승인 & 기출 데이터베이스 관리소
                     </div>
                     <h2 class="text-xl font-extrabold">회원 로그인 승인 관리 & 기출문제 출제</h2>
@@ -645,12 +649,12 @@
             <!-- 공지사항 작성 (학습자 대시보드 상단 확성기 바에 표시) -->
             <form onsubmit="app.saveNoticeFromAdmin(event)" class="bg-white rounded-2xl border border-slate-200 shadow-xs p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center gap-3">
                 <div class="flex items-center gap-2 shrink-0">
-                    <span class="w-8 h-8 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center"><i class="ph-fill ph-megaphone-simple text-lg"></i></span>
+                    <span class="w-8 h-8 rounded-lg bg-brand-50 text-brand-600 flex items-center justify-center"><i class="ph-fill ph-megaphone-simple text-lg"></i></span>
                     <span class="font-extrabold text-sm text-slate-900">공지사항</span>
                 </div>
-                <input type="text" id="adminNoticeInput" maxlength="100" placeholder="학습자 화면 맨 위에 보일 한 줄 공지 (최대 100자, 비우고 저장하면 내려감)" class="flex-1 min-w-0 px-3 py-2 text-sm bg-slate-50 border border-slate-300 rounded-xl outline-none focus:bg-white focus:border-amber-500">
+                <input type="text" id="adminNoticeInput" maxlength="100" placeholder="학습자 화면 맨 위에 보일 한 줄 공지 (최대 100자, 비우고 저장하면 내려감)" class="flex-1 min-w-0 px-3 py-2 text-sm bg-slate-50 border border-slate-300 rounded-xl outline-none focus:bg-white focus:border-brand-500">
                 <div class="flex gap-2 shrink-0">
-                    <button type="submit" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-amber-500 hover:bg-amber-600 text-white">공지 저장</button>
+                    <button type="submit" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-brand-600 hover:bg-brand-700 text-white">공지 저장</button>
                     <button type="button" onclick="app.clearNoticeFromAdmin()" class="px-3 py-2 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700">내리기</button>
                 </div>
             </form>
@@ -659,7 +663,7 @@
             <div class="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
                 <div class="px-5 py-4 border-b border-slate-200 flex flex-wrap items-center justify-between gap-3 bg-slate-50/70">
                     <div class="flex items-center gap-2.5">
-                        <div class="w-8 h-8 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center">
+                        <div class="w-8 h-8 rounded-lg bg-brand-50 text-brand-600 flex items-center justify-center">
                             <i class="ph-bold ph-users-three text-lg"></i>
                         </div>
                         <div>
@@ -672,7 +676,7 @@
                     </div>
 
                     <div class="flex items-center gap-2">
-                        <button onclick="app.approveAllPendingUsers()" class="px-3 py-1.5 rounded-xl text-xs font-extrabold bg-emerald-600 hover:bg-emerald-700 text-white transition-colors">
+                        <button onclick="app.approveAllPendingUsers()" class="px-3 py-1.5 rounded-xl text-xs font-extrabold bg-brand-600 hover:bg-brand-700 text-white transition-colors">
                             대기 중인 회원 전체 승인
                         </button>
                     </div>
@@ -709,25 +713,25 @@
             <div class="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
                 <div class="px-5 py-4 border-b border-slate-200 flex flex-wrap items-center justify-between gap-3 bg-slate-50/70">
                     <div class="flex items-center gap-2.5">
-                        <div class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center">
+                        <div class="w-8 h-8 rounded-lg bg-brand-50 text-brand-600 flex items-center justify-center">
                             <i class="ph-bold ph-chart-bar text-lg"></i>
                         </div>
                         <div>
                             <div class="flex items-center gap-2">
                                 <h3 class="font-extrabold text-sm sm:text-base text-slate-900">회원별 과목 학습 현황</h3>
-                                <span id="adminStudyUserCount" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-indigo-50 text-indigo-700">0명</span>
+                                <span id="adminStudyUserCount" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-slate-100 text-slate-600">0명</span>
                             </div>
                             <p class="text-xs text-slate-500">회원이 과목별로 몇 문제를 풀었는지, 정답률과 마지막 학습 시각을 확인합니다. (이름을 누르면 과목별 상세)</p>
                         </div>
                     </div>
                     <div class="flex flex-wrap items-center gap-2">
-                        <input type="text" id="adminStudySearch" oninput="app.renderAdminStudyStats()" placeholder="이름·아이디 검색" class="w-32 sm:w-40 px-3 py-1.5 text-xs bg-white border border-slate-300 rounded-lg outline-none focus:border-indigo-500">
-                        <select id="adminStudySubject" onchange="app.renderAdminStudyStats()" class="max-w-[14rem] px-3 py-1.5 text-xs bg-white border border-slate-300 rounded-lg font-semibold outline-none focus:border-indigo-500">
+                        <input type="text" id="adminStudySearch" oninput="app.renderAdminStudyStats()" placeholder="이름·아이디 검색" class="w-32 sm:w-40 px-3 py-1.5 text-xs bg-white border border-slate-300 rounded-lg outline-none focus:border-brand-500">
+                        <select id="adminStudySubject" onchange="app.renderAdminStudyStats()" class="max-w-[14rem] px-3 py-1.5 text-xs bg-white border border-slate-300 rounded-lg font-semibold outline-none focus:border-brand-500">
                             <option value="ALL">전체 과목 (회원별 요약)</option>
                         </select>
                     </div>
                 </div>
-                <div id="adminStudyNotice" class="hidden px-5 py-2.5 text-xs font-semibold bg-amber-50 text-amber-800 border-b border-amber-200"></div>
+                <div id="adminStudyNotice" class="hidden px-5 py-2.5 text-xs font-semibold bg-slate-50 text-slate-600 border-b border-slate-200"></div>
                 <div id="adminStudyBody" class="text-xs sm:text-sm">
                     <!-- JS로 학습 현황 렌더링 -->
                 </div>
@@ -962,41 +966,41 @@
                     <p class="text-[11px] text-slate-500">복수정답: <code>"answer": [2, 4]</code> → 둘 중 하나만 골라도 정답 · 여기에 <code>"answerMode": "all"</code>을 더하면 보기를 여러 개 골라 <b>모두</b> 맞혀야 정답</p>
                 </div>
 
-                <div class="bg-teal-50 p-4 rounded-xl border border-teal-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <div>
-                        <h4 class="text-xs sm:text-sm font-bold text-teal-900">저장소 업데이트 파일 불러오기</h4>
-                        <p class="text-[11px] text-teal-700">혈액종양학_종양 300문항(교수님·주제 분류 + 야베런 기반 해설, 21학번 누락분 포함)을 아래 칸에 채웁니다. 불러온 뒤 '기존 문제 갱신 + 신규 추가'를 누르세요.</p>
+                        <h4 class="text-xs sm:text-sm font-bold text-slate-900">저장소 업데이트 파일 불러오기</h4>
+                        <p class="text-[11px] text-slate-500">혈액종양학_종양 300문항(교수님·주제 분류 + 야베런 기반 해설, 21학번 누락분 포함)을 아래 칸에 채웁니다. 불러온 뒤 '기존 문제 갱신 + 신규 추가'를 누르세요.</p>
                     </div>
-                    <button onclick="app.loadRepoJsonIntoTextarea('data/oncology_questions_update.json')" class="shrink-0 px-3 py-2 rounded-lg text-xs font-bold bg-teal-600 text-white hover:bg-teal-700">종양 업데이트 불러오기</button>
+                    <button onclick="app.loadRepoJsonIntoTextarea('data/oncology_questions_update.json')" class="shrink-0 px-3 py-2 rounded-lg text-xs font-bold bg-brand-600 text-white hover:bg-brand-700">종양 업데이트 불러오기</button>
                 </div>
 
-                <div class="bg-pink-50 p-4 rounded-xl border border-pink-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <div>
-                        <h4 class="text-xs sm:text-sm font-bold text-pink-900">모성과 신생아 기출 불러오기</h4>
-                        <p class="text-[11px] text-pink-700">솔씨 본과1-2 야베런(조해중·홍기연·최두영pf)의 학번별 야마 기출을 교수님·주제별로 분류하고 해설·개념 정리를 붙인 문항을 아래 칸에 채웁니다. 불러온 뒤 '기존 문제 갱신 + 신규 추가'를 누르세요.</p>
+                        <h4 class="text-xs sm:text-sm font-bold text-slate-900">모성과 신생아 기출 불러오기</h4>
+                        <p class="text-[11px] text-slate-500">솔씨 본과1-2 야베런(조해중·홍기연·최두영pf)의 학번별 야마 기출을 교수님·주제별로 분류하고 해설·개념 정리를 붙인 문항을 아래 칸에 채웁니다. 불러온 뒤 '기존 문제 갱신 + 신규 추가'를 누르세요.</p>
                     </div>
-                    <button onclick="app.loadRepoJsonIntoTextarea('data/maternal_questions_update.json')" class="shrink-0 px-3 py-2 rounded-lg text-xs font-bold bg-pink-600 text-white hover:bg-pink-700">모성과 신생아 불러오기</button>
+                    <button onclick="app.loadRepoJsonIntoTextarea('data/maternal_questions_update.json')" class="shrink-0 px-3 py-2 rounded-lg text-xs font-bold bg-brand-600 text-white hover:bg-brand-700">모성과 신생아 불러오기</button>
                 </div>
 
-                <div class="bg-rose-50 p-4 rounded-xl border border-rose-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <div>
-                        <h4 class="text-xs sm:text-sm font-bold text-rose-900">혈액과 종양_혈액 기출 불러오기</h4>
-                        <p class="text-[11px] text-rose-700">솔씨 야베런 + 23학번 드라이브 혈액학 야마정리(16~21학번) + 22학번 2차평가 시험지를 교수님·주제별로 분류하고 해설·개념 정리를 붙인 문항을 아래 칸에 채웁니다. 불러온 뒤 '기존 문제 갱신 + 신규 추가'를 누르세요.</p>
+                        <h4 class="text-xs sm:text-sm font-bold text-slate-900">혈액과 종양_혈액 기출 불러오기</h4>
+                        <p class="text-[11px] text-slate-500">솔씨 야베런 + 23학번 드라이브 혈액학 야마정리(16~21학번) + 22학번 2차평가 시험지를 교수님·주제별로 분류하고 해설·개념 정리를 붙인 문항을 아래 칸에 채웁니다. 불러온 뒤 '기존 문제 갱신 + 신규 추가'를 누르세요.</p>
                     </div>
-                    <button onclick="app.loadRepoJsonIntoTextarea('data/hematology_questions.json')" class="shrink-0 px-3 py-2 rounded-lg text-xs font-bold bg-rose-600 text-white hover:bg-rose-700">혈액과 종양_혈액 불러오기</button>
+                    <button onclick="app.loadRepoJsonIntoTextarea('data/hematology_questions.json')" class="shrink-0 px-3 py-2 rounded-lg text-xs font-bold bg-brand-600 text-white hover:bg-brand-700">혈액과 종양_혈액 불러오기</button>
                 </div>
 
-                <div class="bg-amber-50 p-4 rounded-xl border border-amber-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <div>
-                        <h4 class="text-xs sm:text-sm font-bold text-amber-900">성장과 노화 기출 불러오기</h4>
-                        <p class="text-[11px] text-amber-700">성장과 노화 304문항(22·21·20·19·18·17·16·15학번 기출, 현재 교수님별 주제 분류 + 야베런 기반 해설·개념 정리)을 아래 칸에 채웁니다. 불러온 뒤 '기존 문제 갱신 + 신규 추가'를 누르세요.</p>
+                        <h4 class="text-xs sm:text-sm font-bold text-slate-900">성장과 노화 기출 불러오기</h4>
+                        <p class="text-[11px] text-slate-500">성장과 노화 304문항(22·21·20·19·18·17·16·15학번 기출, 현재 교수님별 주제 분류 + 야베런 기반 해설·개념 정리)을 아래 칸에 채웁니다. 불러온 뒤 '기존 문제 갱신 + 신규 추가'를 누르세요.</p>
                     </div>
-                    <button onclick="app.loadRepoJsonIntoTextarea('data/growth_aging_questions.json')" class="shrink-0 px-3 py-2 rounded-lg text-xs font-bold bg-amber-600 text-white hover:bg-amber-700">성장과 노화 불러오기</button>
+                    <button onclick="app.loadRepoJsonIntoTextarea('data/growth_aging_questions.json')" class="shrink-0 px-3 py-2 rounded-lg text-xs font-bold bg-brand-600 text-white hover:bg-brand-700">성장과 노화 불러오기</button>
                 </div>
 
                 <div class="flex flex-wrap justify-end gap-2 pt-2 border-t border-slate-200">
-                    <button onclick="app.importQuestionsFromJson('UPSERT')" class="px-4 py-2 rounded-xl text-xs font-bold bg-teal-600 text-white hover:bg-teal-700">기존 문제 갱신 + 신규 추가</button>
-                    <button onclick="app.importQuestionsFromJson('APPEND')" class="px-4 py-2 rounded-xl text-xs font-bold bg-emerald-600 text-white hover:bg-emerald-700">기존 문제에 추가 등록</button>
+                    <button onclick="app.importQuestionsFromJson('UPSERT')" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-600 text-white hover:bg-brand-700">기존 문제 갱신 + 신규 추가</button>
+                    <button onclick="app.importQuestionsFromJson('APPEND')" class="px-4 py-2 rounded-xl text-xs font-bold border border-brand-200 bg-white text-brand-700 hover:bg-brand-50">기존 문제에 추가 등록</button>
                     <button onclick="app.importQuestionsFromJson('REPLACE')" class="px-4 py-2 rounded-xl text-xs font-bold bg-rose-600 text-white hover:bg-rose-700">전체 DB 덮어쓰기</button>
                 </div>
             </div>
@@ -2348,10 +2352,10 @@
                 const btn = document.getElementById('studyModeToggle');
                 if (btn) {
                     btn.setAttribute('aria-checked', on ? 'true' : 'false');
-                    btn.className = `inline-flex items-center gap-1.5 pl-2.5 pr-1.5 py-1.5 rounded-xl border text-xs font-extrabold transition-colors ${on ? 'border-indigo-300 bg-indigo-50 text-indigo-700' : 'border-slate-200 bg-slate-50 text-slate-600'}`;
+                    btn.className = `inline-flex items-center gap-1.5 pl-2.5 pr-1.5 py-1.5 rounded-xl border text-xs font-extrabold transition-colors ${on ? 'border-brand-300 bg-brand-50 text-brand-700' : 'border-slate-200 bg-slate-50 text-slate-600'}`;
                 }
                 const track = document.getElementById('studyModeTrack');
-                if (track) { track.classList.toggle('bg-indigo-600', on); track.classList.toggle('bg-slate-300', !on); }
+                if (track) { track.classList.toggle('bg-brand-600', on); track.classList.toggle('bg-slate-300', !on); }
                 const knob = document.getElementById('studyModeKnob');
                 if (knob) knob.style.transform = on ? 'translateX(14px)' : '';
                 const hint = document.getElementById('studyModeHint');
@@ -2623,10 +2627,10 @@
                 opts = opts || {};
                 const list = (items) => `<ul class="space-y-1">${items.map(x => `<li class="flex gap-1.5"><span class="shrink-0">•</span><span>${this.studyFmt(x)}</span></li>`).join('')}</ul>`;
                 const parts = [];
-                if (opts.withEasy && s.easy) parts.push(`<div class="st-easy"><p class="st-easy-h">🧠 쉽게 이해하기</p><p class="text-sky-950">${this.studyFmt(s.easy)}</p></div>`);
+                if (opts.withEasy && s.easy) parts.push(`<div class="st-easy"><p class="st-easy-h">🧠 쉽게 이해하기</p><p class="text-slate-800">${this.studyFmt(s.easy)}</p></div>`);
                 const figs = (s.figures || []).filter(id => window.HEM_FIGURES && window.HEM_FIGURES[id]);
                 figs.forEach((id, i) => parts.push(this.renderFigureHtml(id, { collapsed: opts.collapseAfterFirst && i > 0 })));
-                if ((s.notes23 || []).length) parts.push(`<div class="st-n23"><p class="st-n23-h">✍️ 23학번 필기 — 교수님이 수업에서 덧붙인 말</p><div class="text-indigo-950">${list(s.notes23)}</div></div>`);
+                if ((s.notes23 || []).length) parts.push(`<div class="st-n23"><p class="st-n23-h">✍️ 23학번 필기 — 교수님이 수업에서 덧붙인 말</p><div class="text-slate-800">${list(s.notes23)}</div></div>`);
                 if ((s.yama || []).length) parts.push(`<div class="st-yama"><p class="st-yama-h">📝 19·20학번 해설(야마)에서 보충</p><div class="text-slate-800">${list(s.yama)}</div></div>`);
                 return parts.join('');
             },
@@ -2667,7 +2671,7 @@
                 return `
                     <div class="study-card rounded-xl border border-slate-200 bg-slate-50/60 p-3 sm:p-4 space-y-2.5">
                         <div class="flex flex-wrap items-center gap-1.5">
-                            <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-amber-50 text-amber-800">${esc(q.cohort)}</span>
+                            <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-slate-100 text-slate-600">${esc(q.cohort)}</span>
                             ${extraHead || ''}
                             ${status}
                             <button type="button" onclick="app.startStudyQuizFrom('${esc(q.id)}')" class="ml-auto text-[11px] font-bold text-brand-600 hover:text-brand-800 inline-flex items-center gap-0.5"><i class="ph-bold ph-pencil-simple"></i>직접 풀기</button>
@@ -2692,12 +2696,12 @@
                     const first = qs[0];
                     if (qs.length === 1) return this.renderStudyQuestionCard(first);
                     const cohorts = [...new Set(qs.map(q => this.cohortShort(q.cohort)))];
-                    const badge = `<span class="text-[11px] font-extrabold px-2 py-0.5 rounded bg-rose-100 text-rose-700">🔁 ${qs.length}회 출제 · ${this.escapeHtml(cohorts.join(', '))}</span>`;
+                    const badge = `<span class="text-[11px] font-extrabold px-2 py-0.5 rounded bg-brand-50 text-brand-700">🔁 ${qs.length}회 출제 · ${this.escapeHtml(cohorts.join(', '))}</span>`;
                     const rest = qs.slice(1).map(q => this.renderStudyQuestionCard(q)).join('');
                     return `<div class="space-y-2">
                         ${this.renderStudyQuestionCard(first, badge)}
-                        <details class="ml-3 sm:ml-5 border-l-2 border-rose-200 pl-3">
-                            <summary class="cursor-pointer select-none text-[11px] font-bold text-rose-700 py-1">다른 학번에서 나온 같은 유형 ${qs.length - 1}문항 보기</summary>
+                        <details class="ml-3 sm:ml-5 border-l-2 border-slate-200 pl-3">
+                            <summary class="cursor-pointer select-none text-[11px] font-bold text-slate-500 hover:text-brand-700 py-1">다른 학번에서 나온 같은 유형 ${qs.length - 1}문항 보기</summary>
                             <div class="space-y-2 pt-1">${rest}</div>
                         </details>
                     </div>`;
@@ -2716,28 +2720,28 @@
 
                 const toc = sections.map((s, i) => `
                     <button type="button" onclick="app.scrollToStudySection('study-${esc(s.id)}')" class="text-left px-3 py-2 rounded-lg bg-white border border-slate-200 hover:border-brand-400 hover:bg-brand-50 transition-colors flex items-center gap-2">
-                        <span class="w-5 h-5 shrink-0 rounded-full bg-indigo-600 text-white text-[10px] font-extrabold flex items-center justify-center">${i + 1}</span>
+                        <span class="w-5 h-5 shrink-0 rounded-full bg-brand-600 text-white text-[10px] font-extrabold flex items-center justify-center">${i + 1}</span>
                         <span class="flex-1 text-xs font-bold text-slate-800">${esc(s.title)}</span>
-                        ${(s.figures || []).length ? `<span class="shrink-0 text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-sky-100 text-sky-800">그림 ${s.figures.length}</span>` : ''}
-                        ${qCount(s) ? `<span class="shrink-0 text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-amber-100 text-amber-800">기출 ${qCount(s)}</span>` : ''}
+                        ${(s.figures || []).length ? `<span class="shrink-0 text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-slate-100 text-slate-600">그림 ${s.figures.length}</span>` : ''}
+                        ${qCount(s) ? `<span class="shrink-0 text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-slate-100 text-slate-600">기출 ${qCount(s)}</span>` : ''}
                     </button>`).join('');
 
                 const secHtml = sections.map((s, i) => {
                     const n = qCount(s);
                     return `
                     <article id="study-${esc(s.id)}" class="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden scroll-mt-32">
-                        <header class="px-4 sm:px-5 py-3 border-b border-slate-200 bg-indigo-50/60 flex items-center gap-2">
-                            <span class="w-6 h-6 shrink-0 rounded-full bg-indigo-600 text-white text-xs font-extrabold flex items-center justify-center">${i + 1}</span>
+                        <header class="px-4 sm:px-5 py-3 border-b border-slate-200 bg-slate-50 flex items-center gap-2">
+                            <span class="w-6 h-6 shrink-0 rounded-full bg-brand-600 text-white text-xs font-extrabold flex items-center justify-center">${i + 1}</span>
                             <h3 class="font-extrabold text-sm sm:text-base text-slate-900">${esc(s.title)}</h3>
                         </header>
                         <div class="p-4 sm:p-5 space-y-3 text-xs sm:text-sm text-slate-800 leading-relaxed">
-                            ${s.easy ? `<div class="st-easy"><p class="st-easy-h">🧠 쉽게 이해하기</p><p class="text-sky-950">${fmt(s.easy)}</p></div>` : ''}
+                            ${s.easy ? `<div class="st-easy"><p class="st-easy-h">🧠 쉽게 이해하기</p><p class="text-slate-800">${fmt(s.easy)}</p></div>` : ''}
                             ${list(s.body)}
                             ${this.renderStudyExtrasHtml(s)}
-                            ${(s.emphasis || []).length ? `<div class="rounded-xl border border-emerald-200 bg-emerald-50 p-3"><p class="text-xs font-extrabold text-emerald-800 mb-1">🟩 교수님 강조</p>${list(s.emphasis, 'text-emerald-900')}</div>` : ''}
-                            ${(s.jokbo || []).length ? `<div class="rounded-xl border border-violet-200 bg-violet-50 p-3"><p class="text-xs font-extrabold text-violet-800 mb-1">🟪 족보 포인트</p>${list(s.jokbo, 'text-violet-900')}</div>` : ''}
-                            ${s.tip ? `<div class="rounded-xl border border-amber-200 bg-amber-50 p-3"><p class="text-xs font-extrabold text-amber-800 mb-1">💡 암기 팁</p><p class="text-amber-900">${fmt(s.tip)}</p></div>` : ''}
-                            ${(s.traps || []).length ? `<div class="rounded-xl border border-rose-200 bg-rose-50 p-3"><p class="text-xs font-extrabold text-rose-800 mb-1">⚠️ 함정</p>${list(s.traps, 'text-rose-900')}</div>` : ''}
+                            ${(s.emphasis || []).length ? `<div class="rounded-xl border border-brand-200 bg-brand-50 p-3"><p class="text-xs font-extrabold text-brand-800 mb-1">🟦 교수님 강조</p>${list(s.emphasis, 'text-slate-800')}</div>` : ''}
+                            ${(s.jokbo || []).length ? `<div class="rounded-xl border border-slate-200 bg-white p-3"><p class="text-xs font-extrabold text-slate-700 mb-1">📌 족보 포인트</p>${list(s.jokbo, 'text-slate-800')}</div>` : ''}
+                            ${s.tip ? `<div class="rounded-xl border border-slate-200 bg-slate-50 p-3"><p class="text-xs font-extrabold text-slate-700 mb-1">💡 암기 팁</p><p class="text-slate-800">${fmt(s.tip)}</p></div>` : ''}
+                            ${(s.traps || []).length ? `<div class="rounded-xl border border-rose-200 bg-white p-3"><p class="text-xs font-extrabold text-rose-700 mb-1">⚠️ 함정</p>${list(s.traps, 'text-slate-800')}</div>` : ''}
                         </div>
                         ${n ? `<div class="px-4 sm:px-5 pb-4 sm:pb-5 space-y-2.5">
                             <p class="text-xs font-extrabold text-slate-600 flex items-center gap-1"><i class="ph-bold ph-exam"></i>이 개념으로 나온 기출 ${n}문항 <span class="font-semibold text-slate-400">(자주 나온 순)</span></p>
@@ -2754,23 +2758,23 @@
                     </article>` : '';
 
                 const traps = (t.traps || []).length ? `
-                    <article class="bg-rose-50 rounded-2xl border border-rose-200 p-4 sm:p-5">
-                        <h3 class="font-extrabold text-sm sm:text-base text-rose-800 mb-2">⚠️ 이 주제의 함정 모음</h3>
-                        ${list(t.traps, 'text-xs sm:text-sm text-rose-900 leading-relaxed')}
+                    <article class="bg-white rounded-2xl border border-rose-200 p-4 sm:p-5">
+                        <h3 class="font-extrabold text-sm sm:text-base text-rose-700 mb-2">⚠️ 이 주제의 함정 모음</h3>
+                        ${list(t.traps, 'text-xs sm:text-sm text-slate-800 leading-relaxed')}
                     </article>` : '';
                 const check = (t.checklist || []).length ? `
                     <article class="bg-white rounded-2xl border border-slate-200 shadow-xs p-4 sm:p-5">
                         <h3 class="font-extrabold text-sm sm:text-base text-slate-900 mb-2">✅ 시험 전 체크리스트</h3>
-                        <ul class="space-y-1.5 text-xs sm:text-sm text-slate-800">${t.checklist.map(c => `<li><label class="flex gap-2 items-start cursor-pointer"><input type="checkbox" class="mt-0.5 accent-emerald-600"><span>${fmt(c)}</span></label></li>`).join('')}</ul>
+                        <ul class="space-y-1.5 text-xs sm:text-sm text-slate-800">${t.checklist.map(c => `<li><label class="flex gap-2 items-start cursor-pointer"><input type="checkbox" class="mt-0.5 accent-brand-600"><span>${fmt(c)}</span></label></li>`).join('')}</ul>
                     </article>` : '';
 
                 const total = this.getHierarchyFilteredQuestions().length;
                 box.innerHTML = `
-                    <div class="bg-slate-900 text-white rounded-2xl p-5 sm:p-6 shadow-md space-y-3">
+                    <div class="bg-brand-950 text-white rounded-2xl p-5 sm:p-6 shadow-md space-y-3">
                         <p class="text-[11px] font-bold text-slate-300">📖 학습 모드 · ${esc(this.selectedSubject)} · 기출 ${total}문항</p>
                         <h2 class="text-lg sm:text-xl font-extrabold">${esc(this.selectedTopic)}</h2>
-                        ${t.flow ? `<div class="rounded-xl bg-white/10 p-3"><p class="text-[11px] font-extrabold text-teal-300 mb-1">🧭 공부 흐름</p><p class="text-xs sm:text-sm text-white/90 leading-relaxed">${fmt(t.flow)}</p></div>` : ''}
-                        <p class="text-[11px] text-slate-400">하늘색(쉽게 이해하기)·그림으로 큰 그림을 잡고 → 초록(교수님 강조)·남색(23 필기)·보라(족보)를 외운 뒤 → 바로 아래 기출로 확인하세요. 정답이 초록색으로 표시됩니다.</p>
+                        ${t.flow ? `<div class="rounded-xl bg-white/10 p-3"><p class="text-[11px] font-extrabold text-brand-200 mb-1">🧭 공부 흐름</p><p class="text-xs sm:text-sm text-white/90 leading-relaxed">${fmt(t.flow)}</p></div>` : ''}
+                        <p class="text-[11px] text-brand-200/70">파란 칸(쉽게 이해하기)·그림으로 큰 그림을 잡고 → 파란 칸(교수님 강조)·23 필기·족보 포인트를 외운 뒤 → 바로 아래 기출로 확인하세요. 정답이 초록색으로 표시됩니다.</p>
                     </div>
                     ${sections.length ? `<div class="bg-slate-100 rounded-2xl p-3 sm:p-4"><p class="text-xs font-extrabold text-slate-600 mb-2">목차</p><div class="grid sm:grid-cols-2 gap-1.5">${toc}</div></div>` : ''}
                     ${secHtml}
@@ -2796,7 +2800,7 @@
                 const notesBySubj = this.topicNotes[this.selectedSubject] || {};
                 const curatedBySubj = (this.studyData[this.selectedSubject] || {}).topics || {};
                 const notesBox = (text, open) => text
-                    ? `<details class="rounded-xl border border-teal-200 bg-teal-50/60"${open ? ' open' : ''}><summary class="cursor-pointer select-none px-3 py-2 text-xs font-extrabold text-teal-800">📘 개념 정리</summary><div class="px-3 pb-3 text-xs sm:text-sm text-slate-800 leading-relaxed" style="white-space:pre-line">${esc(text)}</div></details>`
+                    ? `<details class="rounded-xl border border-brand-100 bg-brand-50/50"${open ? ' open' : ''}><summary class="cursor-pointer select-none px-3 py-2 text-xs font-extrabold text-brand-800">📘 개념 정리</summary><div class="px-3 pb-3 text-xs sm:text-sm text-slate-800 leading-relaxed" style="white-space:pre-line">${esc(text)}</div></details>`
                     : '';
 
                 let groups;
@@ -2818,10 +2822,10 @@
                     <div class="bg-slate-100 rounded-2xl p-3 sm:p-4"><p class="text-xs font-extrabold text-slate-600 mb-2">목차</p><div class="grid sm:grid-cols-2 gap-1.5">
                     ${groups.map((g, i) => `
                         <button type="button" onclick="app.scrollToStudySection('study-g-${i}')" class="text-left px-3 py-2 rounded-lg bg-white border border-slate-200 hover:border-brand-400 hover:bg-brand-50 transition-colors flex items-center gap-2">
-                            <span class="w-5 h-5 shrink-0 rounded-full bg-indigo-600 text-white text-[10px] font-extrabold flex items-center justify-center">${i + 1}</span>
+                            <span class="w-5 h-5 shrink-0 rounded-full bg-brand-600 text-white text-[10px] font-extrabold flex items-center justify-center">${i + 1}</span>
                             <span class="flex-1 text-xs font-bold text-slate-800">${esc(g.title)}</span>
-                            ${g.topic && curatedBySubj[g.topic] ? '<span class="shrink-0 text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-indigo-100 text-indigo-700">개념 학습</span>' : ''}
-                            <span class="shrink-0 text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-amber-100 text-amber-800">기출 ${g.qs.length}</span>
+                            ${g.topic && curatedBySubj[g.topic] ? '<span class="shrink-0 text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-brand-50 text-brand-700">개념 학습</span>' : ''}
+                            <span class="shrink-0 text-[10px] font-extrabold px-1.5 py-0.5 rounded bg-slate-100 text-slate-600">기출 ${g.qs.length}</span>
                         </button>`).join('')}
                     </div></div>` : '';
 
@@ -2833,12 +2837,12 @@
                     }).join('');
                     const notes = g.topic ? notesBox(notesBySubj[g.topic], false) : '';
                     const curatedBtn = g.topic && curatedBySubj[g.topic]
-                        ? `<button type="button" data-v="${esc(g.topic)}" onclick="app.openStudyFor('TOPIC', this.dataset.v)" class="w-full text-left px-3 py-2 rounded-xl bg-indigo-50 border border-indigo-200 hover:bg-indigo-100 text-xs font-extrabold text-indigo-800 transition-colors">📖 이 주제 개념 학습(교수님 강조·족보·그림) 열기 →</button>`
+                        ? `<button type="button" data-v="${esc(g.topic)}" onclick="app.openStudyFor('TOPIC', this.dataset.v)" class="w-full text-left px-3 py-2 rounded-xl bg-brand-50 border border-brand-200 hover:bg-brand-100 text-xs font-extrabold text-brand-800 transition-colors">📖 이 주제 개념 학습(교수님 강조·족보·그림) 열기 →</button>`
                         : '';
                     return `
                     <article id="study-g-${i}" class="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden scroll-mt-32">
-                        <header class="px-4 sm:px-5 py-3 border-b border-slate-200 bg-indigo-50/60 flex items-center gap-2">
-                            <span class="w-6 h-6 shrink-0 rounded-full bg-indigo-600 text-white text-xs font-extrabold flex items-center justify-center">${i + 1}</span>
+                        <header class="px-4 sm:px-5 py-3 border-b border-slate-200 bg-slate-50 flex items-center gap-2">
+                            <span class="w-6 h-6 shrink-0 rounded-full bg-brand-600 text-white text-xs font-extrabold flex items-center justify-center">${i + 1}</span>
                             <h3 class="flex-1 font-extrabold text-sm sm:text-base text-slate-900">${esc(g.title)}</h3>
                             <span class="shrink-0 text-[11px] font-bold text-slate-500">${g.qs.length}문항</span>
                         </header>
@@ -2855,7 +2859,7 @@
                     ? '개념 정리를 먼저 읽고 → 학번별 기출로 확인하세요.'
                     : '이 학번 시험지를 주제별로 묶었습니다. 주제마다 개념 정리를 펼쳐 보고 → 기출로 확인하세요.';
                 box.innerHTML = `
-                    <div class="bg-slate-900 text-white rounded-2xl p-5 sm:p-6 shadow-md space-y-3">
+                    <div class="bg-brand-950 text-white rounded-2xl p-5 sm:p-6 shadow-md space-y-3">
                         <p class="text-[11px] font-bold text-slate-300">📖 학습 모드 · ${esc(this.selectedSubject)} · ${isTopic ? '주제별' : '학번별'} · 기출 ${qs.length}문항</p>
                         <h2 class="text-lg sm:text-xl font-extrabold">${esc(label)}</h2>
                         <p class="text-[11px] text-slate-400">${how} 정답은 초록색으로 표시됩니다. 위의 '정답 가리기'를 켜면 문제만 보고 먼저 풀어볼 수 있어요.</p>
@@ -2979,7 +2983,7 @@
                         const reg = this.userRegistryMap[u.uid];
                         let statusTag = '';
                         if (reg && reg.status === 'APPROVED') {
-                            statusTag = `<span class="text-[10px] font-extrabold text-emerald-700 bg-emerald-100 px-1.5 py-0.5 rounded">승인됨</span>`;
+                            statusTag = `<span class="text-[10px] font-extrabold text-brand-700 bg-brand-50 px-1.5 py-0.5 rounded">승인됨</span>`;
                         } else {
                             statusTag = `<span class="text-[10px] font-extrabold text-amber-700 bg-amber-100 px-1.5 py-0.5 rounded">승인대기</span>`;
                         }
@@ -3182,7 +3186,7 @@
                         }">
                             <div class="flex items-start justify-between w-full mb-3">
                                 <div>
-                                    <span class="text-[11px] font-bold text-indigo-600 block">${this.escapeHtml(this.selectedGrade)}</span>
+                                    <span class="text-[11px] font-bold text-slate-500 block">${this.escapeHtml(this.selectedGrade)}</span>
                                     <h4 class="font-extrabold text-base ${isSelected ? 'text-brand-800' : 'text-slate-900'} mt-0.5">${this.escapeHtml(subject)}</h4>
                                 </div>
                                 <span class="text-xs font-extrabold px-2 py-0.5 rounded-md ${isSelected ? 'bg-brand-600 text-white' : 'bg-slate-100 text-slate-600'}">${qInSub.length}문제</span>
@@ -3190,10 +3194,10 @@
                             <div class="space-y-1.5 w-full">
                                 <div class="flex justify-between text-[11px] font-semibold text-slate-500">
                                     <span>진도율 ${pct}% (${solvedList.length}/${qInSub.length})</span>
-                                    <span class="text-emerald-600 font-bold">정답률 ${acc}%</span>
+                                    <span class="text-slate-600 font-bold">정답률 ${acc}%</span>
                                 </div>
                                 <div class="w-full h-1.5 bg-slate-200 rounded-full overflow-hidden">
-                                    <div class="h-full bg-indigo-600 rounded-full" style="width: ${pct}%"></div>
+                                    <div class="h-full bg-brand-600 rounded-full" style="width: ${pct}%"></div>
                                 </div>
                             </div>
                         </button>
@@ -3312,7 +3316,7 @@
                     <i class="ph-bold ph-caret-right text-slate-400"></i>
                     <span>${this.escapeHtml(this.selectedSubject || '-')}</span>
                     <i class="ph-bold ph-caret-right text-slate-400"></i>
-                    <span class="text-amber-300">${this.escapeHtml(cohortLabel)}</span>
+                    <span class="text-brand-200">${this.escapeHtml(cohortLabel)}</span>
                 `;
 
                 document.getElementById('selectedTargetTitle').textContent = `🎯 선택된 기출 세트: [${pathStr}]`;
@@ -3347,13 +3351,13 @@
                             : `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-rose-50 text-rose-700 border border-rose-200">오답</span>`;
                     }
                     const understoodBadge = p.understood
-                        ? `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-emerald-500/10 text-emerald-700">✅ 해설숙지</span>`
+                        ? `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-slate-100 text-slate-600">✅ 해설숙지</span>`
                         : '';
                     const noteBadge = this.hasQuestionNote(q.id)
-                        ? `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-yellow-50 text-yellow-800 border border-yellow-200">📝 노트</span>`
+                        ? `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-slate-100 text-slate-600">📝 노트</span>`
                         : '';
                     const pinBadge = p.bookmarked
-                        ? `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-amber-50 text-amber-700 border border-amber-200">📌 오답노트</span>`
+                        ? `<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-brand-50 text-brand-700">📌 오답노트</span>`
                         : '';
 
                     return `
@@ -3361,8 +3365,8 @@
                             <div class="min-w-0 flex-1 space-y-1">
                                 <div class="flex items-center gap-1.5 flex-wrap">
                                     <span class="text-xs font-extrabold text-brand-600">Q${idx + 1}.</span>
-                                    <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-amber-50 text-amber-800">${this.escapeHtml(q.cohort)}</span>
-                                    ${q.topic ? `<span class="text-[11px] font-bold px-2 py-0.5 rounded bg-teal-50 text-teal-700">🏷️ ${this.escapeHtml(q.topic)}</span>` : ''}
+                                    <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-slate-100 text-slate-600">${this.escapeHtml(q.cohort)}</span>
+                                    ${q.topic ? `<span class="text-[11px] font-bold px-2 py-0.5 rounded bg-slate-100 text-slate-600">🏷️ ${this.escapeHtml(q.topic)}</span>` : ''}
                                     ${statusBadge}
                                     ${understoodBadge}
                                     ${pinBadge}
@@ -3584,7 +3588,7 @@
                 if (tools) tools.classList.toggle('hidden', !on);
                 if (btnText) btnText.textContent = on ? '필기 끄기 (문제 풀기)' : '필기 켜기';
                 if (btn) btn.className = on
-                    ? 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-extrabold border border-amber-500 bg-amber-400 text-slate-900 hover:bg-amber-300 transition-colors'
+                    ? 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-extrabold border border-brand-600 bg-brand-600 text-white hover:bg-brand-700 transition-colors'
                     : 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-extrabold border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 transition-colors';
                 if (hint) hint.textContent = on
                     ? '저장을 눌러야 필기가 남아요. 저장하지 않고 끄면 지워집니다.'
@@ -3903,7 +3907,7 @@
                 if (validOptions.length === 0) {
                     // 주관식(서술형): 답을 떠올리거나 노트에 적어본 뒤 모범답안을 보고 스스로 채점
                     optContainer.innerHTML = `
-                        <div class="p-4 rounded-xl border border-dashed border-violet-300 bg-violet-50/60 text-sm text-violet-900 leading-relaxed">
+                        <div class="p-4 rounded-xl border border-dashed border-slate-300 bg-slate-50 text-sm text-slate-800 leading-relaxed">
                             ✍️ <b>주관식(서술형) 문항</b>입니다. 답안을 머릿속으로 정리하거나 아래 노트에 적어본 뒤, 모범답안을 확인하고 스스로 채점하세요.
                         </div>
                         <div class="grid grid-cols-2 gap-2.5">
@@ -3953,7 +3957,7 @@
                     }
                     const ringCls = isCurrent ? 'ring-2 ring-brand-600 font-extrabold scale-105' : 'font-semibold opacity-85 hover:opacity-100';
                     const noteDot = this.hasQuestionNote(qId)
-                        ? '<span class="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-amber-400 border border-white" title="노트 있음"></span>'
+                        ? '<span class="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-brand-500 border border-white" title="노트 있음"></span>'
                         : '';
 
                     return `
@@ -4127,7 +4131,7 @@
                 const btn = document.getElementById('btnQuizBookmark');
                 if (!btn) return;
                 if (isBookmarked) {
-                    btn.className = 'inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-extrabold bg-amber-500 text-white shadow-xs transition-colors';
+                    btn.className = 'inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-extrabold bg-brand-600 text-white shadow-xs transition-colors';
                     btn.innerHTML = '<i class="ph-fill ph-bookmark-simple text-base"></i><span>오답노트 고정됨</span>';
                 } else {
                     btn.className = 'inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-extrabold bg-slate-100 hover:bg-slate-200 text-slate-700 transition-colors';
@@ -4310,7 +4314,7 @@
                 return new Date(ts).toLocaleDateString('ko-KR', { month: 'short', day: 'numeric' });
             },
 
-            studyBar(done, total, color = 'bg-indigo-500') {
+            studyBar(done, total, color = 'bg-brand-500') {
                 const pct = total > 0 ? Math.round(done / total * 100) : 0;
                 return `<div class="flex items-center gap-2 min-w-[9rem]">
                     <div class="flex-1 h-2 rounded-full bg-slate-100 overflow-hidden"><div class="h-full ${color} rounded-full" style="width:${pct}%"></div></div>
@@ -4321,7 +4325,7 @@
             studyRate(correct, solved) {
                 if (!solved) return '<span class="text-slate-300">-</span>';
                 const r = Math.round(correct / solved * 100);
-                const cls = r >= 80 ? 'text-emerald-600' : r >= 60 ? 'text-amber-600' : 'text-rose-600';
+                const cls = r >= 80 ? 'text-brand-700' : r >= 60 ? 'text-slate-600' : 'text-rose-600';
                 return `<span class="font-extrabold ${cls}">${r}%</span> <span class="text-[11px] text-slate-400">(${correct}/${solved})</span>`;
             },
 
@@ -4375,7 +4379,7 @@
                         .sort((a, b) => (b.s.solved - a.s.solved) || (b.s.lastAt - a.s.lastAt));
                     const studied = rows.filter(r => r.s.solved > 0).length;
                     body.innerHTML = `
-                        <div class="px-5 py-2.5 text-xs text-slate-500 border-b border-slate-100">이 과목을 학습한 회원 <b class="text-indigo-700">${studied}명</b> / ${rows.length}명</div>
+                        <div class="px-5 py-2.5 text-xs text-slate-500 border-b border-slate-100">이 과목을 학습한 회원 <b class="text-brand-700">${studied}명</b> / ${rows.length}명</div>
                         <div class="overflow-x-auto"><table class="w-full text-left border-collapse">
                             <thead><tr class="bg-slate-50 border-b border-slate-200 text-[11px] font-bold text-slate-500">
                                 <th class="py-2.5 px-4">이름</th><th class="py-2.5 px-4">아이디</th><th class="py-2.5 px-4">풀이 진도</th>
@@ -4388,7 +4392,7 @@
                                         <td class="py-2.5 px-4 font-mono text-xs text-slate-600">${esc(u.uid)}</td>
                                         <td class="py-2.5 px-4">${this.studyBar(s.solved, s.total)}</td>
                                         <td class="py-2.5 px-4 whitespace-nowrap">${this.studyRate(s.correct, s.solved)}</td>
-                                        <td class="py-2.5 px-4 text-xs font-bold text-teal-700">${s.understood}</td>
+                                        <td class="py-2.5 px-4 text-xs font-bold text-slate-600">${s.understood}</td>
                                         <td class="py-2.5 px-4 text-xs text-slate-500 whitespace-nowrap">${this.formatStudyTime(s.lastAt)}</td>
                                     </tr>`).join('')}
                             </tbody>
@@ -4403,7 +4407,7 @@
                     const studiedSubs = st.subjects.filter(x => x.solved > 0 || x.understood > 0)
                         .sort((a, b) => (b.lastAt - a.lastAt) || (b.solved - a.solved));
                     const untouched = st.subjects.filter(x => !(x.solved > 0 || x.understood > 0));
-                    const chips = studiedSubs.slice(0, 4).map(x => `<span class="px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-bold">${esc(x.subject)} ${x.solved}</span>`).join(' ')
+                    const chips = studiedSubs.slice(0, 4).map(x => `<span class="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-[11px] font-bold">${esc(x.subject)} ${x.solved}</span>`).join(' ')
                         + (studiedSubs.length > 4 ? ` <span class="text-[11px] text-slate-400">외 ${studiedSubs.length - 4}과목</span>` : '');
                     return `
                     <details data-uid="${esc(u.uid)}" ontoggle="app.onAdminStudyToggle(this)" ${this._adminStudyOpen.has(u.uid) ? 'open' : ''} class="group">
@@ -4432,7 +4436,7 @@
                                         <td class="py-2 px-3 text-xs text-slate-500 whitespace-nowrap">${esc(x.grade)}</td>
                                         <td class="py-2 px-3">${this.studyBar(x.solved, x.total)}</td>
                                         <td class="py-2 px-3 whitespace-nowrap">${this.studyRate(x.correct, x.solved)}</td>
-                                        <td class="py-2 px-3 text-xs font-bold text-teal-700">${x.understood}</td>
+                                        <td class="py-2 px-3 text-xs font-bold text-slate-600">${x.understood}</td>
                                         <td class="py-2 px-3 text-xs text-slate-500 whitespace-nowrap">${this.formatStudyTime(x.lastAt)}</td>
                                     </tr>`).join('')}
                                 </tbody>
@@ -4475,7 +4479,7 @@
 
                     let statusBadge = '';
                     if (u.status === 'APPROVED') {
-                        statusBadge = `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-extrabold bg-emerald-50 text-emerald-700 border border-emerald-200"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>승인 완료</span>`;
+                        statusBadge = `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-extrabold bg-brand-50 text-brand-700 border border-brand-100"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>승인 완료</span>`;
                     } else if (u.status === 'REJECTED') {
                         statusBadge = `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-extrabold bg-rose-50 text-rose-700 border border-rose-200">승인 보류/차단</span>`;
                     } else {
@@ -4488,10 +4492,10 @@
                             <td class="py-3 px-4 font-extrabold text-slate-900">${this.escapeHtml(u.name)}</td>
                             <td class="py-3 px-4 font-mono text-xs text-slate-600">${this.escapeHtml(u.uid)}</td>
                             <td class="py-3 px-4 text-xs text-slate-500 whitespace-nowrap">${dateStr}</td>
-                            <td class="py-3 px-4 text-xs font-bold text-indigo-700">${solvedCount} / ${this.questions.length} 문제 풀이</td>
+                            <td class="py-3 px-4 text-xs font-bold text-slate-600">${solvedCount} / ${this.questions.length} 문제 풀이</td>
                             <td class="py-3 px-4 text-right whitespace-nowrap space-x-1">
                                 ${u.status !== 'APPROVED' ? `
-                                    <button onclick="app.setUserApprovalStatus('${this.escapeHtml(u.uid)}', 'APPROVED')" class="px-3 py-1.5 rounded-lg text-xs font-extrabold bg-emerald-600 hover:bg-emerald-700 text-white shadow-2xs transition-colors">
+                                    <button onclick="app.setUserApprovalStatus('${this.escapeHtml(u.uid)}', 'APPROVED')" class="px-3 py-1.5 rounded-lg text-xs font-extrabold bg-brand-600 hover:bg-brand-700 text-white shadow-2xs transition-colors">
                                         승인하기
                                     </button>
                                 ` : `
@@ -4633,11 +4637,11 @@
                         </td>
                         <td class="py-3.5 px-3 font-bold text-slate-400">${i + 1}</td>
                         <td class="py-3.5 px-3"><span class="px-2 py-1 rounded-md bg-slate-100 text-slate-700 font-bold text-xs">${this.escapeHtml(q.grade)}</span></td>
-                        <td class="py-3.5 px-3"><span class="px-2 py-1 rounded-md bg-indigo-50 text-indigo-700 font-bold text-xs">${this.escapeHtml(q.subject)}</span></td>
-                        <td class="py-3.5 px-3"><span class="px-2 py-1 rounded-md bg-amber-50 text-amber-800 font-bold text-xs">${this.escapeHtml(q.cohort)}</span></td>
+                        <td class="py-3.5 px-3"><span class="px-2 py-1 rounded-md bg-slate-100 text-slate-700 font-bold text-xs">${this.escapeHtml(q.subject)}</span></td>
+                        <td class="py-3.5 px-3"><span class="px-2 py-1 rounded-md bg-slate-100 text-slate-600 font-bold text-xs">${this.escapeHtml(q.cohort)}</span></td>
                         <td class="py-3.5 px-4 max-w-md">
                             <p class="font-bold text-slate-800 truncate">${(q.images && q.images.length) ? '📷 ' : ''}${this.escapeHtml(q.question)}</p>
-                            <p class="text-[11px] text-emerald-700 font-semibold mt-0.5">${(q.options || []).filter(o => o && o.trim() !== '').length === 0 ? '주관식(서술형) · 모범답안은 해설 참고' : this.formatAdminAnswerSummary(q)}</p>
+                            <p class="text-[11px] text-slate-500 font-semibold mt-0.5">${(q.options || []).filter(o => o && o.trim() !== '').length === 0 ? '주관식(서술형) · 모범답안은 해설 참고' : this.formatAdminAnswerSummary(q)}</p>
                         </td>
                         <td class="py-3.5 px-4 text-right whitespace-nowrap">
                             <button onclick="app.openAdminQuestionModal('${q.id}')" class="p-1.5 rounded-lg text-slate-500 hover:text-brand-600 hover:bg-brand-50" title="수정">
@@ -5485,7 +5489,7 @@
                 const area = document.getElementById('toastArea');
                 const el = document.createElement('div');
                 let bg = 'bg-slate-900 text-white';
-                if (type === 'success') bg = 'bg-emerald-600 text-white';
+                if (type === 'success') bg = 'bg-brand-600 text-white';
                 if (type === 'error') bg = 'bg-rose-600 text-white';
 
                 el.className = `${bg} px-4 py-3 rounded-xl shadow-lg text-xs sm:text-sm font-bold fade-in`;
